@@ -1,0 +1,1001 @@
+customer_id,customer_name,age,gender,city,state,employment_type,monthly_income,credit_score,loan_amount,interest_rate,loan_tenure_months,emi,loan_purpose,loan_status,default_flag,application_date,approval_status,repayment_behavior,late_payments,existing_loans,debt_to_income_ratio,bank_balance,device_type,customer_segment
+1001,Vikram Iyer,36,Male,Jaipur,Rajasthan,Self-Employed,233061,676,382323,20.06,48,11646,Business Loan,Default,1,2026-02-23,Approved,Average,4,4,5.0,555649,Android,High Income
+1002,Savita Reddy,58,Female,Ahmedabad,Gujarat,Salaried,61853,757,626064,13.69,12,56121,Car Loan,Active,0,2023-03-30,Pending,Good,1,4,70.0,238685,Desktop,Middle Income
+1003,Ojaswini Singh,45,Female,Bangalore,Karnataka,Freelancer,133711,821,239600,10.47,48,6131,Travel Loan,Default,1,2023-07-26,Approved,Poor,7,0,4.59,444098,iPhone,High Income
+1004,Jyoti Bhat,31,Female,Chandigarh,Chandigarh,Freelancer,52460,743,389757,13.07,6,67458,Medical Emergency,Closed,0,2026-02-14,Rejected,Good,1,2,70.0,435544,Android,Middle Income
+1005,Anaya Patel,35,Female,Delhi,Delhi,Freelancer,77581,537,1705575,22.4,24,88819,Business Loan,Closed,0,2024-05-20,Rejected,Average,1,2,70.0,173206,Desktop,Middle Income
+1006,Akshara Sinha,48,Female,Visakhapatnam,Andhra Pradesh,Business Owner,144895,612,1568554,21.98,36,59887,Home Loan,Default,1,2026-05-06,Approved,Average,1,5,41.33,642666,Android,High Income
+1007,Esha Joshi,50,Female,Coimbatore,Tamil Nadu,Freelancer,97512,405,407412,26.08,48,13755,Personal Loan,Active,0,2024-06-23,Rejected,Average,1,3,14.11,101701,Desktop,Middle Income
+1008,Omkar Singh,40,Male,Coimbatore,Tamil Nadu,Self-Employed,80065,591,1832898,26.58,48,62399,Business Loan,Active,0,2023-04-29,Pending,Good,1,2,70.0,225541,Android,Middle Income
+1009,Nikhil Dubey,25,Male,Kochi,Kerala,Self-Employed,73657,737,546296,13.9,24,26203,Business Loan,Closed,0,2025-03-28,Approved,Poor,6,5,35.57,263429,Desktop,Middle Income
+1010,Indira Trivedi,49,Female,Hyderabad,Telangana,Self-Employed,98903,432,1361657,24.03,12,128777,Business Loan,Default,1,2023-03-06,Rejected,Poor,3,1,70.0,135337,iPhone,Middle Income
+1011,Omkar Nair,38,Male,Nagpur,Maharashtra,Self-Employed,181356,567,1408403,26.34,36,57000,Business Loan,Active,0,2025-05-17,Approved,Good,2,3,31.43,571507,iPhone,High Income
+1012,Aditi Patel,27,Female,Delhi,Delhi,Business Owner,240896,736,180367,15.2,12,16296,Personal Loan,Active,0,2026-02-01,Approved,Good,0,0,6.76,1429312,Android,Premium
+1013,Zain Mishra,21,Male,Bangalore,Karnataka,Self-Employed,83597,608,2313303,18.91,36,84691,Home Loan,Active,0,2026-02-12,Pending,Good,1,2,70.0,321777,Desktop,Middle Income
+1014,Meera Rao,39,Female,Lucknow,Uttar Pradesh,Salaried,171828,777,419884,12.24,6,72500,Car Loan,Closed,0,2023-05-21,Approved,Good,2,0,42.19,394851,Desktop,High Income
+1015,Abhishek Nair,46,Male,Hyderabad,Telangana,Self-Employed,191760,804,269794,8.16,60,5491,Personal Loan,Closed,0,2024-06-27,Approved,Good,2,2,2.86,450280,iPhone,High Income
+1016,Abhinav Desai,50,Male,Indore,Madhya Pradesh,Salaried,22441,534,409675,25.73,6,73493,Business Loan,Active,0,2024-08-06,Rejected,Good,0,1,70.0,101869,Android,Low Income
+1017,Ojaswini Desai,60,Female,Coimbatore,Tamil Nadu,Salaried,195076,783,104309,13.2,12,9326,Medical Emergency,Closed,0,2024-12-03,Approved,Good,1,4,4.78,420861,Android,High Income
+1018,Maya Dubey,37,Female,Delhi,Delhi,Salaried,186273,716,51858,15.32,24,2522,Personal Loan,Active,0,2026-02-22,Approved,Average,4,5,1.35,648462,Android,High Income
+1019,Rohan Gupta,55,Male,Delhi,Delhi,Freelancer,101350,782,587721,12.59,24,27828,Home Loan,Closed,0,2024-05-26,Approved,Good,1,1,27.46,915198,Desktop,High Income
+1020,Eshan Mishra,47,Male,Bhopal,Madhya Pradesh,Self-Employed,102059,583,142826,27.86,36,5896,Travel Loan,Active,0,2023-08-10,Approved,Poor,6,2,5.78,366931,iPhone,High Income
+1021,Manoj Nair,33,Male,Nashik,Maharashtra,Freelancer,65001,516,151255,23.34,36,5881,Medical Emergency,Closed,0,2026-01-03,Approved,Good,2,4,9.05,309546,iPhone,Middle Income
+1022,Arun Iyer,32,Male,Visakhapatnam,Andhra Pradesh,Freelancer,30014,355,900420,25.58,36,36077,Car Loan,Active,0,2025-06-12,Rejected,Average,2,0,70.0,190803,Android,Low Income
+1023,Farhan Menon,25,Male,Indore,Madhya Pradesh,Freelancer,111951,563,1363512,26.32,24,73678,Car Loan,Closed,0,2025-02-15,Rejected,Average,1,3,65.81,897229,Desktop,High Income
+1024,Wajid Sinha,40,Male,Surat,Gujarat,Salaried,99658,546,354079,23.26,48,11399,Travel Loan,Active,0,2023-06-23,Rejected,Good,1,5,11.44,188967,iPhone,Middle Income
+1025,Shreya Nair,40,Female,Jaipur,Rajasthan,Self-Employed,78627,412,740967,22.28,6,131642,Education Loan,Active,0,2024-05-14,Rejected,Poor,9,3,70.0,309533,Android,Middle Income
+1026,Cavin Singh,48,Male,Jaipur,Rajasthan,Self-Employed,222429,782,722606,13.86,6,125349,Business Loan,Closed,0,2025-10-30,Approved,Poor,8,3,56.35,1784825,iPhone,Premium
+1027,Sunita Dubey,49,Female,Ahmedabad,Gujarat,Self-Employed,207159,720,1216273,15.06,60,28973,Business Loan,Closed,0,2023-06-15,Approved,Good,1,2,13.99,1632781,Android,Premium
+1028,Manish Kulkarni,30,Male,Lucknow,Uttar Pradesh,Salaried,128755,708,535970,13.32,6,92830,Education Loan,Closed,0,2025-02-18,Rejected,Good,2,0,70.0,803655,iPhone,High Income
+1029,Eshan Desai,45,Male,Vadodara,Gujarat,Self-Employed,167986,612,130434,17.64,36,4691,Education Loan,Active,0,2025-12-29,Approved,Good,1,1,2.79,852483,Android,High Income
+1030,Roshni Sinha,22,Female,Bangalore,Karnataka,Business Owner,85572,636,1095038,17.09,24,54188,Car Loan,Closed,0,2025-08-21,Rejected,Good,1,2,63.32,142942,Android,Middle Income
+1031,Eshan Nair,25,Male,Delhi,Delhi,Salaried,84823,502,519568,27.04,12,49897,Business Loan,Active,0,2023-12-10,Approved,Good,2,2,58.82,293407,Desktop,Middle Income
+1032,Qais Verma,40,Male,Hyderabad,Telangana,Salaried,101777,794,515922,14.71,60,12195,Education Loan,Closed,0,2026-05-14,Approved,Good,2,2,11.98,917497,Android,High Income
+1033,Eshan Mishra,48,Male,Chandigarh,Chandigarh,Salaried,152634,831,270231,9.36,36,8638,Travel Loan,Closed,0,2025-12-04,Approved,Average,1,3,5.66,384692,Desktop,High Income
+1034,Tina Mishra,51,Female,Nashik,Maharashtra,Business Owner,266461,837,814840,10.37,6,139943,Car Loan,Closed,0,2023-02-28,Approved,Good,2,3,52.52,1205474,iPhone,Premium
+1035,Rekha Dubey,34,Female,Chandigarh,Chandigarh,Freelancer,69608,543,194844,27.28,48,6710,Medical Emergency,Active,0,2024-05-07,Approved,Average,3,4,9.64,497496,Desktop,Middle Income
+1036,Vaishali Dubey,49,Female,Mumbai,Maharashtra,Salaried,97132,513,1142160,24.43,60,33143,Home Loan,Active,0,2025-07-18,Rejected,Average,4,2,34.12,284450,iPhone,Middle Income
+1037,Sheila Nair,28,Female,Lucknow,Uttar Pradesh,Freelancer,40670,680,411844,19.22,12,37997,Travel Loan,Active,0,2023-07-25,Approved,Average,4,4,70.0,79186,Android,Low Income
+1038,Savita Bhat,32,Female,Kolkata,West Bengal,Salaried,160020,564,340119,23.65,24,17923,Personal Loan,Default,1,2026-03-21,Approved,Poor,10,0,11.2,212861,iPhone,High Income
+1039,Kalpana Reddy,42,Female,Chennai,Tamil Nadu,Salaried,86185,644,260086,16.68,36,9231,Personal Loan,Active,0,2024-05-23,Approved,Good,2,2,10.71,144659,Android,Middle Income
+1040,Smita Joshi,60,Female,Jaipur,Rajasthan,Business Owner,168099,726,1099321,13.19,24,52361,Business Loan,Default,1,2024-03-08,Approved,Poor,4,1,31.15,855900,iPhone,High Income
+1041,Suresh Nair,32,Male,Kochi,Kerala,Salaried,61034,401,361328,24.45,36,14261,Medical Emergency,Closed,0,2024-04-23,Approved,Poor,10,0,23.37,460387,iPhone,Middle Income
+1042,Jatin Singh,55,Male,Jaipur,Rajasthan,Self-Employed,109633,572,2162262,22.43,24,112633,Home Loan,Closed,0,2025-04-04,Rejected,Average,3,5,70.0,518862,iPhone,High Income
+1043,Indira Kumar,59,Female,Delhi,Delhi,Business Owner,242553,732,97881,14.41,12,8807,Personal Loan,Active,0,2023-12-25,Pending,Poor,7,4,3.63,584371,iPhone,High Income
+1044,Mira Verma,58,Female,Vadodara,Gujarat,Business Owner,73918,640,973307,18.09,60,24763,Car Loan,Active,0,2025-07-20,Approved,Average,3,4,33.5,119239,Android,Middle Income
+1045,Sheila Chatterjee,28,Female,Surat,Gujarat,Salaried,192401,777,148347,13.85,48,4042,Personal Loan,Closed,0,2023-09-26,Approved,Average,1,2,2.1,775898,iPhone,High Income
+1046,Zara Dubey,28,Female,Mumbai,Maharashtra,Self-Employed,226065,690,339538,17.86,36,12251,Personal Loan,Closed,0,2025-10-17,Approved,Average,0,5,5.42,822900,Desktop,High Income
+1047,Maya Iyer,47,Female,Nagpur,Maharashtra,Business Owner,113892,733,299869,14.21,48,8225,Education Loan,Closed,0,2024-07-01,Approved,Good,1,2,7.22,732401,Android,High Income
+1048,Aditi Desai,58,Female,Visakhapatnam,Andhra Pradesh,Business Owner,276822,688,461888,18.68,24,23211,Education Loan,Active,0,2026-03-17,Approved,Good,0,5,8.38,1000811,iPhone,Premium
+1049,Qais Menon,23,Male,Indore,Madhya Pradesh,Business Owner,234871,883,795928,11.25,60,17404,Education Loan,Active,0,2025-06-20,Pending,Good,2,2,7.41,710479,Android,High Income
+1050,Priya Gupta,47,Female,Pune,Maharashtra,Salaried,143074,635,258395,18.03,60,6565,Medical Emergency,Closed,0,2025-09-26,Approved,Average,2,5,4.59,953629,Desktop,High Income
+1051,Wajid Kumar,36,Male,Kolkata,West Bengal,Self-Employed,235760,673,448652,18.6,60,11539,Personal Loan,Default,1,2024-10-26,Approved,Average,2,0,4.89,596450,Android,High Income
+1052,Chaya Bhat,48,Female,Pune,Maharashtra,Self-Employed,179242,710,144401,14.26,12,12983,Travel Loan,Active,0,2024-04-20,Approved,Good,1,4,7.24,350069,iPhone,High Income
+1053,Jyoti Iyer,21,Female,Nashik,Maharashtra,Freelancer,113815,779,462351,12.63,48,12318,Education Loan,Closed,0,2025-09-16,Approved,Good,1,1,10.82,603380,Android,High Income
+1054,Gaurav Sinha,43,Male,Visakhapatnam,Andhra Pradesh,Freelancer,116655,651,395101,16.13,36,13915,Travel Loan,Closed,0,2025-10-14,Approved,Average,0,4,11.93,981369,iPhone,High Income
+1055,Vaibhav Bhat,35,Male,Lucknow,Uttar Pradesh,Freelancer,113835,837,1817531,10.72,6,312463,Home Loan,Active,0,2023-09-27,Pending,Good,2,2,70.0,967934,Android,High Income
+1056,Aisha Menon,32,Female,Lucknow,Uttar Pradesh,Self-Employed,246179,788,1413278,15.51,48,39698,Car Loan,Active,0,2023-08-24,Pending,Average,3,2,16.13,1210337,iPhone,Premium
+1057,Deepak Nair,46,Male,Kochi,Kerala,Freelancer,36836,502,459184,22.08,36,17555,Business Loan,Active,0,2024-04-23,Approved,Good,2,2,47.66,33402,iPhone,Low Income
+1058,Wajid Mishra,41,Male,Bhopal,Madhya Pradesh,Self-Employed,209778,666,835132,19.81,24,42427,Education Loan,Default,1,2023-08-26,Approved,Good,0,2,20.22,1533108,Android,Premium
+1059,Ramesh Gupta,45,Male,Nashik,Maharashtra,Freelancer,112881,776,430947,13.68,12,38628,Medical Emergency,Closed,0,2025-01-28,Rejected,Good,1,0,34.22,923811,Android,High Income
+1060,Indira Nair,44,Female,Hyderabad,Telangana,Freelancer,96364,730,389282,13.43,12,34848,Education Loan,Closed,0,2026-05-07,Pending,Good,0,5,36.16,435278,Android,Middle Income
+1061,Darshan Nair,29,Male,Visakhapatnam,Andhra Pradesh,Self-Employed,57985,791,652882,14.22,12,58687,Business Loan,Default,1,2023-09-24,Rejected,Poor,3,2,70.0,175858,Desktop,Middle Income
+1062,Rekha Singh,22,Female,Pune,Maharashtra,Salaried,113911,621,141355,19.53,24,7161,Personal Loan,Active,0,2025-11-17,Approved,Average,3,3,6.29,579625,Desktop,High Income
+1063,Kabir Trivedi,35,Male,Bhopal,Madhya Pradesh,Salaried,192727,766,66331,13.21,6,11484,Medical Emergency,Active,0,2023-06-15,Pending,Good,2,3,5.96,277060,iPhone,High Income
+1064,Rohan Gupta,38,Male,Bhopal,Madhya Pradesh,Freelancer,74925,705,630108,14.12,48,17256,Education Loan,Active,0,2025-05-30,Approved,Good,2,5,23.03,212734,iPhone,Middle Income
+1065,Ishan Chatterjee,50,Male,Surat,Gujarat,Business Owner,241263,674,834542,17.88,24,41615,Car Loan,Active,0,2023-07-17,Pending,Good,0,0,17.25,1405710,Desktop,Premium
+1066,Sandhya Mishra,24,Female,Visakhapatnam,Andhra Pradesh,Freelancer,112819,562,398830,24.46,36,15743,Travel Loan,Closed,0,2025-11-05,Rejected,Average,2,0,13.95,805991,Android,High Income
+1067,Abhinav Dubey,35,Male,Hyderabad,Telangana,Freelancer,135804,784,196049,13.47,48,5305,Travel Loan,Active,0,2026-02-14,Approved,Average,4,4,3.91,907764,Android,High Income
+1068,Neha Verma,38,Female,Kolkata,West Bengal,Freelancer,71009,403,1687661,23.09,60,47663,Home Loan,Default,1,2025-12-22,Rejected,Poor,3,0,67.12,491177,Android,Middle Income
+1069,Garima Reddy,42,Female,Chennai,Tamil Nadu,Freelancer,65846,769,1450371,13.3,6,251191,Business Loan,Closed,0,2025-05-18,Rejected,Good,0,2,70.0,332318,iPhone,Middle Income
+1070,Garima Iyer,34,Female,Coimbatore,Tamil Nadu,Salaried,110484,720,405722,12.44,48,10772,Medical Emergency,Active,0,2024-02-23,Approved,Good,2,0,9.75,208060,iPhone,High Income
+1071,Qais Gupta,37,Male,Kolkata,West Bengal,Freelancer,40726,303,284229,24.98,12,27011,Education Loan,Active,0,2023-03-28,Rejected,Poor,8,0,66.32,109089,iPhone,Low Income
+1072,Laxman Kumar,41,Male,Visakhapatnam,Andhra Pradesh,Business Owner,200313,753,403578,14.84,6,70204,Education Loan,Active,0,2023-06-30,Approved,Poor,10,5,35.05,1258860,iPhone,Premium
+1073,Siddhant Menon,58,Male,Surat,Gujarat,Salaried,123747,658,1198495,20.47,12,111291,Home Loan,Active,0,2023-10-30,Approved,Good,1,2,70.0,962712,Android,High Income
+1074,Deepak Iyer,33,Male,Chennai,Tamil Nadu,Self-Employed,239285,844,2495004,10.62,60,53775,Home Loan,Closed,0,2024-10-23,Approved,Good,2,5,22.47,1832317,Desktop,Premium
+1075,Meera Reddy,25,Female,Nagpur,Maharashtra,Business Owner,215513,727,317801,15.19,24,15437,Business Loan,Active,0,2023-07-04,Approved,Good,1,0,7.16,1851963,Desktop,Premium
+1076,Jyoti Sinha,56,Female,Delhi,Delhi,Business Owner,288301,857,1174290,10.29,48,29946,Home Loan,Active,0,2025-10-30,Approved,Good,1,5,10.39,676851,Desktop,High Income
+1077,Amit Nair,49,Male,Nashik,Maharashtra,Self-Employed,135393,690,528625,21.51,24,27296,Education Loan,Default,1,2023-07-13,Approved,Poor,8,0,20.16,545705,Desktop,High Income
+1078,Isha Iyer,59,Female,Pune,Maharashtra,Freelancer,35682,598,950603,25.98,60,28450,Car Loan,Active,0,2024-11-03,Rejected,Poor,7,4,70.0,103744,Android,Low Income
+1079,Zain Menon,53,Male,Chandigarh,Chandigarh,Salaried,115052,658,1216664,17.08,36,43425,Home Loan,Active,0,2025-12-14,Approved,Good,0,4,37.74,765990,Android,High Income
+1080,Anaya Joshi,29,Female,Bhopal,Madhya Pradesh,Business Owner,90436,483,454277,23.09,48,14582,Medical Emergency,Active,0,2024-08-06,Rejected,Average,1,3,16.12,420127,Desktop,Middle Income
+1081,Savita Mishra,36,Female,Kolkata,West Bengal,Business Owner,286971,863,349064,8.78,36,11064,Medical Emergency,Active,0,2023-10-11,Approved,Good,0,1,3.86,1768071,iPhone,Premium
+1082,Zain Dubey,44,Male,Kochi,Kerala,Salaried,155242,563,134049,23.71,24,7067,Travel Loan,Closed,0,2023-02-24,Approved,Good,0,3,4.55,566566,iPhone,High Income
+1083,Harsh Trivedi,44,Male,Jaipur,Rajasthan,Business Owner,71392,591,507792,23.35,60,14417,Car Loan,Active,0,2025-08-18,Approved,Good,1,5,20.19,172767,iPhone,Middle Income
+1084,Nikhil Sharma,37,Male,Lucknow,Uttar Pradesh,Self-Employed,183865,811,456937,10.11,24,21108,Personal Loan,Default,1,2023-08-16,Approved,Average,4,3,11.48,265858,iPhone,High Income
+1085,Yadav Trivedi,57,Male,Jaipur,Rajasthan,Self-Employed,116355,719,804499,12.01,48,21189,Car Loan,Active,0,2025-11-05,Approved,Poor,4,4,18.21,770511,Desktop,High Income
+1086,Gaurav Dubey,23,Male,Surat,Gujarat,Freelancer,58246,782,85420,12.06,24,4023,Travel Loan,Active,0,2024-12-22,Approved,Good,1,1,6.91,123244,Desktop,Middle Income
+1087,Vaishali Verma,50,Female,Nagpur,Maharashtra,Self-Employed,75350,432,138780,26.3,24,7497,Education Loan,Closed,0,2026-01-17,Approved,Average,2,4,9.95,308784,iPhone,Middle Income
+1088,Anjali Rao,39,Female,Chandigarh,Chandigarh,Salaried,191896,669,242948,17.64,36,8739,Travel Loan,Closed,0,2025-10-15,Rejected,Good,0,3,4.55,925686,iPhone,High Income
+1089,Shreya Menon,26,Female,Vadodara,Gujarat,Self-Employed,182992,650,221924,17.93,60,5626,Personal Loan,Closed,0,2023-03-28,Approved,Good,1,2,3.07,668849,Desktop,High Income
+1090,Tina Menon,38,Female,Delhi,Delhi,Salaried,195946,826,1880020,9.62,60,39594,Business Loan,Active,0,2023-05-18,Approved,Good,1,0,20.21,332361,Android,High Income
+1091,Disha Kulkarni,57,Female,Delhi,Delhi,Self-Employed,218012,765,1231008,15.8,6,214725,Car Loan,Active,0,2024-01-17,Rejected,Good,0,0,70.0,554344,iPhone,High Income
+1092,Padma Singh,37,Female,Ahmedabad,Gujarat,Business Owner,106248,813,309902,9.14,6,53035,Education Loan,Default,1,2024-10-16,Approved,Average,3,0,49.92,915054,Desktop,High Income
+1093,Aadhya Kumar,56,Female,Kochi,Kerala,Freelancer,141828,653,422015,21.11,60,11443,Medical Emergency,Active,0,2025-10-08,Approved,Good,0,1,8.07,448235,Android,High Income
+1094,Padma Sinha,44,Female,Nashik,Maharashtra,Self-Employed,200418,876,1135001,8.34,60,23198,Car Loan,Closed,0,2023-06-01,Approved,Average,0,1,11.57,1164855,iPhone,Premium
+1095,Yasmin Trivedi,43,Female,Pune,Maharashtra,Self-Employed,241269,897,316209,8.52,6,54018,Business Loan,Active,0,2024-08-04,Approved,Poor,6,2,22.39,1588207,Android,Premium
+1096,Anita Mishra,38,Female,Pune,Maharashtra,Freelancer,105534,773,138413,12.37,48,3670,Medical Emergency,Closed,0,2023-03-26,Pending,Average,4,2,3.48,790996,Android,High Income
+1097,Amit Sinha,37,Male,Lucknow,Uttar Pradesh,Business Owner,212033,813,336039,8.12,24,15216,Medical Emergency,Active,0,2023-05-30,Approved,Average,3,2,7.18,1451150,Desktop,Premium
+1098,Suresh Reddy,47,Male,Nagpur,Maharashtra,Business Owner,103483,674,969655,19.64,60,25496,Car Loan,Active,0,2024-10-15,Pending,Average,4,4,24.64,311341,Android,High Income
+1099,Pooja Iyer,49,Female,Jaipur,Rajasthan,Self-Employed,65378,425,745270,23.74,36,29137,Education Loan,Active,0,2024-01-24,Approved,Average,4,5,44.57,263952,Android,Middle Income
+1100,Maya Reddy,52,Female,Kolkata,West Bengal,Business Owner,56075,446,1158882,27.67,12,111652,Business Loan,Active,0,2023-01-17,Rejected,Average,3,2,70.0,381380,Android,Middle Income
+1101,Sandhya Iyer,44,Female,Surat,Gujarat,Freelancer,30930,505,608221,22.31,24,31646,Business Loan,Default,1,2023-09-01,Rejected,Poor,7,4,70.0,183362,Android,Low Income
+1102,Harsh Bhat,42,Male,Kochi,Kerala,Freelancer,123954,573,1041769,23.19,48,33498,Business Loan,Default,1,2023-11-02,Approved,Poor,10,4,27.02,679187,Desktop,High Income
+1103,Bhavin Joshi,41,Male,Chennai,Tamil Nadu,Business Owner,211611,839,905426,11.37,48,23564,Business Loan,Closed,0,2023-08-13,Rejected,Good,0,2,11.14,1194659,iPhone,Premium
+1104,Aditi Sharma,59,Female,Nagpur,Maharashtra,Freelancer,110929,796,76924,14.31,48,2114,Medical Emergency,Closed,0,2024-05-11,Approved,Average,3,1,1.91,913793,Android,High Income
+1105,Pradeep Sharma,49,Male,Indore,Madhya Pradesh,Business Owner,89696,611,626195,20.14,48,19102,Education Loan,Closed,0,2026-02-22,Pending,Good,0,4,21.3,208706,iPhone,Middle Income
+1106,Nandini Kulkarni,41,Female,Chennai,Tamil Nadu,Business Owner,289107,786,854407,13.37,48,23078,Car Loan,Active,0,2024-02-29,Approved,Good,1,2,7.98,1978284,Desktop,Premium
+1107,Aisha Dubey,43,Female,Kochi,Kerala,Freelancer,62721,462,996276,25.44,36,39843,Business Loan,Closed,0,2024-12-10,Rejected,Average,2,5,63.52,141434,iPhone,Middle Income
+1108,Akshara Dubey,34,Female,Lucknow,Uttar Pradesh,Freelancer,147293,787,729064,14.78,48,20209,Home Loan,Active,0,2023-04-18,Approved,Poor,6,5,13.72,444146,Android,High Income
+1109,Bhavna Dubey,27,Female,Pune,Maharashtra,Salaried,164271,580,600641,24.44,60,17432,Education Loan,Active,0,2024-04-20,Approved,Average,0,5,10.61,802022,Desktop,High Income
+1110,Ashok Menon,32,Male,Delhi,Delhi,Business Owner,256559,776,201764,12.75,6,34888,Medical Emergency,Active,0,2026-01-17,Approved,Poor,7,3,13.6,1844929,Desktop,Premium
+1111,Sandhya Trivedi,50,Female,Ahmedabad,Gujarat,Self-Employed,69529,569,779776,22.97,24,40827,Education Loan,Default,1,2024-01-31,Approved,Poor,7,4,58.72,453580,Android,Middle Income
+1112,Hema Trivedi,41,Female,Bangalore,Karnataka,Business Owner,225441,674,1501293,17.11,24,74306,Home Loan,Default,1,2024-09-10,Pending,Poor,10,2,32.96,1191274,Desktop,Premium
+1113,Ravi Bhat,36,Male,Delhi,Delhi,Salaried,142000,657,313465,16.96,60,7783,Medical Emergency,Closed,0,2024-03-24,Approved,Poor,8,4,5.48,431577,Android,High Income
+1114,Meera Reddy,59,Female,Chandigarh,Chandigarh,Business Owner,234009,790,331814,15.65,60,8007,Travel Loan,Closed,0,2025-12-17,Rejected,Good,0,4,3.42,1436898,Desktop,Premium
+1115,Riya Sinha,28,Female,Delhi,Delhi,Self-Employed,190130,774,1391235,12.6,36,46608,Car Loan,Active,0,2025-07-17,Approved,Good,2,3,24.51,258338,Android,High Income
+1116,Jyoti Sinha,24,Female,Kochi,Kerala,Business Owner,226362,856,257591,9.23,24,11795,Personal Loan,Active,0,2026-01-13,Rejected,Good,1,5,5.21,633714,Android,High Income
+1117,Manoj Patel,39,Male,Vadodara,Gujarat,Self-Employed,241581,684,388627,20.59,36,14559,Medical Emergency,Active,0,2026-01-09,Approved,Poor,9,3,6.03,668296,Android,High Income
+1118,Pooja Verma,55,Female,Surat,Gujarat,Self-Employed,230803,900,446455,8.89,6,76350,Personal Loan,Closed,0,2025-08-01,Pending,Good,1,1,33.08,1019070,iPhone,Premium
+1119,Harish Rao,28,Male,Delhi,Delhi,Business Owner,211198,846,176178,11.74,12,15631,Personal Loan,Active,0,2025-04-03,Approved,Good,0,1,7.4,592771,iPhone,High Income
+1120,Ramesh Rao,24,Male,Pune,Maharashtra,Freelancer,55692,774,1453924,14.3,60,34056,Business Loan,Closed,0,2024-07-17,Rejected,Poor,6,3,61.15,257549,Android,Middle Income
+1121,Yadav Menon,56,Male,Nagpur,Maharashtra,Salaried,110286,829,324969,10.69,24,15099,Travel Loan,Active,0,2024-04-06,Approved,Good,2,3,13.69,452673,iPhone,High Income
+1122,Laxman Patel,56,Male,Vadodara,Gujarat,Business Owner,196089,771,1034764,12.54,12,92199,Home Loan,Default,1,2024-01-26,Approved,Poor,8,0,47.02,761654,Android,High Income
+1123,Esha Joshi,59,Female,Delhi,Delhi,Salaried,69325,789,342998,14.35,12,30853,Medical Emergency,Active,0,2023-08-29,Approved,Poor,3,1,44.5,199627,Desktop,Middle Income
+1124,Geeta Joshi,34,Female,Surat,Gujarat,Self-Employed,184724,664,588899,20.65,48,18124,Education Loan,Active,0,2025-08-19,Approved,Poor,10,0,9.81,957505,iPhone,High Income
+1125,Farhan Chatterjee,47,Male,Delhi,Delhi,Self-Employed,234314,687,1424803,16.1,48,40452,Business Loan,Active,0,2026-02-01,Approved,Good,2,1,17.26,1547111,Desktop,Premium
+1126,Sheila Dubey,52,Female,Nashik,Maharashtra,Self-Employed,232091,853,2010606,9.41,48,50426,Home Loan,Active,0,2023-06-02,Approved,Good,0,4,21.73,570933,Desktop,High Income
+1127,Cavin Sharma,47,Male,Pune,Maharashtra,Self-Employed,57817,762,1560598,12.6,36,52282,Home Loan,Closed,0,2023-02-02,Rejected,Good,1,5,70.0,355776,Android,Middle Income
+1128,Priya Sharma,54,Female,Ahmedabad,Gujarat,Freelancer,27246,557,275744,26.88,12,26460,Medical Emergency,Default,1,2024-05-31,Approved,Average,1,4,70.0,143007,iPhone,Low Income
+1129,Fiona Kumar,44,Female,Surat,Gujarat,Business Owner,198111,624,1129092,21.94,60,31145,Home Loan,Default,1,2025-02-15,Rejected,Poor,3,0,15.72,624965,iPhone,High Income
+1130,Kavya Sharma,31,Female,Bangalore,Karnataka,Business Owner,271598,761,1486687,14.58,6,258424,Car Loan,Active,0,2023-06-02,Rejected,Poor,10,2,70.0,597647,Desktop,High Income
+1131,Ojaswini Sinha,23,Female,Chennai,Tamil Nadu,Freelancer,27052,406,480278,25.52,60,14243,Travel Loan,Active,0,2026-01-12,Rejected,Average,4,3,52.65,182480,iPhone,Low Income
+1132,Amita Gupta,26,Female,Coimbatore,Tamil Nadu,Freelancer,32038,350,89855,24.62,24,4778,Travel Loan,Active,0,2024-07-13,Rejected,Poor,8,0,14.91,171231,iPhone,Low Income
+1133,Savita Bhat,56,Female,Surat,Gujarat,Business Owner,98690,748,189856,14.34,48,5220,Education Loan,Active,0,2023-11-12,Approved,Good,1,5,5.29,432346,Desktop,Middle Income
+1134,Aisha Bhat,27,Female,Bangalore,Karnataka,Salaried,100810,727,514394,13.44,12,46050,Car Loan,Active,0,2024-12-25,Approved,Good,0,0,45.68,293972,Desktop,High Income
+1135,Vaibhav Joshi,41,Male,Surat,Gujarat,Salaried,96506,611,430026,18.33,48,12706,Personal Loan,Active,0,2024-07-04,Pending,Good,1,1,13.17,172792,iPhone,Middle Income
+1136,Lavanya Gupta,25,Female,Chennai,Tamil Nadu,Business Owner,122341,715,90328,13.2,24,4302,Travel Loan,Closed,0,2023-10-05,Approved,Good,0,3,3.52,312168,iPhone,High Income
+1137,Harsh Chatterjee,60,Male,Surat,Gujarat,Freelancer,82700,571,391330,24.58,48,12883,Travel Loan,Closed,0,2024-10-15,Approved,Good,1,1,15.58,308792,iPhone,Middle Income
+1138,Queenie Nair,41,Female,Surat,Gujarat,Freelancer,132019,701,619011,13.46,48,16748,Business Loan,Closed,0,2024-03-05,Pending,Good,2,3,12.69,942776,iPhone,High Income
+1139,Zara Kumar,47,Female,Nagpur,Maharashtra,Self-Employed,206025,727,130815,12.97,60,2974,Medical Emergency,Active,0,2025-11-03,Approved,Good,2,3,1.44,1620649,Desktop,Premium
+1140,Ojaswini Patel,44,Female,Kochi,Kerala,Salaried,48670,693,236126,17.49,12,21590,Medical Emergency,Default,1,2023-08-05,Approved,Poor,9,2,44.36,117841,Android,Low Income
+1141,Ravi Nair,53,Male,Coimbatore,Tamil Nadu,Self-Employed,156858,691,406282,18.35,48,12008,Travel Loan,Closed,0,2023-08-26,Approved,Average,2,3,7.66,290025,Desktop,High Income
+1142,Eshan Desai,42,Male,Nashik,Maharashtra,Self-Employed,176607,747,279725,13.39,60,6420,Personal Loan,Active,0,2023-08-12,Approved,Average,0,0,3.64,559743,Desktop,High Income
+1143,Aniket Nair,54,Male,Chennai,Tamil Nadu,Self-Employed,126766,786,343118,13.71,36,11678,Education Loan,Closed,0,2025-07-09,Approved,Good,2,4,9.21,406909,Desktop,High Income
+1144,Esha Sharma,34,Female,Lucknow,Uttar Pradesh,Freelancer,123608,532,331484,25.46,12,31579,Travel Loan,Active,0,2024-10-03,Approved,Average,3,4,25.55,870153,Desktop,High Income
+1145,Tina Kulkarni,58,Female,Hyderabad,Telangana,Freelancer,71135,634,403154,19.7,60,10613,Travel Loan,Active,0,2024-09-17,Rejected,Average,2,0,14.92,225080,Android,Middle Income
+1146,Farhan Gupta,53,Male,Surat,Gujarat,Business Owner,206349,685,294776,19.45,36,10872,Education Loan,Closed,0,2023-10-15,Approved,Poor,5,3,5.27,1105730,Android,Premium
+1147,Indira Joshi,24,Female,Chandigarh,Chandigarh,Salaried,147037,569,688861,23.17,48,22143,Education Loan,Active,0,2023-06-19,Approved,Average,3,3,15.06,375377,Desktop,High Income
+1148,Cavin Nair,39,Male,Delhi,Delhi,Freelancer,54470,675,289768,17.73,48,8471,Travel Loan,Active,0,2025-01-21,Approved,Good,0,2,15.55,384744,Desktop,Middle Income
+1149,Cavin Reddy,55,Male,Lucknow,Uttar Pradesh,Business Owner,76847,776,179777,15.32,24,8744,Travel Loan,Default,1,2024-04-30,Rejected,Poor,4,3,11.38,161544,Android,Middle Income
+1150,Aadhya Joshi,48,Female,Chennai,Tamil Nadu,Self-Employed,245743,702,81120,15.25,48,2267,Travel Loan,Active,0,2026-03-18,Approved,Good,2,2,0.92,1106775,iPhone,Premium
+1151,Karthik Menon,24,Male,Ahmedabad,Gujarat,Self-Employed,223874,871,1991903,8.53,24,90570,Home Loan,Closed,0,2025-04-28,Rejected,Good,2,5,40.46,1063540,iPhone,Premium
+1152,Riya Kumar,46,Female,Coimbatore,Tamil Nadu,Freelancer,116056,688,443187,18.73,48,13188,Education Loan,Closed,0,2025-01-03,Approved,Average,3,5,11.36,896405,Android,High Income
+1153,Rita Menon,34,Female,Nagpur,Maharashtra,Freelancer,67318,545,473875,24.03,48,15457,Business Loan,Closed,0,2025-07-30,Pending,Average,0,0,22.96,428298,Android,Middle Income
+1154,Suresh Reddy,50,Male,Mumbai,Maharashtra,Business Owner,103036,567,633399,27.29,24,34537,Car Loan,Active,0,2024-09-17,Approved,Average,1,0,33.52,615594,Desktop,High Income
+1155,Jatin Kumar,27,Male,Mumbai,Maharashtra,Self-Employed,164992,539,1589353,22.8,60,44622,Home Loan,Default,1,2023-09-28,Rejected,Poor,4,3,27.04,927744,iPhone,High Income
+1156,Manish Kulkarni,26,Male,Hyderabad,Telangana,Salaried,102143,688,1302624,21.29,12,121473,Home Loan,Active,0,2025-06-20,Rejected,Average,4,5,70.0,372088,iPhone,High Income
+1157,Yadav Gupta,47,Male,Bhopal,Madhya Pradesh,Business Owner,275434,705,123407,12.35,6,21315,Personal Loan,Closed,0,2023-06-22,Approved,Good,0,1,7.74,1080843,Android,Premium
+1158,Anaya Sharma,40,Female,Lucknow,Uttar Pradesh,Self-Employed,236042,750,460937,13.18,12,41208,Personal Loan,Default,1,2025-01-09,Approved,Poor,4,4,17.46,525306,iPhone,High Income
+1159,Gaurav Sinha,47,Male,Chandigarh,Chandigarh,Self-Employed,239944,770,88268,15.82,6,15397,Travel Loan,Default,1,2024-08-09,Approved,Average,0,3,6.42,1562439,Desktop,Premium
+1160,Hema Kulkarni,26,Female,Kochi,Kerala,Self-Employed,112736,542,626136,23.86,12,59164,Business Loan,Closed,0,2025-06-14,Rejected,Poor,4,2,52.48,932614,Desktop,High Income
+1161,Arjun Nair,26,Male,Vadodara,Gujarat,Salaried,138848,813,668356,10.44,6,114809,Car Loan,Default,1,2025-11-25,Approved,Good,1,2,70.0,748410,Desktop,High Income
+1162,Sunita Bhat,29,Female,Ahmedabad,Gujarat,Salaried,27695,471,830850,26.84,6,149515,Car Loan,Closed,0,2025-10-20,Rejected,Average,4,2,70.0,19533,Desktop,Low Income
+1163,Farhan Verma,37,Male,Hyderabad,Telangana,Salaried,79874,779,56442,14.04,12,5068,Personal Loan,Closed,0,2025-05-08,Approved,Good,0,4,6.34,474352,Android,Middle Income
+1164,Geeta Menon,41,Female,Ahmedabad,Gujarat,Salaried,169824,690,77615,16.72,12,7068,Medical Emergency,Active,0,2024-11-01,Approved,Average,3,2,4.16,525790,Android,High Income
+1165,Priya Bhat,33,Female,Kolkata,West Bengal,Freelancer,121937,818,1334652,8.97,12,116698,Car Loan,Closed,0,2026-01-14,Rejected,Good,1,0,70.0,444315,iPhone,High Income
+1166,Darshan Sharma,45,Male,Kolkata,West Bengal,Salaried,73790,671,615929,21.9,6,109310,Education Loan,Default,1,2025-04-25,Pending,Poor,3,1,70.0,372503,Desktop,Middle Income
+1167,Jyoti Kumar,58,Female,Hyderabad,Telangana,Self-Employed,207042,859,1390806,9.58,6,238320,Business Loan,Active,0,2024-10-30,Rejected,Good,1,3,70.0,1969528,iPhone,Premium
+1168,Mira Nair,25,Female,Lucknow,Uttar Pradesh,Self-Employed,244455,847,721580,10.34,12,63552,Home Loan,Active,0,2025-08-06,Approved,Good,0,3,26.0,1146568,iPhone,Premium
+1169,Nikhil Verma,40,Male,Bhopal,Madhya Pradesh,Salaried,76366,567,180138,22.89,24,9424,Medical Emergency,Default,1,2025-07-15,Approved,Poor,5,0,12.34,312017,Desktop,Middle Income
+1170,Sanjay Reddy,27,Male,Pune,Maharashtra,Salaried,23134,331,694020,26.98,12,66631,Home Loan,Closed,0,2023-05-13,Rejected,Poor,7,0,70.0,10714,Android,Low Income
+1171,Sandhya Kumar,42,Female,Hyderabad,Telangana,Salaried,140847,525,1108394,23.01,60,31252,Business Loan,Default,1,2024-01-19,Approved,Poor,5,2,22.19,425146,iPhone,High Income
+1172,Indira Gupta,23,Female,Bhopal,Madhya Pradesh,Self-Employed,209680,725,1204600,14.0,6,209043,Business Loan,Active,0,2026-01-18,Approved,Good,2,1,70.0,1822787,Android,Premium
+1173,Aadhya Bhat,51,Female,Kochi,Kerala,Business Owner,140186,789,383572,14.01,12,34441,Education Loan,Active,0,2025-12-20,Approved,Average,2,0,24.57,694596,iPhone,High Income
+1174,Suresh Singh,36,Male,Jaipur,Rajasthan,Freelancer,94951,777,1707313,12.22,36,56886,Home Loan,Closed,0,2025-01-04,Approved,Good,2,2,59.91,486979,Desktop,Middle Income
+1175,Amar Bhat,57,Male,Visakhapatnam,Andhra Pradesh,Self-Employed,187615,596,308068,27.02,48,10564,Travel Loan,Active,0,2025-09-05,Approved,Good,0,0,5.63,752021,Android,High Income
+1176,Tina Rao,29,Female,Indore,Madhya Pradesh,Self-Employed,124826,530,1677855,22.13,12,157142,Business Loan,Closed,0,2025-03-21,Rejected,Poor,8,5,70.0,894303,Desktop,High Income
+1177,Darshan Desai,41,Male,Pune,Maharashtra,Self-Employed,231981,892,305433,9.75,60,6452,Medical Emergency,Active,0,2026-04-21,Approved,Average,4,2,2.78,968162,Android,High Income
+1178,Nisha Desai,29,Female,Chennai,Tamil Nadu,Salaried,170165,700,347524,15.4,6,60549,Travel Loan,Closed,0,2025-10-13,Approved,Good,2,4,35.58,309167,Android,High Income
+1179,Akshara Kumar,36,Female,Chandigarh,Chandigarh,Freelancer,47005,625,480787,21.31,60,13090,Personal Loan,Active,0,2023-05-19,Approved,Good,0,1,27.85,186711,iPhone,Low Income
+1180,Divya Sharma,24,Female,Surat,Gujarat,Business Owner,242042,757,617033,15.88,36,21656,Education Loan,Closed,0,2024-04-06,Approved,Average,4,5,8.95,1941079,Android,Premium
+1181,Riya Patel,39,Female,Mumbai,Maharashtra,Freelancer,59226,453,1776780,22.45,36,68270,Home Loan,Default,1,2025-09-15,Approved,Poor,4,2,70.0,411443,Desktop,Middle Income
+1182,Jatin Verma,59,Male,Vadodara,Gujarat,Self-Employed,54039,451,1358322,23.99,60,39068,Home Loan,Active,0,2023-04-12,Rejected,Poor,7,1,70.0,150287,iPhone,Middle Income
+1183,Meera Patel,44,Female,Mumbai,Maharashtra,Business Owner,72971,550,364685,26.94,36,14876,Medical Emergency,Default,1,2023-08-25,Approved,Average,2,0,20.39,348287,iPhone,Middle Income
+1184,Kalpana Dubey,37,Female,Bangalore,Karnataka,Business Owner,98465,589,691292,27.31,36,28337,Car Loan,Active,0,2023-07-18,Approved,Poor,3,1,28.78,494387,Android,Middle Income
+1185,Ojaswini Menon,58,Female,Jaipur,Rajasthan,Salaried,121477,767,1640885,13.67,36,55818,Business Loan,Active,0,2026-03-15,Approved,Good,2,0,45.95,726491,Desktop,High Income
+1186,Arun Reddy,32,Male,Chennai,Tamil Nadu,Self-Employed,90521,464,408154,22.26,36,15642,Personal Loan,Active,0,2023-06-28,Approved,Average,2,5,17.28,135133,iPhone,Middle Income
+1187,Padma Chatterjee,38,Female,Coimbatore,Tamil Nadu,Business Owner,290428,873,376661,8.05,48,9204,Medical Emergency,Active,0,2023-08-05,Approved,Good,2,4,3.17,710143,Desktop,High Income
+1188,Mohan Mishra,43,Male,Vadodara,Gujarat,Freelancer,75206,735,1192050,13.94,6,206830,Business Loan,Closed,0,2024-11-09,Approved,Good,1,0,70.0,307509,Desktop,Middle Income
+1189,Arjun Dubey,38,Male,Chandigarh,Chandigarh,Salaried,108569,655,307750,17.87,60,7793,Travel Loan,Active,0,2024-07-05,Approved,Good,2,3,7.18,536454,Desktop,High Income
+1190,Smita Kumar,33,Female,Nashik,Maharashtra,Self-Employed,146737,748,246036,15.04,6,42823,Travel Loan,Active,0,2023-03-01,Approved,Good,0,4,29.18,796296,Android,High Income
+1191,Pradeep Patel,36,Male,Delhi,Delhi,Business Owner,63253,584,1072489,26.23,36,43342,Car Loan,Active,0,2025-07-02,Rejected,Good,1,3,68.52,411449,Android,Middle Income
+1192,Roshni Mishra,43,Female,Chandigarh,Chandigarh,Self-Employed,107806,546,152062,23.71,12,14357,Education Loan,Active,0,2024-07-05,Pending,Good,0,5,13.32,416773,Desktop,High Income
+1193,Maya Sharma,21,Female,Nagpur,Maharashtra,Self-Employed,209704,694,167319,19.61,24,8483,Personal Loan,Closed,0,2024-12-15,Approved,Average,2,3,4.05,1289526,iPhone,Premium
+1194,Rita Reddy,40,Female,Coimbatore,Tamil Nadu,Business Owner,203219,676,492123,16.04,24,24105,Medical Emergency,Active,0,2024-07-20,Approved,Average,3,0,11.86,1205237,Desktop,Premium
+1195,Mira Iyer,40,Female,Lucknow,Uttar Pradesh,Self-Employed,175605,623,499480,21.4,48,15574,Travel Loan,Active,0,2025-05-07,Approved,Good,1,2,8.87,472028,iPhone,High Income
+1196,Akshara Patel,58,Female,Visakhapatnam,Andhra Pradesh,Self-Employed,129959,613,461512,20.12,36,17179,Medical Emergency,Active,0,2025-08-22,Pending,Poor,5,2,13.22,302344,Android,High Income
+1197,Aditi Mishra,32,Female,Indore,Madhya Pradesh,Salaried,78262,581,211001,23.34,36,8205,Travel Loan,Active,0,2026-04-10,Approved,Good,0,3,10.48,128142,Desktop,Middle Income
+1198,Manoj Rao,53,Male,Hyderabad,Telangana,Business Owner,188893,652,497867,18.48,12,45758,Travel Loan,Active,0,2024-01-05,Approved,Average,3,1,24.22,531752,Android,High Income
+1199,Bhavna Verma,41,Female,Delhi,Delhi,Salaried,138503,640,138397,17.26,48,4012,Travel Loan,Closed,0,2025-05-29,Approved,Good,2,3,2.9,864259,iPhone,High Income
+1200,Kalpana Kulkarni,21,Female,Delhi,Delhi,Self-Employed,231537,745,1413658,15.8,12,128128,Car Loan,Default,1,2024-10-01,Approved,Poor,6,5,55.34,1222153,Android,Premium
+1201,Gaurav Trivedi,58,Male,Kolkata,West Bengal,Self-Employed,57114,423,1256146,23.79,60,35983,Car Loan,Active,0,2025-01-05,Rejected,Poor,5,2,63.0,356994,Android,Middle Income
+1202,Harsh Sharma,35,Male,Jaipur,Rajasthan,Self-Employed,95362,775,554386,12.09,6,95683,Business Loan,Active,0,2023-04-10,Rejected,Average,2,4,70.0,426702,Desktop,Middle Income
+1203,Abhinav Singh,22,Male,Delhi,Delhi,Salaried,129255,727,730030,13.52,36,24780,Business Loan,Closed,0,2025-12-01,Approved,Good,1,5,19.17,305885,iPhone,High Income
+1204,Ishan Singh,53,Male,Bhopal,Madhya Pradesh,Salaried,94109,458,308296,26.71,48,10518,Education Loan,Active,0,2023-03-22,Approved,Average,3,2,11.18,184081,Desktop,Middle Income
+1205,Rita Dubey,42,Female,Jaipur,Rajasthan,Salaried,23342,643,487902,16.53,48,13960,Personal Loan,Default,1,2023-07-27,Approved,Average,4,0,59.81,194677,iPhone,Low Income
+1206,Laxman Desai,37,Male,Nashik,Maharashtra,Salaried,46164,389,202340,27.24,24,11027,Travel Loan,Closed,0,2023-12-16,Rejected,Good,0,0,23.89,41279,iPhone,Low Income
+1207,Indira Joshi,38,Female,Bangalore,Karnataka,Freelancer,131818,675,519692,17.1,36,18554,Education Loan,Closed,0,2023-05-01,Approved,Average,1,0,14.08,338948,Android,High Income
+1208,Ishan Sinha,51,Male,Visakhapatnam,Andhra Pradesh,Business Owner,97516,712,360432,13.52,60,8297,Car Loan,Closed,0,2025-06-21,Rejected,Good,1,0,8.51,315631,Android,Middle Income
+1209,Ravi Chatterjee,21,Male,Coimbatore,Tamil Nadu,Self-Employed,215595,873,1643347,9.35,60,34393,Business Loan,Closed,0,2025-02-27,Approved,Good,2,5,15.95,1845122,Android,Premium
+1210,Rajesh Verma,53,Male,Nagpur,Maharashtra,Business Owner,277912,692,436208,16.45,12,39670,Education Loan,Active,0,2023-06-11,Approved,Average,3,3,14.27,992830,iPhone,High Income
+1211,Queenie Reddy,26,Female,Nagpur,Maharashtra,Business Owner,132853,560,392555,27.88,6,70847,Medical Emergency,Active,0,2024-09-15,Approved,Good,0,4,53.33,849137,Desktop,High Income
+1212,Zain Reddy,42,Male,Chandigarh,Chandigarh,Salaried,78436,632,374931,17.99,48,11011,Travel Loan,Closed,0,2024-11-30,Approved,Good,2,1,14.04,101151,iPhone,Middle Income
+1213,Padma Trivedi,44,Female,Hyderabad,Telangana,Salaried,63032,652,439289,16.84,60,10879,Medical Emergency,Active,0,2024-01-26,Approved,Good,1,1,17.26,339623,Desktop,Middle Income
+1214,Divya Menon,23,Female,Visakhapatnam,Andhra Pradesh,Salaried,138097,734,482352,14.63,36,16633,Business Loan,Active,0,2023-12-29,Approved,Good,2,3,12.04,733025,Desktop,High Income
+1215,Anand Gupta,27,Male,Surat,Gujarat,Freelancer,91074,596,1652310,24.51,12,156649,Business Loan,Closed,0,2026-05-18,Rejected,Average,1,1,70.0,316397,Desktop,Middle Income
+1216,Zara Mishra,41,Female,Kochi,Kerala,Self-Employed,92661,507,1024133,25.75,60,30511,Car Loan,Closed,0,2024-10-22,Approved,Good,2,5,32.93,433907,Desktop,Middle Income
+1217,Cavin Bhat,56,Male,Nagpur,Maharashtra,Business Owner,226748,841,799634,11.58,36,26399,Business Loan,Active,0,2024-06-30,Rejected,Good,2,0,11.64,919225,Android,High Income
+1218,Yasmin Iyer,30,Female,Delhi,Delhi,Freelancer,51738,785,1249159,14.16,6,216875,Car Loan,Active,0,2024-05-01,Rejected,Good,2,4,70.0,303888,Desktop,Middle Income
+1219,Zara Patel,45,Female,Surat,Gujarat,Business Owner,256598,899,312831,10.74,6,53783,Business Loan,Closed,0,2025-01-23,Approved,Average,3,1,20.96,1829150,Desktop,Premium
+1220,Qais Rao,39,Male,Nashik,Maharashtra,Self-Employed,218954,669,2041573,17.12,48,59036,Home Loan,Default,1,2026-04-11,Approved,Poor,7,1,26.96,837492,iPhone,High Income
+1221,Darshan Reddy,30,Male,Delhi,Delhi,Self-Employed,124575,805,372756,8.2,60,7593,Medical Emergency,Active,0,2024-03-26,Approved,Good,2,2,6.1,750916,Android,High Income
+1222,Omkar Verma,47,Male,Kochi,Kerala,Business Owner,74102,578,1891113,23.33,24,99353,Home Loan,Closed,0,2023-01-19,Rejected,Average,3,4,70.0,494334,Android,Middle Income
+1223,Indira Nair,60,Female,Bhopal,Madhya Pradesh,Self-Employed,50453,749,934883,15.54,6,162951,Education Loan,Active,0,2025-07-01,Rejected,Poor,8,4,70.0,366723,iPhone,Middle Income
+1224,Mohan Rao,41,Male,Coimbatore,Tamil Nadu,Salaried,45154,385,332053,27.83,48,11540,Travel Loan,Default,1,2023-08-01,Approved,Poor,6,5,25.56,116203,Android,Low Income
+1225,Vaishali Kumar,30,Female,Mumbai,Maharashtra,Business Owner,237922,734,78452,12.15,12,6975,Personal Loan,Active,0,2025-07-12,Approved,Good,1,3,2.93,1313763,Desktop,Premium
+1226,Hema Chatterjee,22,Female,Surat,Gujarat,Salaried,160203,503,332618,25.85,60,9929,Business Loan,Active,0,2024-09-09,Rejected,Poor,4,2,6.2,919195,Desktop,High Income
+1227,Mohan Reddy,45,Male,Surat,Gujarat,Salaried,144253,580,2066056,25.2,36,82364,Home Loan,Active,0,2025-02-03,Approved,Average,2,5,57.1,964752,Android,High Income
+1228,Arun Patel,21,Male,Visakhapatnam,Andhra Pradesh,Business Owner,190811,780,740512,15.79,60,17925,Car Loan,Active,0,2024-03-28,Approved,Poor,5,1,9.39,392930,Desktop,High Income
+1229,Anita Singh,32,Female,Visakhapatnam,Andhra Pradesh,Salaried,163878,736,202385,14.58,60,4770,Personal Loan,Default,1,2023-09-20,Approved,Poor,10,2,2.91,574486,Desktop,High Income
+1230,Sanjay Desai,60,Male,Bangalore,Karnataka,Self-Employed,123305,748,1582908,13.8,24,75850,Business Loan,Active,0,2024-10-03,Rejected,Average,3,1,61.51,205066,Android,High Income
+1231,Amar Menon,38,Male,Chandigarh,Chandigarh,Self-Employed,218147,837,585331,9.33,36,18703,Education Loan,Active,0,2023-10-14,Approved,Good,2,0,8.57,1088494,Desktop,Premium
+1232,Ravi Kumar,25,Male,Mumbai,Maharashtra,Salaried,172539,796,646191,13.62,6,112017,Business Loan,Closed,0,2024-04-02,Rejected,Good,0,2,64.92,611564,Desktop,High Income
+1233,Sandhya Reddy,53,Female,Coimbatore,Tamil Nadu,Salaried,124014,686,175242,19.01,48,5240,Medical Emergency,Active,0,2023-10-27,Approved,Good,2,4,4.23,891444,Desktop,High Income
+1234,Chaya Patel,35,Female,Nagpur,Maharashtra,Self-Employed,56478,535,400531,24.22,12,37916,Personal Loan,Active,0,2024-10-25,Rejected,Poor,3,0,67.13,440013,Android,Middle Income
+1235,Akshara Iyer,58,Female,Kochi,Kerala,Self-Employed,138739,834,1570146,9.51,6,268997,Business Loan,Closed,0,2025-09-14,Rejected,Good,1,2,70.0,710511,Desktop,High Income
+1236,Omkar Gupta,49,Male,Chennai,Tamil Nadu,Self-Employed,60208,663,815076,19.86,12,75449,Home Loan,Closed,0,2023-08-21,Approved,Average,3,2,70.0,477621,iPhone,Middle Income
+1237,Kalpana Rao,58,Female,Chennai,Tamil Nadu,Business Owner,55884,524,1442243,22.26,12,135166,Business Loan,Closed,0,2025-11-24,Approved,Good,0,2,70.0,194391,iPhone,Middle Income
+1238,Anand Desai,26,Male,Lucknow,Uttar Pradesh,Business Owner,208997,770,960039,15.47,36,33501,Home Loan,Closed,0,2023-12-10,Approved,Good,2,4,16.03,1054740,Desktop,Premium
+1239,Jyoti Joshi,58,Female,Bangalore,Karnataka,Self-Employed,139145,697,156088,16.79,48,4486,Personal Loan,Active,0,2026-05-13,Rejected,Good,0,1,3.22,698985,Android,High Income
+1240,Nikhil Dubey,29,Male,Bhopal,Madhya Pradesh,Salaried,197880,832,488368,9.73,6,83720,Education Loan,Closed,0,2026-03-25,Approved,Good,1,2,42.31,817661,Android,High Income
+1241,Sandhya Iyer,51,Female,Jaipur,Rajasthan,Salaried,94256,706,370328,15.51,12,33514,Education Loan,Active,0,2024-02-25,Approved,Good,2,0,35.56,296623,Desktop,Middle Income
+1242,Garima Bhat,27,Female,Pune,Maharashtra,Business Owner,220806,799,331073,13.01,36,11156,Travel Loan,Closed,0,2026-02-15,Approved,Good,0,3,5.05,1657847,iPhone,Premium
+1243,Farhan Mishra,56,Male,Nagpur,Maharashtra,Freelancer,65193,695,258734,18.07,60,6579,Medical Emergency,Active,0,2024-03-15,Approved,Good,2,1,10.09,152574,Desktop,Middle Income
+1244,Bhavna Mishra,60,Female,Delhi,Delhi,Self-Employed,142001,825,481622,8.02,12,41899,Personal Loan,Active,0,2023-03-19,Approved,Good,1,0,29.51,838613,Desktop,High Income
+1245,Fiona Joshi,54,Female,Kolkata,West Bengal,Salaried,65946,727,155752,13.98,60,3622,Personal Loan,Active,0,2024-04-19,Pending,Average,4,4,5.49,466188,Desktop,Middle Income
+1246,Abhishek Patel,44,Male,Jaipur,Rajasthan,Salaried,61273,444,259418,27.98,24,14236,Travel Loan,Active,0,2026-01-30,Rejected,Good,2,0,23.23,147272,iPhone,Middle Income
+1247,Chaya Iyer,35,Female,Bhopal,Madhya Pradesh,Self-Employed,159212,706,667074,14.3,36,22896,Car Loan,Active,0,2026-01-06,Approved,Good,0,4,14.38,470211,Desktop,High Income
+1248,Zara Reddy,45,Female,Visakhapatnam,Andhra Pradesh,Business Owner,251842,712,290568,15.03,60,6917,Travel Loan,Active,0,2024-03-27,Approved,Good,0,3,2.75,1828885,Desktop,Premium
+1249,Bhavin Menon,43,Male,Coimbatore,Tamil Nadu,Salaried,89035,527,806423,23.72,60,23068,Education Loan,Default,1,2024-03-23,Rejected,Poor,10,2,25.91,285355,Desktop,Middle Income
+1250,Rekha Rao,52,Female,Lucknow,Uttar Pradesh,Self-Employed,232788,711,980683,15.49,12,88741,Home Loan,Active,0,2025-10-05,Rejected,Average,0,0,38.12,1917280,Desktop,Premium
+1251,Cavin Mishra,23,Male,Nagpur,Maharashtra,Freelancer,106352,661,776156,18.95,36,28431,Business Loan,Active,0,2025-12-12,Approved,Good,2,1,26.73,256778,iPhone,High Income
+1252,Ojaswini Patel,53,Female,Chandigarh,Chandigarh,Business Owner,275548,825,226215,11.1,60,4929,Education Loan,Active,0,2024-10-28,Approved,Good,1,4,1.79,711283,iPhone,High Income
+1253,Rekha Mishra,37,Female,Jaipur,Rajasthan,Freelancer,86780,713,1545996,13.37,36,52366,Home Loan,Active,0,2026-03-16,Rejected,Average,2,3,60.34,194313,Android,Middle Income
+1254,Sanjay Iyer,36,Male,Kochi,Kerala,Business Owner,274476,747,437208,12.78,12,39005,Travel Loan,Default,1,2025-12-29,Approved,Poor,5,5,14.21,1584242,Desktop,Premium
+1255,Lavanya Desai,37,Female,Kochi,Kerala,Salaried,124438,550,162966,26.14,24,8791,Personal Loan,Active,0,2026-02-15,Approved,Good,1,2,7.06,787569,iPhone,High Income
+1256,Neha Menon,28,Female,Chandigarh,Chandigarh,Self-Employed,191218,794,566034,14.6,24,27337,Business Loan,Active,0,2024-08-09,Approved,Average,0,3,14.3,843473,iPhone,High Income
+1257,Suresh Chatterjee,47,Male,Bhopal,Madhya Pradesh,Business Owner,272534,882,1220634,8.29,12,106344,Home Loan,Closed,0,2025-01-13,Approved,Good,1,2,39.02,1433019,Desktop,Premium
+1258,Garima Verma,32,Female,Mumbai,Maharashtra,Self-Employed,230781,710,417366,14.65,60,9852,Medical Emergency,Active,0,2023-02-23,Approved,Good,1,4,4.27,612880,iPhone,High Income
+1259,Sanjay Iyer,60,Male,Pune,Maharashtra,Salaried,191660,699,2046845,17.86,24,102048,Home Loan,Default,1,2024-12-31,Approved,Poor,5,0,53.24,236862,iPhone,High Income
+1260,Jyoti Mishra,38,Female,Kochi,Kerala,Business Owner,85419,757,1453224,14.16,36,49780,Business Loan,Active,0,2024-12-12,Approved,Good,2,4,58.28,262351,iPhone,Middle Income
+1261,Nikhil Reddy,40,Male,Chandigarh,Chandigarh,Business Owner,118106,579,324368,23.82,12,30643,Personal Loan,Active,0,2025-05-31,Approved,Poor,10,2,25.95,209576,iPhone,High Income
+1262,Rajesh Mishra,44,Male,Lucknow,Uttar Pradesh,Business Owner,281253,793,842400,13.75,60,19492,Home Loan,Active,0,2025-11-24,Approved,Good,1,5,6.93,1002397,Desktop,Premium
+1263,Isha Mishra,38,Female,Vadodara,Gujarat,Self-Employed,57947,493,383915,22.82,36,14825,Personal Loan,Closed,0,2025-12-31,Rejected,Good,0,1,25.58,126021,Android,Middle Income
+1264,Sanjay Desai,38,Male,Pune,Maharashtra,Business Owner,240606,652,530880,17.4,36,19033,Home Loan,Closed,0,2023-03-06,Approved,Average,2,3,7.91,1961578,iPhone,Premium
+1265,Cavin Gupta,24,Male,Ahmedabad,Gujarat,Business Owner,68713,678,2061390,18.82,24,103731,Home Loan,Active,0,2024-05-21,Rejected,Average,1,3,70.0,332239,Desktop,Middle Income
+1266,Pradeep Reddy,27,Male,Coimbatore,Tamil Nadu,Self-Employed,163948,699,977512,20.09,12,90593,Car Loan,Default,1,2024-09-03,Approved,Poor,4,2,55.26,704605,Android,High Income
+1267,Kavya Rao,28,Female,Jaipur,Rajasthan,Business Owner,135069,507,550923,23.0,36,21326,Car Loan,Default,1,2026-05-06,Rejected,Good,2,3,15.79,921846,Android,High Income
+1268,Anaya Kumar,36,Female,Chennai,Tamil Nadu,Business Owner,73960,751,377749,14.47,6,65641,Travel Loan,Closed,0,2024-10-10,Approved,Average,1,3,70.0,221988,Desktop,Middle Income
+1269,Indira Rao,22,Female,Surat,Gujarat,Freelancer,119948,568,304438,23.5,60,8669,Personal Loan,Closed,0,2024-10-24,Approved,Good,0,4,7.23,564552,Desktop,High Income
+1270,Mira Joshi,56,Female,Chennai,Tamil Nadu,Salaried,159234,579,188070,24.7,48,6204,Travel Loan,Default,1,2023-02-08,Approved,Poor,9,5,3.9,394546,Desktop,High Income
+1271,Anaya Joshi,36,Female,Indore,Madhya Pradesh,Salaried,192566,775,1599053,15.28,60,38276,Home Loan,Closed,0,2023-07-17,Approved,Good,2,2,19.88,315830,Desktop,High Income
+1272,Amit Gupta,32,Male,Delhi,Delhi,Self-Employed,68063,648,349374,17.15,60,8711,Personal Loan,Active,0,2024-03-28,Rejected,Average,2,0,12.8,292075,Desktop,Middle Income
+1273,Rajesh Rao,52,Male,Bangalore,Karnataka,Business Owner,259982,813,1759185,8.24,36,55321,Business Loan,Active,0,2024-09-14,Rejected,Good,2,0,21.28,647614,Android,High Income
+1274,Prabhu Singh,27,Male,Jaipur,Rajasthan,Business Owner,99665,498,1695434,25.16,60,49922,Home Loan,Active,0,2025-05-24,Pending,Poor,8,5,50.09,340501,Android,Middle Income
+1275,Ashok Mishra,46,Male,Coimbatore,Tamil Nadu,Freelancer,111184,580,1129063,25.2,24,60373,Business Loan,Closed,0,2024-10-24,Pending,Poor,9,5,54.3,651504,Desktop,High Income
+1276,Tarun Mishra,34,Male,Surat,Gujarat,Freelancer,72187,631,100205,18.68,60,2581,Education Loan,Active,0,2024-03-30,Approved,Good,1,0,3.58,257461,Android,Middle Income
+1277,Neha Iyer,56,Female,Coimbatore,Tamil Nadu,Self-Employed,64716,419,790263,24.76,24,42082,Home Loan,Active,0,2026-03-11,Rejected,Poor,4,4,65.03,309609,Android,Middle Income
+1278,Anand Chatterjee,51,Male,Chennai,Tamil Nadu,Business Owner,266453,880,1918648,10.76,6,329884,Business Loan,Closed,0,2024-12-13,Rejected,Good,0,0,70.0,1201265,iPhone,Premium
+1279,Pooja Nair,59,Female,Mumbai,Maharashtra,Business Owner,64189,556,1432314,25.15,48,47611,Car Loan,Active,0,2026-05-03,Approved,Good,2,3,70.0,333631,Desktop,Middle Income
+1280,Manish Menon,39,Male,Surat,Gujarat,Self-Employed,74652,572,1763038,22.5,6,313421,Business Loan,Active,0,2026-02-19,Rejected,Average,1,1,70.0,352141,Android,Middle Income
+1281,Fiona Sinha,33,Female,Kochi,Kerala,Self-Employed,103521,536,439121,23.6,60,12530,Education Loan,Default,1,2024-01-26,Pending,Poor,9,2,12.1,565227,iPhone,High Income
+1282,Smita Sharma,40,Female,Chennai,Tamil Nadu,Freelancer,105769,726,147057,14.49,12,13237,Education Loan,Closed,0,2024-05-12,Approved,Average,0,5,12.52,257187,Desktop,High Income
+1283,Mohan Sharma,42,Male,Hyderabad,Telangana,Freelancer,83990,641,2051919,16.14,48,58299,Home Loan,Closed,0,2023-02-07,Rejected,Average,4,5,69.41,174106,iPhone,Middle Income
+1284,Ravi Verma,24,Male,Kolkata,West Bengal,Self-Employed,246881,828,293773,10.47,60,6309,Personal Loan,Default,1,2024-08-22,Pending,Poor,8,0,2.56,540010,Desktop,High Income
+1285,Savita Kulkarni,53,Female,Hyderabad,Telangana,Freelancer,88525,705,917071,14.13,48,25120,Home Loan,Closed,0,2025-09-30,Pending,Good,2,2,28.38,274886,iPhone,Middle Income
+1286,Vikram Bhat,43,Male,Chandigarh,Chandigarh,Freelancer,55959,656,378095,17.66,24,18813,Personal Loan,Closed,0,2023-11-07,Rejected,Good,2,2,33.62,218270,iPhone,Middle Income
+1287,Wanda Gupta,26,Female,Surat,Gujarat,Self-Employed,149401,623,427557,19.44,48,12883,Education Loan,Active,0,2023-10-10,Approved,Good,2,5,8.62,412137,iPhone,High Income
+1288,Jatin Gupta,57,Male,Chennai,Tamil Nadu,Freelancer,33888,585,112069,25.2,12,10662,Medical Emergency,Closed,0,2025-06-26,Approved,Average,3,3,31.46,84520,Desktop,Low Income
+1289,Meera Rao,27,Female,Pune,Maharashtra,Self-Employed,46867,690,759651,21.92,48,23900,Business Loan,Active,0,2025-09-03,Approved,Average,2,0,51.0,185392,Android,Low Income
+1290,Aadhya Bhat,32,Female,Surat,Gujarat,Business Owner,174216,570,567590,22.98,36,21965,Home Loan,Default,1,2024-02-20,Approved,Poor,9,1,12.61,978427,Android,High Income
+1291,Ashok Reddy,60,Male,Nagpur,Maharashtra,Freelancer,138609,734,524533,15.55,6,91429,Education Loan,Closed,0,2026-01-03,Rejected,Good,2,4,65.96,822650,Desktop,High Income
+1292,Prabhu Singh,49,Male,Nashik,Maharashtra,Salaried,84414,665,70579,19.23,48,2118,Medical Emergency,Closed,0,2024-08-08,Approved,Good,1,3,2.51,259674,iPhone,Middle Income
+1293,Jatin Desai,60,Male,Delhi,Delhi,Self-Employed,161524,830,312488,9.81,6,53581,Medical Emergency,Closed,0,2025-07-12,Approved,Good,1,3,33.17,539173,Android,High Income
+1294,Laxman Sinha,33,Male,Nashik,Maharashtra,Salaried,85557,565,467588,26.15,12,44702,Medical Emergency,Default,1,2023-06-24,Approved,Average,3,5,52.25,290286,Desktop,Middle Income
+1295,Aditi Trivedi,60,Female,Chennai,Tamil Nadu,Business Owner,194269,694,2413132,16.26,24,118454,Home Loan,Active,0,2025-05-09,Rejected,Poor,5,5,60.97,253802,iPhone,High Income
+1296,Aditi Reddy,39,Female,Chennai,Tamil Nadu,Salaried,54490,503,182703,22.02,6,32435,Travel Loan,Active,0,2026-04-20,Rejected,Good,1,1,59.52,213704,Desktop,Middle Income
+1297,Jyoti Menon,49,Female,Bangalore,Karnataka,Salaried,84150,680,342316,17.67,12,31329,Medical Emergency,Default,1,2026-03-29,Approved,Poor,3,1,37.23,117003,Desktop,Middle Income
+1298,Bhavna Kumar,24,Female,Hyderabad,Telangana,Business Owner,96726,482,1586059,26.03,60,47515,Business Loan,Active,0,2024-09-04,Rejected,Poor,8,0,49.12,148824,iPhone,Middle Income
+1299,Esha Kumar,48,Female,Kochi,Kerala,Salaried,96764,641,193874,16.81,24,9567,Medical Emergency,Closed,0,2025-12-19,Approved,Average,0,4,9.89,482587,Android,Middle Income
+1300,Aditi Joshi,39,Female,Vadodara,Gujarat,Freelancer,59034,669,942084,19.45,12,87021,Business Loan,Closed,0,2024-08-17,Rejected,Average,1,4,70.0,222013,Android,Middle Income
+1301,Arun Sharma,50,Male,Hyderabad,Telangana,Self-Employed,249600,807,147702,12.0,24,6952,Education Loan,Active,0,2023-05-19,Approved,Good,2,2,2.79,1033552,iPhone,Premium
+1302,Maya Mishra,41,Female,Mumbai,Maharashtra,Salaried,199787,670,348278,18.05,48,10239,Medical Emergency,Active,0,2023-10-06,Pending,Poor,10,3,5.12,237285,iPhone,High Income
+1303,Yadav Reddy,55,Male,Indore,Madhya Pradesh,Business Owner,255518,858,79371,9.66,48,2000,Medical Emergency,Active,0,2024-11-10,Approved,Good,0,4,0.78,1937583,iPhone,Premium
+1304,Deepak Iyer,22,Male,Indore,Madhya Pradesh,Business Owner,214236,786,1470222,15.37,36,51232,Business Loan,Default,1,2023-03-06,Approved,Poor,7,5,23.91,1159553,iPhone,Premium
+1305,Shreya Dubey,36,Female,Chandigarh,Chandigarh,Business Owner,267437,893,834007,9.21,12,73016,Business Loan,Closed,0,2025-09-15,Approved,Poor,10,4,27.3,552292,Desktop,High Income
+1306,Pradeep Chatterjee,51,Male,Coimbatore,Tamil Nadu,Freelancer,126650,667,101512,16.86,48,2921,Travel Loan,Default,1,2025-12-05,Approved,Poor,10,3,2.31,948344,Android,High Income
+1307,Naveen Patel,59,Male,Bangalore,Karnataka,Freelancer,86194,423,395497,22.62,60,11063,Travel Loan,Active,0,2024-08-09,Approved,Poor,8,1,12.84,200949,iPhone,Middle Income
+1308,Anaya Reddy,28,Female,Ahmedabad,Gujarat,Self-Employed,81286,540,1373620,22.69,48,43793,Business Loan,Active,0,2024-05-16,Approved,Good,2,2,53.88,400984,Android,Middle Income
+1309,Naveen Joshi,42,Male,Kochi,Kerala,Business Owner,63297,466,76453,22.17,6,13578,Medical Emergency,Default,1,2024-10-01,Approved,Poor,10,4,21.45,286449,iPhone,Middle Income
+1310,Amar Mishra,26,Male,Nashik,Maharashtra,Self-Employed,64357,757,425469,13.87,60,9871,Education Loan,Active,0,2025-01-14,Approved,Poor,5,4,15.34,235293,iPhone,Middle Income
+1311,Akshay Chatterjee,41,Male,Nashik,Maharashtra,Business Owner,57933,433,1303806,24.85,36,51735,Car Loan,Active,0,2023-08-08,Rejected,Average,4,0,70.0,312696,iPhone,Middle Income
+1312,Naveen Mishra,50,Male,Surat,Gujarat,Business Owner,112541,817,1511612,8.97,36,48047,Home Loan,Closed,0,2026-01-20,Approved,Good,1,4,42.69,558823,Desktop,High Income
+1313,Ashok Kumar,57,Male,Nagpur,Maharashtra,Salaried,175232,805,404795,9.85,36,13033,Business Loan,Active,0,2025-10-09,Approved,Good,2,3,7.44,543312,Desktop,High Income
+1314,Nikhil Rao,29,Male,Visakhapatnam,Andhra Pradesh,Salaried,58463,738,811326,12.6,36,27180,Business Loan,Active,0,2024-09-15,Approved,Average,2,4,46.49,456284,iPhone,Middle Income
+1315,Shreya Sinha,21,Female,Bhopal,Madhya Pradesh,Business Owner,272202,682,243579,21.12,48,7558,Personal Loan,Default,1,2023-03-05,Pending,Poor,8,0,2.78,1091835,Android,Premium
+1316,Zara Sinha,46,Female,Indore,Madhya Pradesh,Business Owner,156439,695,1889337,18.61,12,173763,Home Loan,Active,0,2023-09-15,Rejected,Poor,9,1,70.0,502483,Android,High Income
+1317,Rohan Sharma,30,Male,Nagpur,Maharashtra,Business Owner,85592,443,268028,22.82,36,10350,Travel Loan,Closed,0,2026-02-04,Pending,Poor,10,4,12.09,322363,iPhone,Middle Income
+1318,Chaya Nair,32,Female,Vadodara,Gujarat,Salaried,171503,755,1993444,15.39,48,55873,Home Loan,Active,0,2025-01-24,Approved,Good,0,4,32.58,706743,Android,High Income
+1319,Zara Kumar,30,Female,Coimbatore,Tamil Nadu,Freelancer,85940,664,385485,16.47,12,35061,Business Loan,Closed,0,2024-10-01,Approved,Good,2,4,40.8,403892,Desktop,Middle Income
+1320,Darshan Mishra,21,Male,Nagpur,Maharashtra,Business Owner,184391,740,1182934,14.3,24,56963,Car Loan,Active,0,2026-02-28,Pending,Good,2,5,30.89,518841,iPhone,High Income
+1321,Yadav Dubey,58,Male,Chennai,Tamil Nadu,Salaried,192050,649,257248,20.85,24,13199,Business Loan,Default,1,2024-07-29,Approved,Average,2,2,6.87,338976,iPhone,High Income
+1322,Priya Singh,59,Female,Chennai,Tamil Nadu,Self-Employed,212793,764,1047886,13.48,60,24100,Home Loan,Active,0,2023-11-12,Approved,Good,0,1,11.33,1748946,iPhone,Premium
+1323,Anaya Kulkarni,36,Female,Nashik,Maharashtra,Self-Employed,95274,695,413929,20.41,60,11061,Car Loan,Active,0,2025-12-26,Approved,Average,3,2,11.61,349700,Android,Middle Income
+1324,Yasmin Kulkarni,51,Female,Ahmedabad,Gujarat,Self-Employed,179052,722,285311,12.05,36,9483,Travel Loan,Closed,0,2025-06-03,Approved,Good,2,5,5.3,571015,Desktop,High Income
+1325,Bhavna Iyer,38,Female,Hyderabad,Telangana,Freelancer,110766,799,404047,13.56,60,9309,Travel Loan,Closed,0,2024-10-03,Approved,Good,2,5,8.4,388656,Desktop,High Income
+1326,Abhishek Sharma,25,Male,Mumbai,Maharashtra,Business Owner,75611,668,468591,16.62,12,42653,Education Loan,Active,0,2024-03-20,Approved,Average,0,4,56.41,444250,Desktop,Middle Income
+1327,Amar Singh,26,Male,Bhopal,Madhya Pradesh,Self-Employed,138555,836,346783,11.06,12,30658,Medical Emergency,Active,0,2024-07-20,Rejected,Good,0,5,22.13,675470,iPhone,High Income
+1328,Sheila Verma,25,Female,Ahmedabad,Gujarat,Salaried,120348,698,185391,18.0,24,9255,Personal Loan,Default,1,2024-01-01,Approved,Poor,6,4,7.69,611707,Desktop,High Income
+1329,Divya Gupta,55,Female,Vadodara,Gujarat,Self-Employed,200947,814,850151,8.42,24,38613,Education Loan,Default,1,2025-10-16,Approved,Poor,7,3,19.22,539352,Android,High Income
+1330,Amit Kulkarni,38,Male,Pune,Maharashtra,Freelancer,143570,700,1683956,14.3,36,57799,Business Loan,Closed,0,2023-01-07,Approved,Average,0,4,40.26,436817,iPhone,High Income
+1331,Pooja Sinha,55,Female,Chandigarh,Chandigarh,Freelancer,114369,655,389253,18.4,6,68401,Medical Emergency,Active,0,2023-12-28,Approved,Poor,7,5,59.81,412987,Desktop,High Income
+1332,Gaurav Rao,40,Male,Surat,Gujarat,Salaried,185312,683,279629,18.92,60,7241,Medical Emergency,Default,1,2025-03-07,Approved,Good,2,1,3.91,712997,Android,High Income
+1333,Lavanya Mishra,49,Female,Mumbai,Maharashtra,Salaried,108941,528,72447,24.03,36,2843,Medical Emergency,Closed,0,2026-04-01,Approved,Average,4,1,2.61,977048,Android,High Income
+1334,Amit Gupta,52,Male,Mumbai,Maharashtra,Business Owner,287811,885,1970726,10.47,60,42329,Home Loan,Active,0,2023-12-16,Approved,Good,0,3,14.71,1781833,Desktop,Premium
+1335,Sanjay Singh,52,Male,Bhopal,Madhya Pradesh,Self-Employed,56543,503,488250,24.56,60,14205,Travel Loan,Closed,0,2023-04-04,Rejected,Average,1,2,25.12,211794,Desktop,Middle Income
+1336,Darshan Kumar,28,Male,Ahmedabad,Gujarat,Self-Employed,238587,756,1460580,12.67,12,130229,Car Loan,Active,0,2023-11-20,Approved,Good,2,4,54.58,1288803,Android,Premium
+1337,Shreya Sharma,21,Female,Chennai,Tamil Nadu,Salaried,190853,803,827191,11.55,36,27297,Education Loan,Closed,0,2023-03-19,Approved,Good,1,1,14.3,383027,Desktop,High Income
+1338,Amar Dubey,60,Male,Bangalore,Karnataka,Freelancer,70593,614,902449,16.03,6,157518,Home Loan,Closed,0,2024-03-02,Pending,Poor,6,3,70.0,428447,iPhone,Middle Income
+1339,Pradeep Singh,30,Male,Nagpur,Maharashtra,Business Owner,96222,481,78326,26.02,60,2346,Personal Loan,Active,0,2023-04-18,Approved,Poor,10,0,2.44,154746,Desktop,Middle Income
+1340,Suresh Sharma,52,Male,Coimbatore,Tamil Nadu,Salaried,38575,420,1157250,26.33,24,62539,Business Loan,Closed,0,2023-07-20,Rejected,Average,0,2,70.0,64711,Android,Low Income
+1341,Anita Kulkarni,35,Female,Bangalore,Karnataka,Business Owner,203378,774,251981,12.22,12,22414,Education Loan,Active,0,2025-01-04,Pending,Good,2,1,11.02,1825444,iPhone,Premium
+1342,Darshan Gupta,23,Male,Visakhapatnam,Andhra Pradesh,Salaried,93558,469,580854,22.67,36,22384,Education Loan,Closed,0,2024-04-15,Approved,Poor,5,4,23.93,389803,Android,Middle Income
+1343,Nandini Dubey,34,Female,Visakhapatnam,Andhra Pradesh,Business Owner,269411,768,274453,13.12,60,6261,Medical Emergency,Active,0,2023-01-11,Rejected,Good,2,1,2.32,1703137,iPhone,Premium
+1344,Amit Dubey,53,Male,Delhi,Delhi,Business Owner,189230,701,415247,13.92,6,72044,Travel Loan,Active,0,2023-09-29,Approved,Good,2,3,38.07,428596,iPhone,High Income
+1345,Geeta Kumar,22,Female,Nagpur,Maharashtra,Freelancer,46207,660,1386210,18.76,48,41272,Business Loan,Closed,0,2025-08-08,Approved,Poor,9,1,70.0,102103,Desktop,Low Income
+1346,Yadav Kumar,45,Male,Indore,Madhya Pradesh,Salaried,97749,618,371127,20.52,48,11396,Medical Emergency,Closed,0,2025-11-20,Approved,Average,2,5,11.66,128737,Desktop,Middle Income
+1347,Kavya Singh,45,Female,Chandigarh,Chandigarh,Business Owner,212302,660,1859316,18.19,48,54802,Home Loan,Closed,0,2023-08-21,Approved,Good,1,1,25.81,1631694,Desktop,Premium
+1348,Akshara Sinha,34,Female,Jaipur,Rajasthan,Freelancer,71230,536,390607,25.02,6,69933,Education Loan,Active,0,2025-12-25,Approved,Average,0,3,70.0,472152,Desktop,Middle Income
+1349,Indira Joshi,44,Female,Bangalore,Karnataka,Self-Employed,160028,544,1104761,22.48,6,196386,Home Loan,Closed,0,2023-02-16,Approved,Average,1,4,70.0,857746,iPhone,High Income
+1350,Yasmin Mishra,29,Female,Nagpur,Maharashtra,Freelancer,80067,627,202838,20.43,12,18831,Personal Loan,Active,0,2024-12-03,Approved,Poor,8,3,23.52,403407,Desktop,Middle Income
+1351,Lavanya Sinha,54,Female,Kochi,Kerala,Business Owner,170063,655,210691,19.4,12,19456,Travel Loan,Active,0,2024-08-05,Approved,Good,0,1,11.44,570274,iPhone,High Income
+1352,Wajid Verma,55,Male,Kolkata,West Bengal,Self-Employed,85969,762,466524,14.77,12,42057,Medical Emergency,Default,1,2025-01-27,Approved,Poor,5,3,48.92,236528,Android,Middle Income
+1353,Siddharth Patel,41,Male,Chandigarh,Chandigarh,Self-Employed,137757,729,1619130,14.16,24,77861,Home Loan,Default,1,2023-11-16,Approved,Poor,5,3,56.52,535772,Android,High Income
+1354,Vaishali Desai,51,Female,Kolkata,West Bengal,Self-Employed,249604,794,455136,14.91,60,10806,Education Loan,Active,0,2025-04-02,Approved,Good,0,2,4.33,552000,Desktop,High Income
+1355,Kabir Bhat,26,Male,Indore,Madhya Pradesh,Salaried,179423,828,665869,8.78,24,30352,Business Loan,Default,1,2024-02-03,Approved,Poor,4,4,16.92,613583,iPhone,High Income
+1356,Smita Joshi,53,Female,Delhi,Delhi,Freelancer,77108,475,487585,26.3,36,19723,Education Loan,Active,0,2025-06-28,Approved,Poor,4,1,25.58,481604,Desktop,Middle Income
+1357,Indira Desai,31,Female,Vadodara,Gujarat,Business Owner,86586,700,935754,14.39,24,45100,Home Loan,Closed,0,2023-01-14,Approved,Good,2,3,52.09,146372,iPhone,Middle Income
+1358,Garima Verma,56,Female,Nashik,Maharashtra,Self-Employed,92234,495,1461543,26.99,36,59659,Car Loan,Closed,0,2024-04-04,Approved,Average,4,5,64.68,342982,Android,Middle Income
+1359,Deepak Iyer,40,Male,Nagpur,Maharashtra,Salaried,191393,840,288085,11.57,36,9509,Education Loan,Active,0,2025-01-10,Pending,Average,3,0,4.97,827983,Desktop,High Income
+1360,Queenie Menon,37,Female,Nagpur,Maharashtra,Salaried,117832,762,493170,14.93,24,23895,Personal Loan,Default,1,2023-04-19,Approved,Poor,5,2,20.28,371241,iPhone,High Income
+1361,Garima Bhat,24,Female,Kolkata,West Bengal,Freelancer,94417,727,606459,15.75,60,14667,Business Loan,Default,1,2024-09-08,Approved,Poor,8,2,15.53,459120,iPhone,Middle Income
+1362,Divya Mishra,58,Female,Chandigarh,Chandigarh,Self-Employed,43381,370,1301430,25.11,36,51820,Car Loan,Active,0,2025-12-12,Rejected,Good,0,1,70.0,151448,Desktop,Low Income
+1363,Ishan Reddy,25,Male,Hyderabad,Telangana,Self-Employed,44555,545,240090,24.09,12,22713,Medical Emergency,Active,0,2024-09-15,Rejected,Average,2,1,50.98,191094,Android,Low Income
+1364,Manish Gupta,30,Male,Jaipur,Rajasthan,Freelancer,41429,407,272720,22.78,60,7653,Personal Loan,Default,1,2024-02-07,Rejected,Good,1,3,18.47,16145,Android,Low Income
+1365,Abhinav Trivedi,58,Male,Delhi,Delhi,Business Owner,81174,529,321542,22.26,6,57122,Car Loan,Active,0,2023-03-01,Rejected,Poor,5,5,70.0,284304,Android,Middle Income
+1366,Aniket Iyer,58,Male,Chandigarh,Chandigarh,Freelancer,46044,556,707138,26.68,48,24114,Business Loan,Default,1,2024-01-28,Approved,Poor,3,4,52.37,61884,iPhone,Low Income
+1367,Cavin Mishra,21,Male,Hyderabad,Telangana,Self-Employed,172171,743,588236,13.47,36,19953,Business Loan,Default,1,2025-11-19,Approved,Poor,9,3,11.59,424682,Android,High Income
+1368,Pooja Chatterjee,28,Female,Nashik,Maharashtra,Salaried,156243,569,904548,24.97,48,29977,Car Loan,Default,1,2026-05-14,Approved,Poor,9,2,19.19,679142,Desktop,High Income
+1369,Yasmin Reddy,35,Female,Kochi,Kerala,Business Owner,126176,719,490956,12.76,36,16485,Personal Loan,Active,0,2025-06-16,Pending,Good,2,0,13.07,615623,Desktop,High Income
+1370,Arun Gupta,46,Male,Surat,Gujarat,Salaried,64229,433,1210162,24.18,12,114537,Home Loan,Active,0,2026-04-06,Rejected,Poor,10,2,70.0,474076,Desktop,Middle Income
+1371,Amita Kulkarni,43,Female,Nagpur,Maharashtra,Business Owner,177017,761,288359,13.12,6,49915,Travel Loan,Active,0,2023-04-19,Approved,Poor,3,0,28.2,973637,Android,High Income
+1372,Yasmin Sharma,32,Female,Surat,Gujarat,Freelancer,45019,455,448548,25.73,6,80467,Personal Loan,Active,0,2025-10-01,Rejected,Average,2,5,70.0,135521,Desktop,Low Income
+1373,Ojaswini Chatterjee,55,Female,Kochi,Kerala,Salaried,28283,520,251132,27.28,36,10290,Personal Loan,Active,0,2023-12-03,Approved,Good,2,5,36.38,84441,iPhone,Low Income
+1374,Sandhya Desai,45,Female,Nagpur,Maharashtra,Salaried,169121,845,1637333,9.96,48,41495,Business Loan,Closed,0,2026-04-25,Approved,Good,1,2,24.54,718721,iPhone,High Income
+1375,Anaya Desai,41,Female,Delhi,Delhi,Salaried,174786,523,1031647,22.77,60,28946,Car Loan,Closed,0,2025-04-23,Rejected,Good,1,2,16.56,574725,iPhone,High Income
+1376,Abhinav Nair,36,Male,Jaipur,Rajasthan,Freelancer,102664,543,209861,27.46,6,37830,Personal Loan,Default,1,2026-03-09,Approved,Poor,10,5,36.85,642995,Desktop,High Income
+1377,Mira Sharma,51,Female,Visakhapatnam,Andhra Pradesh,Salaried,102972,693,504945,19.42,36,18616,Car Loan,Active,0,2024-09-05,Approved,Average,2,1,18.08,844693,iPhone,High Income
+1378,Anita Dubey,25,Female,Kochi,Kerala,Self-Employed,115328,635,1043112,16.29,12,94785,Business Loan,Closed,0,2023-05-18,Rejected,Average,4,2,70.0,486643,Desktop,High Income
+1379,Hema Rao,43,Female,Bangalore,Karnataka,Freelancer,91144,553,857148,24.6,12,81300,Business Loan,Active,0,2025-11-23,Rejected,Average,4,1,70.0,109753,Android,Middle Income
+1380,Rita Reddy,38,Female,Kochi,Kerala,Business Owner,295009,794,323819,14.91,12,29213,Personal Loan,Default,1,2024-10-14,Approved,Average,2,3,9.9,1360378,Android,Premium
+1381,Ishan Iyer,39,Male,Chennai,Tamil Nadu,Freelancer,115027,807,738149,8.94,12,64531,Home Loan,Closed,0,2023-03-17,Approved,Good,2,3,56.1,642519,Android,High Income
+1382,Harish Gupta,22,Male,Ahmedabad,Gujarat,Freelancer,111333,781,72141,12.7,60,1630,Travel Loan,Default,1,2024-09-02,Approved,Poor,4,2,1.46,830823,Android,High Income
+1383,Disha Kumar,46,Female,Pune,Maharashtra,Self-Employed,69342,692,323656,20.41,60,8648,Personal Loan,Closed,0,2023-09-08,Rejected,Good,0,1,12.47,414479,iPhone,Middle Income
+1384,Roshni Kulkarni,36,Female,Vadodara,Gujarat,Self-Employed,77821,454,1221646,23.05,36,47321,Car Loan,Active,0,2025-05-17,Rejected,Average,0,2,60.81,386127,iPhone,Middle Income
+1385,Harish Gupta,44,Male,Nagpur,Maharashtra,Freelancer,132658,657,273000,16.13,60,6657,Business Loan,Closed,0,2025-02-26,Approved,Average,1,2,5.02,779577,iPhone,High Income
+1386,Yasmin Singh,55,Female,Jaipur,Rajasthan,Business Owner,151835,504,367946,27.46,24,20094,Education Loan,Active,0,2024-10-11,Approved,Good,0,3,13.23,862021,Desktop,High Income
+1387,Anjali Iyer,26,Female,Nagpur,Maharashtra,Business Owner,243184,755,1185765,15.71,6,206781,Car Loan,Active,0,2024-10-31,Rejected,Good,2,5,70.0,1648668,iPhone,Premium
+1388,Cavin Patel,32,Male,Nashik,Maharashtra,Self-Employed,40806,505,957922,23.2,48,30807,Car Loan,Active,0,2025-04-20,Approved,Poor,5,4,70.0,184766,iPhone,Low Income
+1389,Kalpana Gupta,37,Female,Chennai,Tamil Nadu,Freelancer,129795,644,485456,17.19,12,44319,Education Loan,Closed,0,2024-04-13,Approved,Average,0,0,34.15,785661,Android,High Income
+1390,Anita Iyer,31,Female,Delhi,Delhi,Business Owner,212006,759,686775,14.4,24,33103,Home Loan,Active,0,2023-08-31,Approved,Good,1,5,15.61,1536305,Android,Premium
+1391,Pradeep Iyer,39,Male,Nagpur,Maharashtra,Business Owner,84130,620,652075,21.14,24,33552,Business Loan,Active,0,2024-04-27,Approved,Average,0,2,39.88,237258,Desktop,Middle Income
+1392,Geeta Bhat,58,Female,Nashik,Maharashtra,Salaried,22705,540,681150,22.8,60,19123,Car Loan,Active,0,2023-05-01,Rejected,Average,0,0,70.0,151014,Android,Low Income
+1393,Geeta Dubey,43,Female,Bhopal,Madhya Pradesh,Salaried,21405,429,417201,25.03,36,16594,Education Loan,Default,1,2024-06-17,Rejected,Poor,3,4,70.0,52021,Android,Low Income
+1394,Bhavna Reddy,29,Female,Bangalore,Karnataka,Freelancer,118094,771,545035,13.73,24,26099,Car Loan,Default,1,2025-05-30,Approved,Poor,7,5,22.1,578108,iPhone,High Income
+1395,Tina Iyer,54,Female,Indore,Madhya Pradesh,Business Owner,284008,692,900771,17.89,12,82535,Education Loan,Closed,0,2024-04-15,Approved,Average,1,1,29.06,614435,Android,High Income
+1396,Manoj Iyer,31,Male,Nashik,Maharashtra,Business Owner,80415,653,1476197,16.24,36,52073,Car Loan,Default,1,2023-07-11,Rejected,Poor,5,0,64.76,283293,Android,Middle Income
+1397,Rekha Verma,53,Female,Ahmedabad,Gujarat,Self-Employed,192973,502,578680,25.16,36,23057,Business Loan,Active,0,2023-09-07,Pending,Good,1,0,11.95,498090,iPhone,High Income
+1398,Roshni Singh,41,Female,Pune,Maharashtra,Salaried,41250,535,301582,26.98,36,12308,Medical Emergency,Closed,0,2025-07-16,Rejected,Good,0,5,29.84,168149,iPhone,Low Income
+1399,Varun Patel,39,Male,Indore,Madhya Pradesh,Salaried,38539,580,197046,27.71,36,8119,Education Loan,Closed,0,2025-03-06,Approved,Good,0,1,21.07,47713,iPhone,Low Income
+1400,Vaishali Gupta,28,Female,Kolkata,West Bengal,Business Owner,260003,760,575328,14.94,24,27879,Car Loan,Active,0,2026-02-27,Approved,Good,1,3,10.72,1063042,Desktop,Premium
+1401,Shreya Menon,44,Female,Bhopal,Madhya Pradesh,Self-Employed,153798,822,319138,9.7,24,14682,Personal Loan,Closed,0,2025-12-10,Pending,Average,3,4,9.55,860141,Android,High Income
+1402,Jyoti Menon,26,Female,Nagpur,Maharashtra,Freelancer,44478,365,821464,26.11,48,27748,Car Loan,Active,0,2025-04-25,Rejected,Poor,4,4,62.39,116388,Android,Low Income
+1403,Wanda Sinha,37,Female,Chandigarh,Chandigarh,Freelancer,101751,541,109735,26.61,60,3325,Personal Loan,Active,0,2024-09-01,Rejected,Good,0,3,3.27,938594,iPhone,High Income
+1404,Amita Reddy,60,Female,Ahmedabad,Gujarat,Freelancer,145338,595,441658,23.27,48,14221,Personal Loan,Active,0,2023-12-18,Approved,Good,1,0,9.78,213950,Desktop,High Income
+1405,Jyoti Kulkarni,59,Female,Nagpur,Maharashtra,Freelancer,106067,815,411912,9.44,60,8638,Medical Emergency,Active,0,2024-01-21,Approved,Good,0,0,8.14,929842,Android,High Income
+1406,Manoj Gupta,36,Male,Vadodara,Gujarat,Self-Employed,62568,554,1494027,26.62,36,60689,Home Loan,Active,0,2025-07-09,Approved,Average,3,3,70.0,110290,Desktop,Middle Income
+1407,Pradeep Desai,57,Male,Surat,Gujarat,Salaried,107516,504,423866,22.62,36,16323,Travel Loan,Closed,0,2025-09-25,Pending,Average,4,2,15.18,238815,iPhone,High Income
+1408,Maya Sinha,60,Female,Nagpur,Maharashtra,Self-Employed,227246,665,704402,19.17,24,35566,Education Loan,Closed,0,2024-12-11,Approved,Poor,4,3,15.65,1805889,iPhone,Premium
+1409,Neha Verma,39,Female,Lucknow,Uttar Pradesh,Business Owner,140137,724,1732409,12.93,60,39355,Home Loan,Closed,0,2025-03-10,Approved,Good,0,2,28.08,958115,iPhone,High Income
+1410,Kalpana Verma,60,Female,Lucknow,Uttar Pradesh,Freelancer,115531,544,863417,26.0,12,82482,Home Loan,Closed,0,2024-03-04,Approved,Poor,10,2,70.0,446120,Desktop,High Income
+1411,Vikram Bhat,37,Male,Chandigarh,Chandigarh,Self-Employed,85800,657,227070,16.19,36,8004,Personal Loan,Active,0,2026-02-14,Approved,Average,2,2,9.33,124471,iPhone,Middle Income
+1412,Akshay Trivedi,59,Male,Hyderabad,Telangana,Salaried,134773,734,108159,15.85,6,18868,Travel Loan,Closed,0,2023-08-04,Approved,Good,2,0,14.0,731948,Android,High Income
+1413,Varun Bhat,31,Male,Kolkata,West Bengal,Business Owner,249744,779,102058,13.99,12,9163,Travel Loan,Active,0,2024-05-17,Approved,Average,3,3,3.67,513815,iPhone,High Income
+1414,Isha Trivedi,31,Female,Bangalore,Karnataka,Freelancer,73815,766,814748,15.02,12,73545,Car Loan,Closed,0,2025-07-28,Rejected,Good,1,3,70.0,314595,Desktop,Middle Income
+1415,Neha Reddy,30,Female,Mumbai,Maharashtra,Salaried,42224,473,136153,23.89,36,5333,Travel Loan,Closed,0,2025-11-30,Approved,Poor,3,5,12.63,192005,iPhone,Low Income
+1416,Fiona Mishra,40,Female,Indore,Madhya Pradesh,Freelancer,26035,443,507991,27.4,60,15633,Business Loan,Closed,0,2025-04-08,Rejected,Poor,10,5,60.05,95505,Android,Low Income
+1417,Shreya Patel,55,Female,Indore,Madhya Pradesh,Business Owner,240080,834,1591504,10.96,48,41102,Home Loan,Default,1,2023-02-17,Approved,Poor,8,5,17.12,835601,Android,High Income
+1418,Geeta Desai,48,Female,Coimbatore,Tamil Nadu,Salaried,35714,490,943384,23.56,6,168210,Business Loan,Active,0,2024-04-28,Approved,Average,0,3,70.0,93861,Desktop,Low Income
+1419,Eshan Desai,39,Male,Visakhapatnam,Andhra Pradesh,Self-Employed,227262,746,720676,14.08,24,34628,Home Loan,Closed,0,2025-04-23,Approved,Good,0,5,15.24,1392741,Android,Premium
+1420,Arjun Menon,29,Male,Nagpur,Maharashtra,Self-Employed,156959,539,1044635,24.22,48,34184,Business Loan,Closed,0,2025-09-29,Rejected,Average,3,3,21.78,922487,Desktop,High Income
+1421,Sunita Gupta,53,Female,Pune,Maharashtra,Business Owner,236423,767,319056,12.52,48,8483,Medical Emergency,Active,0,2026-05-17,Approved,Average,4,2,3.59,749070,iPhone,High Income
+1422,Arun Bhat,57,Male,Kolkata,West Bengal,Salaried,157042,578,1085299,22.71,24,56684,Car Loan,Default,1,2024-09-16,Approved,Average,4,3,36.09,251014,iPhone,High Income
+1423,Ashok Dubey,21,Male,Hyderabad,Telangana,Freelancer,33855,322,849491,24.51,48,27935,Business Loan,Active,0,2025-08-01,Rejected,Poor,5,1,70.0,137320,iPhone,Low Income
+1424,Meera Chatterjee,26,Female,Bhopal,Madhya Pradesh,Business Owner,151511,619,1434547,21.4,6,254234,Car Loan,Closed,0,2026-03-17,Pending,Average,1,5,70.0,226008,Desktop,High Income
+1425,Padma Singh,56,Female,Bangalore,Karnataka,Self-Employed,202189,788,348972,14.31,48,9590,Personal Loan,Closed,0,2024-07-17,Approved,Good,2,1,4.74,539790,Android,High Income
+1426,Amar Sinha,49,Male,Bangalore,Karnataka,Freelancer,77664,701,62196,12.18,24,2933,Travel Loan,Closed,0,2023-07-23,Approved,Good,1,0,3.78,160106,Desktop,Middle Income
+1427,Mohan Gupta,32,Male,Ahmedabad,Gujarat,Salaried,60429,557,138704,27.71,6,25021,Medical Emergency,Active,0,2023-10-19,Approved,Good,1,0,41.41,267793,iPhone,Middle Income
+1428,Sheila Kulkarni,28,Female,Delhi,Delhi,Self-Employed,102815,805,633328,10.34,48,16166,Education Loan,Default,1,2023-05-15,Approved,Average,3,4,15.72,626850,iPhone,High Income
+1429,Ishan Nair,22,Male,Ahmedabad,Gujarat,Salaried,84570,790,115835,14.22,24,5573,Travel Loan,Closed,0,2023-12-11,Approved,Good,0,2,6.59,383346,Android,Middle Income
+1430,Padma Reddy,23,Female,Mumbai,Maharashtra,Business Owner,267414,808,501138,9.16,6,85768,Home Loan,Active,0,2024-03-11,Pending,Average,3,2,32.07,1825834,Desktop,Premium
+1431,Anjali Verma,55,Female,Visakhapatnam,Andhra Pradesh,Salaried,98810,445,485420,24.37,12,45988,Personal Loan,Closed,0,2024-12-02,Rejected,Average,4,2,46.54,457617,Desktop,Middle Income
+1432,Amita Reddy,38,Female,Jaipur,Rajasthan,Freelancer,69778,507,888824,24.76,6,159017,Business Loan,Default,1,2023-12-22,Pending,Poor,10,0,70.0,105021,iPhone,Middle Income
+1433,Amita Kulkarni,55,Female,Bangalore,Karnataka,Salaried,161203,515,402118,27.36,36,16494,Travel Loan,Closed,0,2023-01-18,Rejected,Poor,8,3,10.23,385793,Android,High Income
+1434,Disha Rao,49,Female,Mumbai,Maharashtra,Self-Employed,234810,655,421823,20.55,24,21582,Medical Emergency,Closed,0,2025-01-13,Approved,Poor,6,1,9.19,1535591,Android,Premium
+1435,Lavanya Joshi,34,Female,Mumbai,Maharashtra,Self-Employed,207362,751,1493493,12.44,48,39652,Car Loan,Closed,0,2023-12-26,Approved,Good,2,4,19.12,1685184,Android,Premium
+1436,Aniket Kumar,29,Male,Ahmedabad,Gujarat,Self-Employed,177122,640,62120,17.15,60,1548,Medical Emergency,Closed,0,2023-04-17,Approved,Poor,3,3,0.87,872101,iPhone,High Income
+1437,Garima Iyer,28,Female,Coimbatore,Tamil Nadu,Business Owner,179911,685,428127,19.1,12,39475,Personal Loan,Active,0,2023-06-17,Approved,Good,1,1,21.94,550964,Desktop,High Income
+1438,Aniket Nair,48,Male,Bangalore,Karnataka,Self-Employed,91610,484,378201,23.98,60,10875,Personal Loan,Closed,0,2023-08-09,Approved,Average,2,2,11.87,229579,iPhone,Middle Income
+1439,Darshan Patel,42,Male,Coimbatore,Tamil Nadu,Self-Employed,59113,797,901215,14.4,6,156573,Education Loan,Active,0,2023-05-14,Rejected,Good,0,3,70.0,264248,Android,Middle Income
+1440,Kabir Patel,40,Male,Bhopal,Madhya Pradesh,Business Owner,67246,452,309477,26.07,24,16683,Business Loan,Closed,0,2023-01-22,Rejected,Average,4,5,24.81,427159,iPhone,Middle Income
+1441,Jyoti Menon,60,Female,Bhopal,Madhya Pradesh,Salaried,109028,833,63616,11.75,36,2105,Travel Loan,Active,0,2024-02-01,Approved,Good,2,0,1.93,821686,Desktop,High Income
+1442,Yadav Trivedi,37,Male,Chandigarh,Chandigarh,Business Owner,176195,817,788720,9.78,6,135228,Home Loan,Active,0,2026-01-13,Approved,Poor,8,2,70.0,812018,Android,High Income
+1443,Manoj Desai,59,Male,Indore,Madhya Pradesh,Freelancer,73343,404,405624,25.11,12,38573,Medical Emergency,Closed,0,2024-02-15,Approved,Poor,9,2,52.59,202449,Desktop,Middle Income
+1444,Rohan Chatterjee,33,Male,Nagpur,Maharashtra,Business Owner,207224,827,1387191,9.32,24,63577,Business Loan,Active,0,2023-01-08,Approved,Good,0,3,30.68,960127,Desktop,High Income
+1445,Akshay Nair,50,Male,Bhopal,Madhya Pradesh,Self-Employed,102657,746,223809,14.94,60,5317,Travel Loan,Closed,0,2023-03-03,Approved,Good,0,0,5.18,575271,Desktop,High Income
+1446,Deepak Desai,49,Male,Lucknow,Uttar Pradesh,Freelancer,30754,315,665211,23.19,12,62641,Car Loan,Active,0,2023-12-27,Rejected,Average,1,1,70.0,10634,iPhone,Low Income
+1447,Vikram Gupta,45,Male,Hyderabad,Telangana,Freelancer,147698,607,1275192,17.83,24,63558,Home Loan,Closed,0,2023-08-31,Approved,Poor,9,5,43.03,268553,Android,High Income
+1448,Pradeep Rao,55,Male,Surat,Gujarat,Freelancer,66674,706,178214,13.72,6,30902,Medical Emergency,Closed,0,2023-04-20,Approved,Good,0,2,46.35,229589,Desktop,Middle Income
+1449,Sandhya Trivedi,58,Female,Nagpur,Maharashtra,Self-Employed,230656,670,397866,20.71,48,12258,Travel Loan,Closed,0,2025-11-28,Approved,Average,4,2,5.31,1545614,iPhone,Premium
+1450,Bhavin Bhat,54,Male,Nagpur,Maharashtra,Business Owner,174192,637,464514,19.49,48,14009,Medical Emergency,Closed,0,2024-09-18,Approved,Average,1,3,8.04,429212,iPhone,High Income
+1451,Queenie Verma,44,Female,Ahmedabad,Gujarat,Salaried,55213,784,644022,12.34,24,30418,Education Loan,Default,1,2025-08-15,Approved,Poor,8,3,55.09,336533,iPhone,Middle Income
+1452,Disha Dubey,41,Female,Ahmedabad,Gujarat,Business Owner,56479,491,459149,24.65,24,24424,Car Loan,Active,0,2023-07-21,Pending,Average,0,2,43.24,219402,Android,Middle Income
+1453,Farhan Patel,55,Male,Lucknow,Uttar Pradesh,Freelancer,50774,745,875593,13.32,12,78337,Car Loan,Closed,0,2024-09-05,Rejected,Average,4,2,70.0,104474,iPhone,Middle Income
+1454,Fiona Kulkarni,58,Female,Mumbai,Maharashtra,Business Owner,221466,781,2315014,15.96,36,81343,Home Loan,Active,0,2025-08-02,Approved,Good,2,4,36.73,1483015,iPhone,Premium
+1455,Bhavin Rao,48,Male,Vadodara,Gujarat,Self-Employed,154997,730,246450,15.41,12,22291,Personal Loan,Default,1,2024-12-27,Approved,Poor,3,3,14.38,890852,iPhone,High Income
+1456,Ishan Menon,46,Male,Kochi,Kerala,Freelancer,67739,700,66886,12.09,12,5945,Travel Loan,Active,0,2025-03-11,Approved,Good,2,4,8.78,400877,iPhone,Middle Income
+1457,Harsh Kumar,55,Male,Surat,Gujarat,Self-Employed,164460,555,770043,23.97,24,40701,Education Loan,Default,1,2025-09-27,Approved,Poor,3,5,24.75,832672,Android,High Income
+1458,Pradeep Kumar,45,Male,Kolkata,West Bengal,Self-Employed,101089,649,288374,19.96,6,50898,Personal Loan,Default,1,2023-08-15,Approved,Poor,9,3,50.35,364663,Android,High Income
+1459,Kalpana Kumar,45,Female,Lucknow,Uttar Pradesh,Self-Employed,93916,558,398542,24.59,36,15759,Medical Emergency,Active,0,2024-07-18,Approved,Good,2,5,16.78,340625,Android,Middle Income
+1460,Deepak Reddy,25,Male,Surat,Gujarat,Self-Employed,177850,668,582559,21.46,36,22085,Education Loan,Active,0,2024-09-01,Approved,Poor,10,2,12.42,934335,iPhone,High Income
+1461,Ishan Nair,32,Male,Bhopal,Madhya Pradesh,Business Owner,170016,696,1964906,21.46,48,61331,Home Loan,Active,0,2026-01-06,Approved,Poor,5,2,36.07,858592,iPhone,High Income
+1462,Akshay Rao,52,Male,Vadodara,Gujarat,Salaried,116660,539,1807548,26.53,24,97864,Business Loan,Active,0,2025-08-03,Rejected,Good,0,0,70.0,869900,iPhone,High Income
+1463,Akshara Kulkarni,33,Female,Surat,Gujarat,Salaried,22814,428,684420,22.69,60,19172,Home Loan,Active,0,2023-10-15,Rejected,Average,1,5,70.0,119746,iPhone,Low Income
+1464,Sunita Verma,22,Female,Bhopal,Madhya Pradesh,Salaried,66461,550,254917,22.74,12,23949,Medical Emergency,Closed,0,2023-03-12,Approved,Good,1,1,36.03,213598,Desktop,Middle Income
+1465,Kabir Patel,54,Male,Hyderabad,Telangana,Business Owner,230970,728,209784,13.78,6,36382,Business Loan,Closed,0,2023-02-02,Approved,Good,0,1,15.75,691651,iPhone,High Income
+1466,Rajesh Chatterjee,33,Male,Bangalore,Karnataka,Self-Employed,65323,740,592300,12.67,36,19862,Home Loan,Active,0,2025-03-20,Approved,Good,2,1,30.41,384008,iPhone,Middle Income
+1467,Manish Rao,27,Male,Chandigarh,Chandigarh,Freelancer,47756,307,325126,24.41,36,12825,Car Loan,Closed,0,2023-05-18,Rejected,Average,4,2,26.86,16518,Android,Low Income
+1468,Nisha Joshi,52,Female,Hyderabad,Telangana,Self-Employed,106044,548,415069,25.6,36,16635,Medical Emergency,Closed,0,2025-09-14,Rejected,Good,2,5,15.69,533412,Android,High Income
+1469,Neha Joshi,58,Female,Nashik,Maharashtra,Business Owner,183962,827,1432010,10.97,60,31113,Business Loan,Closed,0,2025-05-27,Pending,Average,2,1,16.91,973758,Android,High Income
+1470,Arjun Gupta,44,Male,Nagpur,Maharashtra,Freelancer,51478,477,69874,24.25,12,6615,Medical Emergency,Closed,0,2024-10-12,Pending,Poor,8,1,12.85,245818,Desktop,Middle Income
+1471,Prabhu Menon,39,Male,Mumbai,Maharashtra,Self-Employed,232118,734,1631018,13.37,6,282534,Home Loan,Active,0,2025-02-20,Pending,Good,2,1,70.0,1775200,Desktop,Premium
+1472,Rekha Reddy,21,Female,Bangalore,Karnataka,Business Owner,68346,498,2050380,22.31,12,192210,Home Loan,Active,0,2023-06-10,Approved,Poor,6,1,70.0,366036,iPhone,Middle Income
+1473,Nisha Verma,33,Female,Jaipur,Rajasthan,Business Owner,96251,710,1240092,13.0,60,28215,Car Loan,Active,0,2023-12-10,Approved,Poor,8,3,29.31,298032,iPhone,Middle Income
+1474,Hema Trivedi,60,Female,Vadodara,Gujarat,Self-Employed,248026,773,548158,12.08,6,94605,Education Loan,Active,0,2025-02-18,Approved,Good,2,1,38.14,1039579,iPhone,Premium
+1475,Jyoti Desai,45,Female,Kochi,Kerala,Business Owner,68858,570,305222,22.82,12,28687,Education Loan,Default,1,2025-05-01,Pending,Poor,8,3,41.66,312103,iPhone,Middle Income
+1476,Esha Dubey,40,Female,Visakhapatnam,Andhra Pradesh,Salaried,127161,519,251759,27.95,48,8767,Personal Loan,Closed,0,2025-09-27,Approved,Average,2,4,6.89,943575,Desktop,High Income
+1477,Zara Patel,45,Female,Vadodara,Gujarat,Self-Employed,103531,744,239485,12.14,60,5344,Travel Loan,Default,1,2025-07-21,Approved,Poor,5,2,5.16,834845,Desktop,High Income
+1478,Ravi Nair,59,Male,Visakhapatnam,Andhra Pradesh,Self-Employed,43234,359,423088,26.63,36,17188,Medical Emergency,Closed,0,2025-05-24,Rejected,Average,1,3,39.76,48469,iPhone,Low Income
+1479,Maya Mishra,45,Female,Visakhapatnam,Andhra Pradesh,Freelancer,121198,710,96595,15.01,6,16811,Medical Emergency,Active,0,2025-03-26,Approved,Good,2,1,13.87,984639,Desktop,High Income
+1480,Priya Verma,52,Female,Mumbai,Maharashtra,Salaried,38308,696,1074181,20.18,60,28566,Business Loan,Active,0,2024-01-08,Rejected,Good,0,1,70.0,132525,Desktop,Low Income
+1481,Kabir Sinha,34,Male,Chennai,Tamil Nadu,Self-Employed,55461,783,150602,12.73,24,7140,Travel Loan,Active,0,2023-06-13,Pending,Poor,4,5,12.87,187097,iPhone,Middle Income
+1482,Gaurav Singh,38,Male,Bangalore,Karnataka,Freelancer,28888,599,805486,23.41,6,143561,Education Loan,Closed,0,2025-12-05,Approved,Average,0,0,70.0,60330,Android,Low Income
+1483,Smita Trivedi,38,Female,Nagpur,Maharashtra,Business Owner,248419,736,1077592,14.42,60,25308,Car Loan,Closed,0,2023-04-28,Rejected,Poor,9,3,10.19,1780959,iPhone,Premium
+1484,Divya Sharma,50,Female,Surat,Gujarat,Self-Employed,46731,608,786085,16.74,60,19426,Business Loan,Active,0,2024-01-20,Approved,Average,3,4,41.57,113298,Android,Low Income
+1485,Neha Bhat,23,Female,Indore,Madhya Pradesh,Business Owner,111225,810,371174,9.94,6,63668,Medical Emergency,Closed,0,2025-02-27,Approved,Good,2,5,57.24,305335,iPhone,High Income
+1486,Amar Gupta,54,Male,Visakhapatnam,Andhra Pradesh,Salaried,53518,654,1450805,20.78,36,54495,Car Loan,Active,0,2023-12-16,Approved,Average,1,1,70.0,210960,Desktop,Middle Income
+1487,Sanjay Menon,22,Male,Chennai,Tamil Nadu,Freelancer,143311,696,2008219,20.6,24,102799,Home Loan,Closed,0,2025-10-04,Rejected,Average,4,5,70.0,960652,Android,High Income
+1488,Savita Sinha,59,Female,Bangalore,Karnataka,Freelancer,74415,767,250094,14.97,60,5945,Medical Emergency,Closed,0,2024-08-18,Approved,Average,1,2,7.99,160654,Android,Middle Income
+1489,Nikhil Chatterjee,58,Male,Lucknow,Uttar Pradesh,Salaried,170166,688,1097326,16.76,48,31527,Car Loan,Active,0,2025-01-17,Approved,Good,1,3,18.53,535169,Desktop,High Income
+1490,Prabhu Joshi,58,Male,Jaipur,Rajasthan,Salaried,123628,504,431272,25.23,12,41038,Education Loan,Active,0,2023-10-26,Rejected,Average,1,4,33.19,497158,Desktop,High Income
+1491,Vaibhav Chatterjee,40,Male,Coimbatore,Tamil Nadu,Salaried,91683,761,484470,14.3,12,43567,Medical Emergency,Active,0,2024-03-07,Approved,Poor,8,1,47.52,475791,Desktop,Middle Income
+1492,Akshay Patel,32,Male,Nagpur,Maharashtra,Business Owner,128407,837,545226,11.65,48,14264,Home Loan,Active,0,2025-12-17,Approved,Good,1,3,11.11,275312,Desktop,High Income
+1493,Isha Rao,56,Female,Surat,Gujarat,Salaried,54314,565,1629420,26.51,6,292950,Business Loan,Active,0,2025-09-15,Rejected,Good,0,3,70.0,464881,iPhone,Middle Income
+1494,Varun Rao,33,Male,Mumbai,Maharashtra,Freelancer,120152,794,127387,12.41,36,4256,Travel Loan,Closed,0,2024-01-03,Pending,Poor,4,2,3.54,696894,Android,High Income
+1495,Omkar Chatterjee,58,Male,Vadodara,Gujarat,Self-Employed,204357,834,112286,9.62,12,9851,Personal Loan,Active,0,2023-07-03,Approved,Good,2,3,4.82,1950798,iPhone,Premium
+1496,Mira Reddy,44,Female,Mumbai,Maharashtra,Salaried,50573,442,400639,22.73,48,12781,Medical Emergency,Closed,0,2025-02-25,Approved,Average,0,4,25.27,194946,iPhone,Middle Income
+1497,Nisha Sinha,29,Female,Hyderabad,Telangana,Freelancer,33322,665,331810,21.45,12,30967,Travel Loan,Active,0,2026-04-12,Rejected,Poor,10,0,70.0,141026,Desktop,Low Income
+1498,Cavin Rao,28,Male,Chennai,Tamil Nadu,Self-Employed,41395,584,558044,24.68,6,99815,Car Loan,Active,0,2025-11-02,Approved,Average,0,0,70.0,37693,iPhone,Low Income
+1499,Ojaswini Verma,48,Female,Mumbai,Maharashtra,Self-Employed,118800,523,1841654,27.68,24,100785,Business Loan,Active,0,2026-01-07,Rejected,Average,4,2,70.0,835617,Desktop,High Income
+1500,Akshay Singh,23,Male,Jaipur,Rajasthan,Salaried,69302,472,162833,23.8,12,15381,Travel Loan,Active,0,2026-01-31,Rejected,Good,2,3,22.19,138985,iPhone,Middle Income
+1501,Esha Verma,46,Female,Nashik,Maharashtra,Salaried,86631,746,125101,13.7,48,3399,Medical Emergency,Active,0,2025-02-01,Approved,Good,2,1,3.92,474574,Desktop,Middle Income
+1502,Ishan Gupta,41,Male,Vadodara,Gujarat,Business Owner,56792,709,561349,12.99,48,15056,Car Loan,Active,0,2023-10-27,Approved,Good,1,2,26.51,243263,Android,Middle Income
+1503,Priya Singh,45,Female,Jaipur,Rajasthan,Business Owner,299504,676,142133,20.7,48,4378,Personal Loan,Closed,0,2026-03-17,Approved,Average,4,2,1.46,1968961,iPhone,Premium
+1504,Smita Singh,24,Female,Chennai,Tamil Nadu,Freelancer,149060,699,438653,17.08,60,10920,Travel Loan,Active,0,2024-06-14,Pending,Poor,10,4,7.33,333769,Android,High Income
+1505,Abhinav Gupta,30,Male,Surat,Gujarat,Freelancer,31929,671,822424,19.84,60,21716,Car Loan,Active,0,2024-07-18,Rejected,Poor,10,4,68.01,80188,iPhone,Low Income
+1506,Naveen Kumar,40,Male,Vadodara,Gujarat,Freelancer,135788,546,432705,25.81,12,41296,Personal Loan,Active,0,2025-05-18,Pending,Average,4,3,30.41,211214,Desktop,High Income
+1507,Manoj Dubey,53,Male,Kochi,Kerala,Salaried,126291,507,441075,25.7,6,79120,Travel Loan,Closed,0,2023-03-28,Rejected,Good,2,5,62.65,753764,Desktop,High Income
+1508,Sunita Trivedi,35,Female,Chennai,Tamil Nadu,Salaried,116220,568,271628,25.08,36,10811,Personal Loan,Active,0,2024-08-17,Approved,Poor,6,4,9.3,323590,iPhone,High Income
+1509,Isha Iyer,34,Female,Mumbai,Maharashtra,Business Owner,107006,656,320285,21.57,6,56789,Medical Emergency,Closed,0,2024-11-03,Pending,Good,0,4,53.07,682716,iPhone,High Income
+1510,Divya Sharma,43,Female,Chennai,Tamil Nadu,Business Owner,142938,504,307140,22.61,6,54618,Education Loan,Active,0,2024-05-27,Rejected,Poor,3,1,38.21,888530,Android,High Income
+1511,Fiona Bhat,40,Female,Chandigarh,Chandigarh,Business Owner,283883,696,527949,19.22,36,19411,Car Loan,Active,0,2024-02-11,Approved,Average,0,2,6.84,1987340,Android,Premium
+1512,Mohan Patel,29,Male,Surat,Gujarat,Business Owner,245015,734,1897132,15.6,12,171769,Home Loan,Closed,0,2023-09-18,Pending,Good,1,4,70.0,1539280,iPhone,Premium
+1513,Maya Kulkarni,29,Female,Hyderabad,Telangana,Salaried,25544,364,228623,22.93,60,6435,Business Loan,Active,0,2024-08-15,Rejected,Poor,3,3,25.19,130879,iPhone,Low Income
+1514,Shreya Menon,36,Female,Bhopal,Madhya Pradesh,Self-Employed,231168,780,541214,12.75,24,25666,Car Loan,Closed,0,2025-10-25,Pending,Good,2,0,11.1,1970407,Desktop,Premium
+1515,Pradeep Sinha,30,Male,Jaipur,Rajasthan,Salaried,54680,605,1640400,16.23,12,149013,Home Loan,Active,0,2024-04-18,Rejected,Good,1,4,70.0,260665,Android,Middle Income
+1516,Hema Dubey,24,Female,Coimbatore,Tamil Nadu,Business Owner,218787,663,1062474,17.83,24,52955,Car Loan,Active,0,2023-04-17,Pending,Poor,5,0,24.2,501123,Desktop,High Income
+1517,Rita Desai,51,Female,Ahmedabad,Gujarat,Salaried,132959,594,481242,23.51,24,25326,Education Loan,Default,1,2025-01-08,Approved,Good,2,1,19.05,547300,Desktop,High Income
+1518,Akshara Sinha,54,Female,Bhopal,Madhya Pradesh,Freelancer,56228,732,1005409,13.1,6,174028,Business Loan,Default,1,2024-01-26,Rejected,Poor,4,0,70.0,407527,Android,Middle Income
+1519,Divya Kumar,55,Female,Bhopal,Madhya Pradesh,Freelancer,64515,771,155905,13.9,48,4252,Travel Loan,Default,1,2026-02-21,Approved,Average,4,5,6.59,232396,iPhone,Middle Income
+1520,Indira Singh,48,Female,Bangalore,Karnataka,Business Owner,159839,768,1858606,15.73,6,324133,Business Loan,Closed,0,2024-01-25,Approved,Good,2,0,70.0,927505,Desktop,High Income
+1521,Lavanya Mishra,53,Female,Bangalore,Karnataka,Self-Employed,154752,760,254601,13.54,36,8644,Travel Loan,Active,0,2025-11-16,Approved,Good,2,5,5.59,209291,iPhone,High Income
+1522,Nisha Nair,39,Female,Ahmedabad,Gujarat,Salaried,64855,514,1112039,22.27,6,197562,Home Loan,Active,0,2024-03-06,Rejected,Good,0,5,70.0,230551,Desktop,Middle Income
+1523,Rajesh Bhat,59,Male,Chandigarh,Chandigarh,Freelancer,35911,661,580203,21.3,36,21948,Car Loan,Closed,0,2024-07-26,Rejected,Average,0,2,61.12,62482,Android,Low Income
+1524,Neha Mishra,58,Female,Hyderabad,Telangana,Business Owner,297898,817,382558,9.03,48,9525,Medical Emergency,Active,0,2023-11-15,Approved,Good,2,5,3.2,1329346,iPhone,Premium
+1525,Anand Menon,44,Male,Pune,Maharashtra,Business Owner,74560,653,2210432,17.09,12,201696,Home Loan,Closed,0,2023-12-30,Approved,Average,0,2,70.0,185416,iPhone,Middle Income
+1526,Rohan Gupta,25,Male,Vadodara,Gujarat,Self-Employed,159281,830,429745,11.88,48,11291,Personal Loan,Active,0,2023-01-28,Approved,Good,1,0,7.09,315380,Desktop,High Income
+1527,Karthik Nair,26,Male,Ahmedabad,Gujarat,Self-Employed,204465,803,465058,8.05,6,79339,Personal Loan,Closed,0,2025-06-28,Approved,Good,0,3,38.8,1680384,Android,Premium
+1528,Bhavna Dubey,30,Female,Jaipur,Rajasthan,Salaried,162482,636,61119,19.76,6,10781,Personal Loan,Active,0,2023-02-19,Approved,Poor,5,0,6.64,435208,Android,High Income
+1529,Esha Gupta,43,Female,Kolkata,West Bengal,Self-Employed,219415,748,481376,14.75,6,83716,Medical Emergency,Active,0,2024-11-14,Approved,Poor,7,2,38.15,659991,Android,High Income
+1530,Shreya Patel,59,Female,Pune,Maharashtra,Self-Employed,152362,771,1924874,13.34,36,65172,Home Loan,Active,0,2025-10-19,Approved,Average,2,0,42.77,484261,Desktop,High Income
+1531,Sheila Kumar,21,Female,Pune,Maharashtra,Self-Employed,123953,575,467779,24.34,36,18435,Medical Emergency,Default,1,2024-10-23,Rejected,Poor,7,1,14.87,294840,Android,High Income
+1532,Qais Kulkarni,43,Male,Indore,Madhya Pradesh,Business Owner,161105,746,730973,14.77,60,17301,Education Loan,Closed,0,2026-01-08,Approved,Good,1,4,10.74,721249,Desktop,High Income
+1533,Ojaswini Mishra,35,Female,Surat,Gujarat,Salaried,172296,715,413593,14.11,60,9647,Travel Loan,Default,1,2026-02-17,Approved,Poor,6,0,5.6,580002,iPhone,High Income
+1534,Arun Patel,43,Male,Chandigarh,Chandigarh,Self-Employed,117253,735,339145,12.58,36,11358,Travel Loan,Active,0,2025-02-12,Approved,Good,2,5,9.69,350026,Desktop,High Income
+1535,Akshay Menon,44,Male,Delhi,Delhi,Salaried,193735,797,361388,12.3,12,32159,Travel Loan,Active,0,2024-01-09,Approved,Good,2,3,16.6,356989,iPhone,High Income
+1536,Aniket Trivedi,40,Male,Nagpur,Maharashtra,Business Owner,239414,736,414509,13.78,6,71887,Medical Emergency,Closed,0,2023-01-23,Approved,Good,0,4,30.03,836275,iPhone,High Income
+1537,Yasmin Reddy,56,Female,Ahmedabad,Gujarat,Freelancer,117976,616,1070063,18.54,6,188110,Home Loan,Active,0,2025-03-14,Rejected,Good,2,0,70.0,429540,Android,High Income
+1538,Akshay Reddy,51,Male,Indore,Madhya Pradesh,Business Owner,266859,747,244761,12.66,60,5526,Travel Loan,Active,0,2024-07-31,Approved,Good,1,0,2.07,1002330,Android,Premium
+1539,Rohan Rao,59,Male,Mumbai,Maharashtra,Freelancer,49607,582,176004,23.21,24,9236,Personal Loan,Active,0,2024-10-06,Approved,Poor,10,0,18.62,17595,Android,Low Income
+1540,Priya Bhat,39,Female,Surat,Gujarat,Self-Employed,122437,700,1973578,14.9,60,46847,Home Loan,Closed,0,2025-02-21,Approved,Good,0,0,38.26,815698,iPhone,High Income
+1541,Mohan Verma,30,Male,Nashik,Maharashtra,Salaried,184089,547,2354725,27.72,12,226922,Home Loan,Closed,0,2026-05-31,Rejected,Good,2,4,70.0,964118,Desktop,High Income
+1542,Indira Gupta,42,Female,Kolkata,West Bengal,Freelancer,106719,720,455890,12.16,60,10177,Medical Emergency,Closed,0,2025-10-15,Approved,Good,0,4,9.54,858285,Android,High Income
+1543,Deepak Desai,56,Male,Bangalore,Karnataka,Business Owner,74671,632,638632,17.88,6,112057,Car Loan,Active,0,2024-06-08,Rejected,Good,1,2,70.0,348125,iPhone,Middle Income
+1544,Arun Sinha,52,Male,Delhi,Delhi,Freelancer,137591,646,374892,18.41,60,9603,Travel Loan,Closed,0,2025-04-26,Approved,Poor,8,0,6.98,915339,Desktop,High Income
+1545,Sheila Patel,60,Female,Delhi,Delhi,Self-Employed,223434,860,2288996,10.24,6,392974,Home Loan,Active,0,2023-07-11,Rejected,Good,1,3,70.0,1903310,iPhone,Premium
+1546,Jyoti Mishra,50,Female,Hyderabad,Telangana,Salaried,67257,774,905533,12.43,36,30262,Education Loan,Active,0,2025-09-02,Approved,Poor,10,1,44.99,468202,Android,Middle Income
+1547,Jyoti Patel,55,Female,Pune,Maharashtra,Business Owner,88145,727,265689,12.85,48,7108,Business Loan,Default,1,2023-04-21,Approved,Poor,9,3,8.06,211893,Android,Middle Income
+1548,Cavin Menon,38,Male,Ahmedabad,Gujarat,Self-Employed,61912,472,185678,22.42,24,9671,Education Loan,Active,0,2023-07-09,Pending,Average,2,1,15.62,128176,iPhone,Middle Income
+1549,Amita Desai,31,Female,Lucknow,Uttar Pradesh,Freelancer,148462,714,1644582,13.93,12,147608,Business Loan,Closed,0,2024-02-11,Pending,Good,0,4,70.0,826134,Android,High Income
+1550,Bhavin Chatterjee,21,Male,Pune,Maharashtra,Business Owner,294795,687,538250,19.0,60,13962,Car Loan,Active,0,2026-03-30,Approved,Average,1,5,4.74,1442310,Android,Premium
+1551,Varun Rao,47,Male,Kochi,Kerala,Self-Employed,197533,693,2497279,17.3,12,228119,Home Loan,Active,0,2025-10-25,Pending,Poor,3,2,70.0,521876,Android,High Income
+1552,Vaishali Reddy,47,Female,Vadodara,Gujarat,Freelancer,71165,677,226069,18.56,6,39743,Travel Loan,Active,0,2025-02-20,Pending,Average,1,4,55.85,328524,iPhone,Middle Income
+1553,Ujjwala Desai,60,Female,Hyderabad,Telangana,Salaried,47213,345,1062515,25.9,6,190701,Business Loan,Closed,0,2023-03-08,Rejected,Good,1,4,70.0,157366,Desktop,Low Income
+1554,Garima Rao,35,Female,Nashik,Maharashtra,Business Owner,80015,500,233822,27.14,36,9563,Personal Loan,Closed,0,2025-11-05,Rejected,Average,0,2,11.95,217407,iPhone,Middle Income
+1555,Wanda Iyer,40,Female,Vadodara,Gujarat,Self-Employed,41089,512,130412,22.2,24,6778,Personal Loan,Closed,0,2024-05-10,Rejected,Good,0,4,16.5,117727,Desktop,Low Income
+1556,Anita Joshi,46,Female,Delhi,Delhi,Business Owner,83782,725,141077,13.56,36,4791,Medical Emergency,Active,0,2026-03-27,Pending,Good,0,4,5.72,162061,iPhone,Middle Income
+1557,Padma Verma,41,Female,Lucknow,Uttar Pradesh,Salaried,44448,313,453718,24.62,48,14947,Medical Emergency,Active,0,2023-09-25,Approved,Poor,9,0,33.63,199599,iPhone,Low Income
+1558,Rekha Nair,35,Female,Kolkata,West Bengal,Self-Employed,180356,625,462115,20.36,36,17258,Travel Loan,Active,0,2023-07-31,Approved,Poor,3,5,9.57,807497,Android,High Income
+1559,Smita Singh,27,Female,Pune,Maharashtra,Freelancer,59340,492,985652,22.56,24,51406,Education Loan,Active,0,2023-06-06,Pending,Poor,9,0,70.0,355075,Android,Middle Income
+1560,Esha Chatterjee,49,Female,Chennai,Tamil Nadu,Self-Employed,118316,505,347425,27.42,60,10696,Medical Emergency,Default,1,2026-05-13,Rejected,Poor,8,3,9.04,843830,Desktop,High Income
+1561,Suresh Trivedi,37,Male,Hyderabad,Telangana,Self-Employed,198888,515,1273206,25.22,12,121146,Business Loan,Closed,0,2023-09-17,Rejected,Good,0,1,60.91,287496,iPhone,High Income
+1562,Kalpana Rao,26,Female,Chandigarh,Chandigarh,Freelancer,86216,781,637559,15.24,36,22176,Education Loan,Active,0,2026-04-10,Pending,Average,2,3,25.72,153946,Desktop,Middle Income
+1563,Sunita Rao,52,Female,Vadodara,Gujarat,Business Owner,161080,805,217116,10.99,48,5610,Travel Loan,Active,0,2023-12-09,Approved,Good,2,0,3.48,671233,Android,High Income
+1564,Roshni Menon,39,Female,Bhopal,Madhya Pradesh,Freelancer,77206,415,219177,22.69,36,8448,Travel Loan,Active,0,2023-09-08,Rejected,Poor,8,1,10.94,264863,Android,Middle Income
+1565,Zara Sharma,42,Female,Lucknow,Uttar Pradesh,Business Owner,198758,664,338905,21.39,36,12836,Business Loan,Active,0,2026-03-21,Approved,Average,4,5,6.46,278458,Desktop,High Income
+1566,Yasmin Menon,41,Female,Indore,Madhya Pradesh,Self-Employed,91674,425,149064,26.82,24,8092,Education Loan,Default,1,2024-04-29,Rejected,Average,2,4,8.83,300727,Desktop,Middle Income
+1567,Mohan Sharma,57,Male,Mumbai,Maharashtra,Business Owner,124544,567,138805,27.05,48,4762,Education Loan,Default,1,2025-04-30,Pending,Poor,4,3,3.82,299740,Desktop,High Income
+1568,Mira Chatterjee,43,Female,Surat,Gujarat,Salaried,165870,660,256216,18.96,24,12910,Personal Loan,Closed,0,2023-07-30,Approved,Poor,4,2,7.78,847995,Android,High Income
+1569,Arjun Sharma,29,Male,Hyderabad,Telangana,Freelancer,137903,723,150222,12.91,60,3411,Personal Loan,Closed,0,2023-08-15,Pending,Poor,3,2,2.47,245168,Android,High Income
+1570,Riya Iyer,42,Female,Bhopal,Madhya Pradesh,Business Owner,120755,587,1166144,27.55,6,210270,Business Loan,Closed,0,2023-09-08,Approved,Poor,9,5,70.0,668482,Desktop,High Income
+1571,Tarun Dubey,52,Male,Ahmedabad,Gujarat,Freelancer,126271,747,921248,12.9,60,20914,Car Loan,Closed,0,2023-06-09,Approved,Good,2,1,16.56,928723,Android,High Income
+1572,Kavya Rao,21,Female,Lucknow,Uttar Pradesh,Business Owner,264567,748,228493,12.75,12,20381,Personal Loan,Active,0,2023-11-12,Rejected,Good,1,5,7.7,1452153,Desktop,Premium
+1573,Karthik Nair,44,Male,Surat,Gujarat,Business Owner,277503,808,259822,10.05,12,22848,Travel Loan,Closed,0,2023-08-08,Approved,Poor,4,1,8.23,1466690,Desktop,Premium
+1574,Siddhant Sharma,50,Male,Chennai,Tamil Nadu,Freelancer,28746,543,469053,25.97,24,25262,Education Loan,Active,0,2025-11-06,Approved,Good,1,4,70.0,117944,iPhone,Low Income
+1575,Kabir Iyer,44,Male,Hyderabad,Telangana,Salaried,190032,695,303352,20.39,24,15497,Education Loan,Active,0,2023-04-13,Approved,Average,4,3,8.15,314488,Desktop,High Income
+1576,Arun Nair,28,Male,Delhi,Delhi,Salaried,170793,636,411879,17.43,24,20449,Business Loan,Closed,0,2024-07-03,Approved,Good,0,1,11.97,969575,iPhone,High Income
+1577,Suresh Rao,43,Male,Kolkata,West Bengal,Freelancer,121191,501,1668994,22.57,48,53101,Business Loan,Closed,0,2023-12-08,Rejected,Good,1,5,43.82,272828,Android,High Income
+1578,Jyoti Gupta,21,Female,Nagpur,Maharashtra,Business Owner,137570,510,461432,23.07,12,43425,Car Loan,Active,0,2025-08-25,Rejected,Poor,3,3,31.57,459533,Android,High Income
+1579,Vikram Sinha,39,Male,Jaipur,Rajasthan,Self-Employed,237916,687,209699,20.65,60,5631,Personal Loan,Active,0,2025-07-28,Approved,Average,3,2,2.37,1263970,Android,Premium
+1580,Nisha Chatterjee,54,Female,Bhopal,Madhya Pradesh,Business Owner,79559,538,385439,26.11,6,69219,Medical Emergency,Active,0,2024-05-15,Approved,Poor,8,3,70.0,116202,Desktop,Middle Income
+1581,Disha Rao,26,Female,Lucknow,Uttar Pradesh,Business Owner,217440,677,405887,21.79,48,12741,Medical Emergency,Closed,0,2024-11-09,Rejected,Average,2,5,5.86,1231581,iPhone,Premium
+1582,Mira Desai,33,Female,Delhi,Delhi,Freelancer,134336,813,288565,8.49,48,7111,Travel Loan,Active,0,2025-08-13,Pending,Poor,10,5,5.29,354278,Desktop,High Income
+1583,Prabhu Desai,60,Male,Kochi,Kerala,Self-Employed,119598,749,204521,13.15,6,35406,Travel Loan,Closed,0,2025-05-31,Approved,Good,1,2,29.6,205337,iPhone,High Income
+1584,Arjun Iyer,29,Male,Chandigarh,Chandigarh,Freelancer,127926,757,343994,14.66,12,30993,Travel Loan,Active,0,2024-08-18,Pending,Average,3,4,24.23,284638,Android,High Income
+1585,Manoj Bhat,36,Male,Surat,Gujarat,Business Owner,154625,550,951660,27.36,12,91543,Car Loan,Active,0,2025-05-02,Approved,Average,1,2,59.2,342282,Desktop,High Income
+1586,Naveen Desai,26,Male,Kolkata,West Bengal,Business Owner,193086,593,279057,24.26,6,49855,Travel Loan,Active,0,2025-05-25,Approved,Poor,8,3,25.82,571399,iPhone,High Income
+1587,Garima Reddy,22,Female,Kochi,Kerala,Salaried,130341,545,834157,26.54,12,79906,Business Loan,Closed,0,2025-03-15,Rejected,Poor,7,0,61.31,992026,Android,High Income
+1588,Wanda Sharma,50,Female,Coimbatore,Tamil Nadu,Business Owner,269990,663,524497,16.51,24,25808,Car Loan,Active,0,2025-11-12,Approved,Average,0,0,9.56,1726031,Desktop,Premium
+1589,Akshay Rao,54,Male,Pune,Maharashtra,Business Owner,85757,514,496827,27.37,12,47793,Medical Emergency,Closed,0,2024-02-16,Approved,Good,1,4,55.73,460592,Android,Middle Income
+1590,Rajesh Gupta,59,Male,Hyderabad,Telangana,Salaried,84803,504,486588,22.62,48,15494,Personal Loan,Default,1,2024-04-26,Rejected,Average,3,3,18.27,196492,Desktop,Middle Income
+1591,Tina Reddy,60,Female,Hyderabad,Telangana,Business Owner,88337,725,2216623,12.09,60,49408,Home Loan,Closed,0,2024-08-15,Approved,Good,1,3,55.93,252062,Desktop,Middle Income
+1592,Udaan Dubey,44,Male,Ahmedabad,Gujarat,Business Owner,151140,554,272734,24.78,12,25892,Travel Loan,Active,0,2025-06-29,Approved,Good,1,0,17.13,876445,Android,High Income
+1593,Sandhya Reddy,50,Female,Ahmedabad,Gujarat,Salaried,61501,583,313824,25.0,12,29827,Travel Loan,Active,0,2026-02-27,Approved,Good,2,1,48.5,284479,iPhone,Middle Income
+1594,Aadhya Gupta,38,Female,Kolkata,West Bengal,Business Owner,67880,730,735271,13.93,60,17081,Education Loan,Active,0,2024-10-25,Approved,Good,1,1,25.16,465831,Desktop,Middle Income
+1595,Roshni Joshi,46,Female,Bangalore,Karnataka,Salaried,27738,675,398788,16.96,6,69790,Personal Loan,Active,0,2023-12-23,Rejected,Good,2,1,70.0,32638,Desktop,Low Income
+1596,Amita Menon,25,Female,Delhi,Delhi,Freelancer,40004,319,281488,27.08,24,15318,Personal Loan,Closed,0,2026-03-21,Rejected,Average,3,3,38.29,39921,Desktop,Low Income
+1597,Pradeep Iyer,52,Male,Nashik,Maharashtra,Freelancer,54556,503,953370,26.45,48,32386,Education Loan,Active,0,2023-10-15,Rejected,Average,0,1,59.36,117426,Android,Middle Income
+1598,Anaya Menon,57,Female,Kochi,Kerala,Salaried,109315,594,386714,26.09,48,13058,Medical Emergency,Active,0,2026-02-18,Approved,Average,2,2,11.95,848522,Android,High Income
+1599,Kabir Menon,45,Male,Bangalore,Karnataka,Salaried,53342,800,111827,10.07,36,3612,Personal Loan,Active,0,2025-01-02,Approved,Good,1,2,6.77,304695,Android,Middle Income
+1600,Mohan Kumar,55,Male,Visakhapatnam,Andhra Pradesh,Self-Employed,175727,812,748696,10.0,6,128447,Education Loan,Active,0,2023-03-08,Rejected,Poor,7,5,70.0,231434,iPhone,High Income
+1601,Sheila Rao,42,Female,Delhi,Delhi,Self-Employed,93538,680,430712,20.9,12,40084,Car Loan,Active,0,2025-05-02,Approved,Average,0,2,42.85,137100,Desktop,Middle Income
+1602,Siddharth Dubey,29,Male,Ahmedabad,Gujarat,Salaried,47279,318,1418370,24.98,24,75686,Home Loan,Closed,0,2024-02-06,Rejected,Poor,3,0,70.0,11908,Desktop,Low Income
+1603,Yasmin Sharma,56,Female,Nagpur,Maharashtra,Salaried,121482,693,835405,20.17,36,31119,Education Loan,Default,1,2024-02-01,Approved,Average,4,2,25.62,568877,iPhone,High Income
+1604,Kavya Nair,35,Female,Bangalore,Karnataka,Salaried,79539,611,465855,20.48,48,14295,Travel Loan,Active,0,2023-09-17,Approved,Average,0,0,17.97,129703,iPhone,Middle Income
+1605,Mohan Patel,41,Male,Chandigarh,Chandigarh,Self-Employed,116654,566,789525,25.64,6,141601,Education Loan,Default,1,2025-01-01,Rejected,Poor,6,3,70.0,939513,Android,High Income
+1606,Aadhya Desai,44,Female,Kochi,Kerala,Freelancer,138897,834,968695,8.98,60,20099,Car Loan,Default,1,2025-09-22,Approved,Poor,9,5,14.47,852079,iPhone,High Income
+1607,Varun Gupta,54,Male,Jaipur,Rajasthan,Freelancer,122243,783,597714,12.84,6,103382,Car Loan,Closed,0,2023-03-11,Pending,Good,0,0,70.0,723142,iPhone,High Income
+1608,Roshni Kulkarni,40,Female,Bangalore,Karnataka,Salaried,93162,712,250586,13.54,36,8508,Personal Loan,Active,0,2024-09-16,Approved,Good,2,0,9.13,446241,Android,Middle Income
+1609,Neha Joshi,42,Female,Ahmedabad,Gujarat,Self-Employed,238509,657,375860,18.05,36,13597,Travel Loan,Closed,0,2024-08-11,Rejected,Average,0,4,5.7,1313926,Desktop,Premium
+1610,Hema Sinha,57,Female,Coimbatore,Tamil Nadu,Freelancer,46305,495,776557,24.8,6,138947,Home Loan,Active,0,2025-03-19,Rejected,Poor,7,2,70.0,154705,Android,Low Income
+1611,Disha Iyer,37,Female,Bhopal,Madhya Pradesh,Salaried,52586,557,854733,25.41,12,81407,Car Loan,Default,1,2026-02-13,Rejected,Good,0,2,70.0,351767,Android,Middle Income
+1612,Kavya Sinha,26,Female,Ahmedabad,Gujarat,Freelancer,149950,532,879116,24.64,24,46761,Car Loan,Default,1,2023-04-12,Pending,Poor,5,4,31.18,887842,Android,High Income
+1613,Zain Patel,32,Male,Coimbatore,Tamil Nadu,Business Owner,202014,731,169512,12.17,6,29263,Medical Emergency,Closed,0,2026-05-14,Pending,Good,1,4,14.49,593812,Android,High Income
+1614,Divya Kumar,53,Female,Nashik,Maharashtra,Salaried,153964,539,1496143,23.42,24,78670,Car Loan,Active,0,2024-10-30,Rejected,Average,2,1,51.1,225894,Desktop,High Income
+1615,Bhavna Menon,44,Female,Nagpur,Maharashtra,Freelancer,106515,515,202501,22.96,12,19046,Personal Loan,Default,1,2025-11-06,Pending,Poor,8,4,17.88,950537,Desktop,High Income
+1616,Rita Kulkarni,58,Female,Delhi,Delhi,Self-Employed,139900,832,167745,8.31,48,4119,Personal Loan,Active,0,2023-04-16,Approved,Good,2,0,2.94,753392,Desktop,High Income
+1617,Wanda Trivedi,54,Female,Nashik,Maharashtra,Freelancer,60282,499,811765,27.02,24,44152,Car Loan,Active,0,2025-06-30,Rejected,Average,0,5,70.0,226377,Desktop,Middle Income
+1618,Disha Kumar,43,Female,Kochi,Kerala,Salaried,114973,834,1441554,9.94,36,46474,Home Loan,Closed,0,2026-04-12,Approved,Poor,6,3,40.42,906850,Desktop,High Income
+1619,Vaibhav Iyer,39,Male,Indore,Madhya Pradesh,Freelancer,40461,341,511214,24.45,48,16793,Business Loan,Active,0,2023-09-05,Rejected,Good,1,0,41.5,48718,iPhone,Low Income
+1620,Amita Mishra,51,Female,Hyderabad,Telangana,Self-Employed,48932,520,653122,22.14,12,61172,Home Loan,Active,0,2026-02-14,Rejected,Average,1,3,70.0,187695,Android,Low Income
+1621,Pooja Chatterjee,42,Female,Visakhapatnam,Andhra Pradesh,Salaried,31858,337,955740,26.43,36,38726,Car Loan,Active,0,2026-04-22,Rejected,Poor,5,5,70.0,53090,Desktop,Low Income
+1622,Deepak Sharma,58,Male,Visakhapatnam,Andhra Pradesh,Freelancer,113330,832,1219783,9.81,12,107130,Car Loan,Closed,0,2023-04-09,Rejected,Good,1,3,70.0,557687,Desktop,High Income
+1623,Isha Chatterjee,45,Female,Indore,Madhya Pradesh,Self-Employed,77538,421,433246,26.88,12,41573,Medical Emergency,Closed,0,2023-08-31,Rejected,Average,2,2,53.62,186818,iPhone,Middle Income
+1624,Lavanya Reddy,35,Female,Chennai,Tamil Nadu,Freelancer,148103,632,105637,21.93,12,9883,Travel Loan,Default,1,2026-05-10,Approved,Average,4,1,6.67,228678,Android,High Income
+1625,Rajesh Dubey,22,Male,Chandigarh,Chandigarh,Self-Employed,113882,792,646196,13.71,12,57931,Education Loan,Active,0,2025-10-07,Rejected,Average,0,3,50.87,653263,iPhone,High Income
+1626,Karthik Iyer,28,Male,Chandigarh,Chandigarh,Salaried,78311,772,1563382,12.3,24,73813,Home Loan,Active,0,2023-07-25,Rejected,Average,2,0,70.0,327214,Desktop,Middle Income
+1627,Anita Mishra,23,Female,Mumbai,Maharashtra,Self-Employed,75880,700,1912112,13.5,12,171233,Home Loan,Closed,0,2023-07-01,Rejected,Average,2,1,70.0,204109,Desktop,Middle Income
+1628,Rajesh Menon,25,Male,Nagpur,Maharashtra,Self-Employed,226119,695,187926,16.23,48,5348,Medical Emergency,Closed,0,2024-08-21,Approved,Average,1,2,2.37,986315,Desktop,High Income
+1629,Lavanya Kulkarni,59,Female,Chandigarh,Chandigarh,Business Owner,127441,549,450522,23.31,24,23664,Travel Loan,Active,0,2023-08-21,Rejected,Average,1,3,18.57,534397,iPhone,High Income
+1630,Aadhya Gupta,51,Female,Nagpur,Maharashtra,Business Owner,230151,710,1364278,12.12,12,121291,Car Loan,Active,0,2025-04-22,Rejected,Average,2,5,52.7,1166093,iPhone,Premium
+1631,Hema Kulkarni,37,Female,Delhi,Delhi,Freelancer,88636,772,479142,12.88,6,82883,Medical Emergency,Active,0,2024-11-06,Rejected,Good,0,5,70.0,157837,Android,Middle Income
+1632,Anand Sharma,45,Male,Bangalore,Karnataka,Freelancer,144567,680,333095,20.6,60,8936,Business Loan,Active,0,2024-08-17,Approved,Poor,9,5,6.18,440474,Android,High Income
+1633,Bhavna Menon,34,Female,Kochi,Kerala,Self-Employed,43575,318,326066,27.07,6,58714,Travel Loan,Active,0,2024-05-21,Rejected,Average,0,1,70.0,170558,Android,Low Income
+1634,Akshara Singh,45,Female,Surat,Gujarat,Self-Employed,234124,874,90122,9.08,6,15420,Personal Loan,Closed,0,2023-11-07,Approved,Good,2,4,6.59,1768508,Android,Premium
+1635,Anita Joshi,40,Female,Indore,Madhya Pradesh,Business Owner,184310,511,312511,23.81,6,55761,Education Loan,Active,0,2026-02-22,Approved,Good,0,1,30.25,626068,iPhone,High Income
+1636,Isha Mishra,53,Female,Jaipur,Rajasthan,Business Owner,54512,654,1446264,20.37,60,38615,Car Loan,Closed,0,2025-09-03,Approved,Good,0,3,70.0,293893,Desktop,Middle Income
+1637,Zain Desai,42,Male,Pune,Maharashtra,Salaried,45005,587,306802,23.02,48,9836,Travel Loan,Default,1,2026-03-06,Approved,Poor,10,4,21.86,194538,Android,Low Income
+1638,Qais Dubey,37,Male,Vadodara,Gujarat,Freelancer,122060,672,218528,21.01,60,5913,Personal Loan,Active,0,2025-10-20,Approved,Average,4,3,4.84,772091,iPhone,High Income
+1639,Bhavin Reddy,51,Male,Coimbatore,Tamil Nadu,Salaried,47536,517,233465,26.2,6,41937,Education Loan,Active,0,2025-10-11,Approved,Average,0,0,70.0,116196,Android,Low Income
+1640,Sandhya Mishra,47,Female,Surat,Gujarat,Salaried,97791,460,868553,24.61,48,28610,Car Loan,Active,0,2024-02-23,Approved,Good,1,4,29.26,459149,Desktop,Middle Income
+1641,Nandini Joshi,37,Female,Nagpur,Maharashtra,Business Owner,105212,669,496901,21.56,12,46401,Medical Emergency,Active,0,2023-05-18,Approved,Good,0,1,44.1,693348,Android,High Income
+1642,Zara Rao,33,Female,Hyderabad,Telangana,Business Owner,136778,548,723330,22.37,12,67828,Education Loan,Closed,0,2024-08-05,Approved,Good,0,1,49.59,487918,iPhone,High Income
+1643,Disha Joshi,46,Female,Ahmedabad,Gujarat,Self-Employed,60309,703,163477,12.61,24,7742,Medical Emergency,Active,0,2026-03-24,Approved,Good,2,3,12.84,273099,Desktop,Middle Income
+1644,Akshara Joshi,51,Female,Lucknow,Uttar Pradesh,Self-Employed,40700,418,471188,27.93,48,16403,Personal Loan,Closed,0,2025-06-19,Approved,Average,0,1,40.3,139140,iPhone,Low Income
+1645,Aisha Desai,53,Female,Hyderabad,Telangana,Self-Employed,186838,701,840551,13.51,36,28528,Education Loan,Active,0,2024-07-22,Approved,Good,2,1,15.27,374185,Desktop,High Income
+1646,Jatin Mishra,49,Male,Nagpur,Maharashtra,Freelancer,114832,561,783768,25.35,24,41968,Education Loan,Closed,0,2024-03-13,Approved,Average,2,5,36.55,644677,Desktop,High Income
+1647,Gaurav Bhat,32,Male,Mumbai,Maharashtra,Self-Employed,155888,684,357331,19.16,24,18040,Personal Loan,Closed,0,2023-03-10,Approved,Average,0,4,11.57,486290,Desktop,High Income
+1648,Vaishali Dubey,46,Female,Delhi,Delhi,Freelancer,60936,720,1828080,12.23,6,315640,Business Loan,Closed,0,2026-01-22,Rejected,Good,1,1,70.0,348223,Android,Middle Income
+1649,Farhan Sharma,60,Male,Pune,Maharashtra,Self-Employed,74510,442,112614,24.52,6,20133,Travel Loan,Active,0,2023-02-04,Rejected,Poor,7,1,27.02,443463,iPhone,Middle Income
+1650,Aadhya Verma,58,Female,Chandigarh,Chandigarh,Salaried,194193,706,401084,13.67,6,69537,Medical Emergency,Active,0,2023-04-02,Approved,Average,0,1,35.81,664937,iPhone,High Income
+1651,Akshay Trivedi,47,Male,Chennai,Tamil Nadu,Salaried,101569,640,229019,19.36,36,8436,Personal Loan,Active,0,2023-06-26,Approved,Average,0,0,8.31,391366,Android,High Income
+1652,Roshni Sharma,31,Female,Mumbai,Maharashtra,Self-Employed,207233,745,179358,13.84,24,8597,Medical Emergency,Closed,0,2023-04-20,Rejected,Good,2,1,4.15,1151138,iPhone,Premium
+1653,Rekha Iyer,29,Female,Visakhapatnam,Andhra Pradesh,Freelancer,79261,515,717804,27.01,12,68925,Car Loan,Active,0,2024-12-15,Pending,Good,1,4,70.0,290638,Desktop,Middle Income
+1654,Ujjwala Verma,23,Female,Visakhapatnam,Andhra Pradesh,Business Owner,90816,675,277464,19.41,24,14041,Medical Emergency,Active,0,2024-07-04,Approved,Good,2,4,15.46,489615,Android,Middle Income
+1655,Ravi Rao,50,Male,Ahmedabad,Gujarat,Salaried,50224,664,1496587,19.95,12,138599,Home Loan,Active,0,2023-08-03,Rejected,Average,0,2,70.0,467677,Desktop,Middle Income
+1656,Priya Verma,47,Female,Nagpur,Maharashtra,Freelancer,69128,731,2073840,15.61,24,101155,Home Loan,Active,0,2026-03-25,Rejected,Good,2,3,70.0,411204,Desktop,Middle Income
+1657,Aditi Kulkarni,51,Female,Jaipur,Rajasthan,Freelancer,119813,691,811517,19.61,36,29997,Education Loan,Closed,0,2025-05-22,Approved,Average,4,0,25.04,641435,iPhone,High Income
+1658,Roshni Sharma,31,Female,Coimbatore,Tamil Nadu,Self-Employed,118795,805,616205,11.86,48,16184,Business Loan,Default,1,2023-10-17,Approved,Poor,3,0,13.62,524296,iPhone,High Income
+1659,Fiona Verma,50,Female,Mumbai,Maharashtra,Self-Employed,92535,488,146780,23.81,12,13865,Personal Loan,Closed,0,2025-09-04,Pending,Good,2,2,14.98,102592,Android,Middle Income
+1660,Divya Dubey,56,Female,Surat,Gujarat,Self-Employed,163812,842,840529,9.51,12,73704,Education Loan,Default,1,2024-08-02,Approved,Average,1,3,44.99,543001,Desktop,High Income
+1661,Smita Kulkarni,55,Female,Bangalore,Karnataka,Freelancer,89003,742,256405,14.96,12,23137,Business Loan,Active,0,2026-05-12,Rejected,Good,2,0,26.0,420112,iPhone,Middle Income
+1662,Zain Nair,29,Male,Nagpur,Maharashtra,Self-Employed,51599,508,228041,23.81,36,8923,Personal Loan,Active,0,2025-05-13,Rejected,Good,1,0,17.29,236849,Android,Middle Income
+1663,Harsh Trivedi,27,Male,Nashik,Maharashtra,Salaried,110777,551,942583,25.94,6,169194,Education Loan,Default,1,2025-04-02,Approved,Poor,10,0,70.0,709754,iPhone,High Income
+1664,Naveen Menon,37,Male,Hyderabad,Telangana,Business Owner,181612,690,225669,20.69,48,6950,Medical Emergency,Default,1,2025-02-24,Pending,Average,3,4,3.83,996509,Desktop,High Income
+1665,Deepak Sharma,42,Male,Visakhapatnam,Andhra Pradesh,Freelancer,50901,663,288545,20.88,36,10853,Medical Emergency,Active,0,2025-01-26,Approved,Average,2,0,21.32,414220,iPhone,Middle Income
+1666,Bhavna Desai,22,Female,Kochi,Kerala,Freelancer,48426,450,284236,24.14,24,15047,Personal Loan,Default,1,2025-03-22,Approved,Average,0,4,31.07,198640,Android,Low Income
+1667,Nikhil Mishra,27,Male,Pune,Maharashtra,Self-Employed,205916,776,1024327,13.72,36,34869,Car Loan,Closed,0,2023-03-25,Approved,Average,4,4,16.93,1461375,Android,Premium
+1668,Disha Patel,30,Female,Bhopal,Madhya Pradesh,Salaried,120116,762,227090,15.92,60,5512,Personal Loan,Active,0,2023-06-12,Approved,Poor,7,5,4.59,884610,iPhone,High Income
+1669,Pradeep Sinha,37,Male,Kolkata,West Bengal,Self-Employed,221995,854,1191781,8.2,12,103781,Business Loan,Closed,0,2023-04-04,Approved,Average,2,4,46.75,1908110,Desktop,Premium
+1670,Rekha Desai,38,Female,Mumbai,Maharashtra,Business Owner,104299,509,118035,26.69,24,6400,Medical Emergency,Closed,0,2024-10-26,Approved,Good,0,1,6.14,218950,Android,High Income
+1671,Wajid Desai,59,Male,Nashik,Maharashtra,Business Owner,216401,802,598705,9.32,48,14989,Education Loan,Active,0,2024-03-07,Approved,Good,1,5,6.93,1546425,Desktop,Premium
+1672,Abhishek Kulkarni,37,Male,Surat,Gujarat,Salaried,193198,792,305086,15.87,48,8625,Medical Emergency,Default,1,2024-10-07,Pending,Poor,8,2,4.46,505998,iPhone,High Income
+1673,Neha Gupta,60,Female,Visakhapatnam,Andhra Pradesh,Self-Employed,203647,740,902097,14.26,6,156664,Education Loan,Closed,0,2025-02-14,Rejected,Poor,9,4,70.0,776189,Desktop,High Income
+1674,Sanjay Kulkarni,34,Male,Lucknow,Uttar Pradesh,Salaried,169617,648,2108252,17.07,60,52474,Home Loan,Active,0,2025-01-13,Pending,Good,2,2,30.94,534918,Desktop,High Income
+1675,Abhinav Chatterjee,53,Male,Kochi,Kerala,Business Owner,109008,706,400189,13.98,36,13673,Education Loan,Active,0,2023-12-19,Approved,Good,1,3,12.54,888065,Desktop,High Income
+1676,Gaurav Sinha,47,Male,Vadodara,Gujarat,Business Owner,99512,725,790606,12.12,48,20866,Home Loan,Active,0,2024-05-26,Approved,Average,0,2,20.97,419717,Android,Middle Income
+1677,Yasmin Kumar,44,Female,Mumbai,Maharashtra,Business Owner,194718,761,134609,15.45,36,4695,Travel Loan,Active,0,2024-08-23,Approved,Poor,6,2,2.41,339093,Android,High Income
+1678,Varun Sinha,50,Male,Nashik,Maharashtra,Self-Employed,219220,804,2170913,9.77,12,190625,Home Loan,Active,0,2025-08-04,Pending,Good,1,1,70.0,1013515,Desktop,Premium
+1679,Rajesh Patel,47,Male,Coimbatore,Tamil Nadu,Business Owner,276012,748,372660,12.28,60,8342,Education Loan,Closed,0,2023-05-03,Approved,Poor,3,3,3.02,1508326,iPhone,Premium
+1680,Aditi Patel,44,Female,Surat,Gujarat,Business Owner,162351,563,187625,22.62,48,5974,Travel Loan,Default,1,2023-10-18,Approved,Average,3,5,3.68,556342,Android,High Income
+1681,Rita Iyer,27,Female,Indore,Madhya Pradesh,Salaried,140125,751,186314,15.01,24,9034,Travel Loan,Closed,0,2023-03-15,Approved,Good,2,2,6.45,823303,Android,High Income
+1682,Prabhu Desai,22,Male,Jaipur,Rajasthan,Freelancer,98864,585,631984,26.28,48,21408,Car Loan,Active,0,2023-10-28,Approved,Good,2,5,21.65,167398,Desktop,Middle Income
+1683,Esha Iyer,35,Female,Mumbai,Maharashtra,Self-Employed,192890,655,186011,16.89,24,9186,Personal Loan,Closed,0,2023-11-16,Approved,Average,4,1,4.76,560934,Desktop,High Income
+1684,Nandini Bhat,45,Female,Nagpur,Maharashtra,Self-Employed,177687,746,114923,12.7,60,2597,Education Loan,Active,0,2023-09-02,Pending,Good,1,4,1.46,964162,Desktop,High Income
+1685,Eshan Dubey,50,Male,Visakhapatnam,Andhra Pradesh,Salaried,157394,616,368871,20.45,36,13793,Car Loan,Active,0,2023-06-12,Approved,Good,2,5,8.76,763849,Android,High Income
+1686,Queenie Trivedi,36,Female,Jaipur,Rajasthan,Freelancer,129499,593,499588,26.14,12,47759,Medical Emergency,Active,0,2023-07-07,Approved,Poor,7,4,36.88,490955,Desktop,High Income
+1687,Anand Kumar,29,Male,Coimbatore,Tamil Nadu,Freelancer,32977,406,989310,23.37,48,31909,Business Loan,Default,1,2023-05-30,Rejected,Poor,3,2,70.0,171174,Android,Low Income
+1688,Pooja Reddy,26,Female,Nagpur,Maharashtra,Self-Employed,66181,677,1221796,19.54,24,61910,Business Loan,Closed,0,2026-04-21,Rejected,Good,1,5,70.0,202130,Desktop,Middle Income
+1689,Priya Iyer,47,Female,Bhopal,Madhya Pradesh,Freelancer,89566,723,1213510,12.71,48,32381,Business Loan,Active,0,2026-02-23,Approved,Good,1,2,36.15,455384,Desktop,Middle Income
+1690,Ujjwala Reddy,28,Female,Chennai,Tamil Nadu,Business Owner,51708,563,1186723,27.36,36,48677,Business Loan,Default,1,2024-12-02,Approved,Poor,7,0,70.0,332363,Desktop,Middle Income
+1691,Pradeep Singh,35,Male,Lucknow,Uttar Pradesh,Freelancer,90769,556,1189594,23.92,6,212325,Business Loan,Active,0,2025-03-22,Rejected,Average,2,1,70.0,200612,Android,Middle Income
+1692,Wajid Verma,41,Male,Coimbatore,Tamil Nadu,Business Owner,221308,802,430878,11.15,24,20112,Travel Loan,Closed,0,2024-11-14,Approved,Average,2,1,9.09,1142215,Desktop,Premium
+1693,Akshara Chatterjee,49,Female,Kolkata,West Bengal,Business Owner,197662,701,449624,15.05,36,15597,Personal Loan,Closed,0,2024-02-19,Approved,Good,1,2,7.89,220425,Android,High Income
+1694,Isha Bhat,22,Female,Indore,Madhya Pradesh,Business Owner,257334,747,1749830,13.3,12,156536,Business Loan,Active,0,2024-10-28,Rejected,Good,0,1,60.83,836420,Desktop,High Income
+1695,Aditi Sinha,51,Female,Delhi,Delhi,Business Owner,230302,895,361982,11.64,24,16978,Education Loan,Active,0,2025-01-26,Pending,Good,1,2,7.37,1628049,iPhone,Premium
+1696,Pooja Dubey,29,Female,Bangalore,Karnataka,Freelancer,126612,711,128863,15.3,48,3605,Travel Loan,Active,0,2024-06-17,Approved,Good,2,4,2.85,999840,Desktop,High Income
+1697,Zara Sharma,29,Female,Bangalore,Karnataka,Freelancer,136861,684,883572,21.43,12,82455,Education Loan,Active,0,2024-06-06,Approved,Good,2,5,60.25,471608,Desktop,High Income
+1698,Karthik Singh,47,Male,Vadodara,Gujarat,Business Owner,261305,774,327032,15.19,6,56945,Travel Loan,Active,0,2026-01-08,Pending,Good,0,4,21.79,1185915,iPhone,Premium
+1699,Queenie Chatterjee,25,Female,Bangalore,Karnataka,Salaried,166352,557,319222,25.19,6,57180,Travel Loan,Closed,0,2024-07-21,Approved,Good,0,5,34.37,651880,iPhone,High Income
+1700,Akshara Gupta,42,Female,Bangalore,Karnataka,Self-Employed,209827,797,1838112,13.36,60,42162,Business Loan,Closed,0,2025-03-09,Approved,Good,1,0,20.09,1807972,Android,Premium
+1701,Manish Chatterjee,48,Male,Pune,Maharashtra,Freelancer,137141,614,221242,19.51,48,6674,Travel Loan,Closed,0,2023-11-09,Approved,Average,2,5,4.87,804877,Android,High Income
+1702,Varun Desai,32,Male,Hyderabad,Telangana,Salaried,159833,808,458663,11.78,12,40704,Personal Loan,Active,0,2024-02-18,Approved,Good,0,5,25.47,418950,iPhone,High Income
+1703,Jatin Iyer,35,Male,Lucknow,Uttar Pradesh,Freelancer,28577,370,229090,27.27,36,9385,Education Loan,Closed,0,2025-03-28,Approved,Average,0,3,32.84,119962,Android,Low Income
+1704,Qais Kulkarni,58,Male,Hyderabad,Telangana,Salaried,65900,659,320792,21.48,6,56864,Medical Emergency,Closed,0,2025-04-30,Approved,Average,2,5,70.0,266136,Android,Middle Income
+1705,Nikhil Trivedi,44,Male,Nagpur,Maharashtra,Freelancer,91680,457,53804,27.67,36,2215,Personal Loan,Closed,0,2024-09-07,Rejected,Average,2,0,2.42,327619,Android,Middle Income
+1706,Zain Kulkarni,51,Male,Mumbai,Maharashtra,Freelancer,120633,831,123786,11.59,12,10974,Personal Loan,Default,1,2023-03-21,Approved,Poor,5,5,9.1,692634,Android,High Income
+1707,Aniket Desai,44,Male,Bhopal,Madhya Pradesh,Business Owner,265810,690,2463545,18.52,48,73037,Home Loan,Closed,0,2025-10-15,Pending,Good,0,1,27.48,562872,Android,High Income
+1708,Fiona Bhat,37,Female,Bhopal,Madhya Pradesh,Freelancer,28732,313,135885,23.99,60,3908,Education Loan,Active,0,2023-12-14,Rejected,Average,4,5,13.6,142679,Android,Low Income
+1709,Rajesh Bhat,35,Male,Bangalore,Karnataka,Business Owner,67386,457,535239,27.81,48,18596,Education Loan,Closed,0,2023-09-20,Rejected,Good,1,3,27.6,234669,iPhone,Middle Income
+1710,Tina Singh,51,Female,Nagpur,Maharashtra,Self-Employed,72986,512,124761,25.09,12,11863,Travel Loan,Closed,0,2024-04-08,Rejected,Good,2,0,16.25,230956,iPhone,Middle Income
+1711,Anand Desai,42,Male,Nashik,Maharashtra,Freelancer,124600,567,604550,23.97,48,19699,Car Loan,Closed,0,2023-01-30,Approved,Average,0,1,15.81,391021,Android,High Income
+1712,Siddhant Verma,46,Male,Indore,Madhya Pradesh,Salaried,169969,746,693736,13.94,60,16120,Car Loan,Active,0,2026-01-22,Rejected,Poor,10,4,9.48,475570,iPhone,High Income
+1713,Aniket Iyer,53,Male,Indore,Madhya Pradesh,Freelancer,141985,595,305514,23.53,48,9881,Travel Loan,Default,1,2025-05-23,Approved,Poor,7,0,6.96,583172,Desktop,High Income
+1714,Ramesh Gupta,27,Male,Jaipur,Rajasthan,Business Owner,267599,678,205039,16.72,12,18673,Medical Emergency,Active,0,2025-03-25,Rejected,Poor,4,4,6.98,882965,Desktop,High Income
+1715,Deepak Nair,22,Male,Lucknow,Uttar Pradesh,Freelancer,93888,707,1312668,15.12,48,36612,Business Loan,Active,0,2023-11-22,Approved,Good,2,1,39.0,296331,Android,Middle Income
+1716,Yadav Joshi,35,Male,Pune,Maharashtra,Business Owner,274996,701,410899,13.11,36,13866,Education Loan,Closed,0,2023-01-01,Pending,Good,0,5,5.04,1129131,Android,Premium
+1717,Aadhya Mishra,40,Female,Lucknow,Uttar Pradesh,Salaried,35524,686,1065720,18.46,12,97938,Home Loan,Closed,0,2025-03-11,Rejected,Good,0,5,70.0,114840,Desktop,Low Income
+1718,Siddhant Bhat,25,Male,Jaipur,Rajasthan,Freelancer,43407,505,357195,22.74,60,10016,Medical Emergency,Closed,0,2025-12-02,Approved,Average,0,5,23.07,35747,iPhone,Low Income
+1719,Qais Joshi,51,Male,Jaipur,Rajasthan,Business Owner,128334,563,1152877,25.25,12,109714,Business Loan,Closed,0,2024-06-07,Approved,Good,1,0,70.0,600033,Android,High Income
+1720,Hema Sinha,31,Female,Nagpur,Maharashtra,Freelancer,54443,667,366311,16.62,48,10498,Medical Emergency,Closed,0,2023-08-04,Rejected,Average,3,3,19.28,129702,iPhone,Middle Income
+1721,Sheila Trivedi,42,Female,Vadodara,Gujarat,Freelancer,71748,442,472571,22.08,36,18067,Medical Emergency,Active,0,2026-02-22,Approved,Poor,4,5,25.18,355780,Desktop,Middle Income
+1722,Smita Trivedi,45,Female,Delhi,Delhi,Salaried,174754,829,399048,11.82,6,68819,Business Loan,Active,0,2023-03-23,Pending,Average,4,3,39.38,612871,iPhone,High Income
+1723,Jyoti Sinha,54,Female,Delhi,Delhi,Business Owner,263165,856,276386,10.51,60,5941,Travel Loan,Active,0,2025-04-24,Pending,Good,1,0,2.26,1112948,Android,Premium
+1724,Sheila Bhat,43,Female,Chandigarh,Chandigarh,Self-Employed,112517,728,1260924,15.13,60,30083,Car Loan,Closed,0,2025-04-01,Pending,Good,2,5,26.74,537516,iPhone,High Income
+1725,Nayan Kumar,42,Male,Chandigarh,Chandigarh,Self-Employed,122977,656,97412,16.61,60,2400,Medical Emergency,Closed,0,2025-09-21,Approved,Average,1,2,1.95,941758,iPhone,High Income
+1726,Indira Bhat,31,Female,Chennai,Tamil Nadu,Freelancer,27087,357,812610,23.14,60,22973,Car Loan,Active,0,2024-02-11,Rejected,Good,2,5,70.0,24905,Android,Low Income
+1727,Amar Joshi,46,Male,Ahmedabad,Gujarat,Self-Employed,227665,737,239494,14.13,36,8200,Education Loan,Closed,0,2023-06-18,Approved,Average,2,4,3.6,1695600,iPhone,Premium
+1728,Kabir Patel,36,Male,Kochi,Kerala,Self-Employed,214986,720,2247447,12.11,60,50118,Home Loan,Active,0,2024-08-30,Pending,Good,0,1,23.31,526043,Android,High Income
+1729,Wajid Dubey,49,Male,Vadodara,Gujarat,Self-Employed,148088,595,1038057,27.09,60,31753,Business Loan,Active,0,2025-01-28,Approved,Good,1,2,21.44,652266,iPhone,High Income
+1730,Bhavin Mishra,43,Male,Bangalore,Karnataka,Self-Employed,124321,626,470039,20.77,6,83153,Business Loan,Active,0,2024-04-11,Pending,Average,2,0,66.89,833435,Desktop,High Income
+1731,Aadhya Mishra,35,Female,Nashik,Maharashtra,Freelancer,100269,527,621281,24.76,48,20516,Education Loan,Active,0,2024-12-12,Rejected,Average,4,5,20.46,260341,iPhone,High Income
+1732,Rohan Bhat,25,Male,Ahmedabad,Gujarat,Freelancer,149171,514,551758,26.28,60,16611,Education Loan,Default,1,2024-09-15,Rejected,Poor,10,2,11.14,764548,iPhone,High Income
+1733,Tarun Trivedi,47,Male,Pune,Maharashtra,Freelancer,138080,503,423352,27.83,24,23200,Personal Loan,Active,0,2024-02-03,Rejected,Good,1,5,16.8,369038,Android,High Income
+1734,Ashok Sharma,52,Male,Hyderabad,Telangana,Freelancer,36679,348,1100370,27.68,60,34048,Business Loan,Closed,0,2024-09-29,Rejected,Good,1,1,70.0,30129,iPhone,Low Income
+1735,Amar Menon,37,Male,Nagpur,Maharashtra,Salaried,68382,533,1236521,24.41,60,35867,Home Loan,Closed,0,2026-02-14,Rejected,Average,0,4,52.45,131929,Android,Middle Income
+1736,Divya Verma,21,Female,Coimbatore,Tamil Nadu,Salaried,21221,467,469450,24.31,48,15385,Personal Loan,Closed,0,2026-01-01,Rejected,Good,2,3,70.0,52654,Android,Low Income
+1737,Divya Gupta,59,Female,Chandigarh,Chandigarh,Self-Employed,155526,590,479389,25.04,36,19070,Travel Loan,Default,1,2023-08-09,Approved,Poor,4,2,12.26,505587,iPhone,High Income
+1738,Udaan Trivedi,31,Male,Hyderabad,Telangana,Business Owner,100635,808,907572,8.62,36,28700,Business Loan,Active,0,2023-05-15,Pending,Good,0,5,28.52,781395,iPhone,High Income
+1739,Farhan Gupta,36,Male,Nagpur,Maharashtra,Self-Employed,248156,753,301880,12.17,60,6741,Personal Loan,Active,0,2025-12-15,Approved,Good,2,5,2.72,1172248,Desktop,Premium
+1740,Amita Mishra,33,Female,Kolkata,West Bengal,Freelancer,42757,529,1194056,26.58,36,48478,Car Loan,Default,1,2025-09-18,Rejected,Good,0,2,70.0,152129,Desktop,Low Income
+1741,Nisha Dubey,39,Female,Delhi,Delhi,Salaried,69303,445,1768358,23.84,48,57495,Business Loan,Closed,0,2024-01-21,Rejected,Average,0,2,70.0,301799,iPhone,Middle Income
+1742,Abhishek Menon,53,Male,Coimbatore,Tamil Nadu,Self-Employed,173364,689,162456,20.09,6,28684,Personal Loan,Active,0,2024-02-28,Approved,Good,2,1,16.55,719333,Desktop,High Income
+1743,Amit Kulkarni,34,Male,Hyderabad,Telangana,Freelancer,25621,423,223408,25.96,12,21337,Travel Loan,Active,0,2026-05-11,Pending,Poor,3,1,70.0,42137,Android,Low Income
+1744,Hema Sinha,40,Female,Lucknow,Uttar Pradesh,Freelancer,78635,753,266866,12.04,36,8868,Travel Loan,Closed,0,2025-03-20,Approved,Good,2,0,11.28,428485,Android,Middle Income
+1745,Sandhya Nair,25,Female,Hyderabad,Telangana,Salaried,61660,650,886562,16.4,12,80606,Business Loan,Closed,0,2024-08-09,Pending,Poor,9,2,70.0,381154,iPhone,Middle Income
+1746,Divya Singh,46,Female,Lucknow,Uttar Pradesh,Salaried,165424,754,274858,12.8,36,9234,Business Loan,Default,1,2023-05-19,Approved,Good,1,1,5.58,287669,Android,High Income
+1747,Tina Bhat,49,Female,Pune,Maharashtra,Business Owner,206500,846,1808075,8.16,12,157415,Business Loan,Active,0,2023-12-26,Rejected,Good,0,2,70.0,1025970,iPhone,Premium
+1748,Anita Patel,46,Female,Surat,Gujarat,Self-Employed,116495,758,1815362,12.25,12,161505,Home Loan,Active,0,2024-08-12,Rejected,Good,0,4,70.0,754231,Desktop,High Income
+1749,Deepak Mishra,41,Male,Delhi,Delhi,Salaried,199506,533,236620,24.46,48,7774,Business Loan,Active,0,2023-01-13,Rejected,Good,0,5,3.9,445012,iPhone,High Income
+1750,Tarun Patel,45,Male,Visakhapatnam,Andhra Pradesh,Salaried,78856,790,1344169,14.51,6,233604,Business Loan,Active,0,2025-03-03,Approved,Good,1,2,70.0,459457,iPhone,Middle Income
+1751,Abhishek Dubey,60,Male,Ahmedabad,Gujarat,Freelancer,108453,732,1452575,13.92,48,39635,Home Loan,Active,0,2025-01-23,Rejected,Average,3,2,36.55,368104,Desktop,High Income
+1752,Jatin Desai,30,Male,Delhi,Delhi,Business Owner,157576,777,231097,15.41,60,5547,Education Loan,Active,0,2025-03-06,Approved,Good,2,3,3.52,665455,iPhone,High Income
+1753,Bhavna Chatterjee,46,Female,Pune,Maharashtra,Self-Employed,104489,611,608109,20.28,60,16206,Business Loan,Closed,0,2024-09-20,Approved,Average,3,2,15.51,875282,Android,High Income
+1754,Meera Dubey,27,Female,Kochi,Kerala,Business Owner,128727,819,955455,9.65,24,43935,Home Loan,Active,0,2024-02-27,Approved,Good,0,3,34.13,224993,iPhone,High Income
+1755,Harish Sinha,30,Male,Surat,Gujarat,Self-Employed,79500,610,2320391,17.9,60,58796,Home Loan,Active,0,2023-05-14,Approved,Poor,3,5,70.0,150889,Android,Middle Income
+1756,Rajesh Patel,42,Male,Bangalore,Karnataka,Freelancer,147101,682,946718,17.22,24,46908,Home Loan,Closed,0,2023-12-25,Rejected,Average,3,3,31.89,555069,iPhone,High Income
+1757,Divya Mishra,31,Female,Pune,Maharashtra,Self-Employed,148838,560,1059161,25.19,12,100764,Business Loan,Closed,0,2023-10-28,Rejected,Good,0,0,67.7,896117,iPhone,High Income
+1758,Cavin Patel,29,Male,Surat,Gujarat,Business Owner,149449,744,357324,12.68,60,8071,Personal Loan,Active,0,2026-03-06,Pending,Good,1,0,5.4,715655,iPhone,High Income
+1759,Shreya Bhat,25,Female,Chennai,Tamil Nadu,Self-Employed,203586,726,732724,14.71,60,17320,Home Loan,Active,0,2025-10-10,Approved,Average,0,2,8.51,1764189,Android,Premium
+1760,Sunita Bhat,37,Female,Lucknow,Uttar Pradesh,Freelancer,93214,412,609075,24.94,60,17855,Home Loan,Active,0,2025-07-27,Approved,Average,0,2,19.15,493214,Desktop,Middle Income
+1761,Darshan Mishra,23,Male,Pune,Maharashtra,Salaried,170379,509,2396947,23.82,36,93812,Home Loan,Default,1,2025-11-15,Approved,Poor,9,2,55.06,584611,iPhone,High Income
+1762,Aadhya Chatterjee,29,Female,Chandigarh,Chandigarh,Freelancer,97401,498,474705,24.93,36,18856,Car Loan,Default,1,2023-02-17,Pending,Poor,8,4,19.36,159519,Android,Middle Income
+1763,Siddhant Kumar,32,Male,Chandigarh,Chandigarh,Salaried,60371,692,95815,20.81,6,16952,Travel Loan,Default,1,2025-08-01,Approved,Poor,4,1,28.08,405531,Desktop,Middle Income
+1764,Wanda Singh,60,Female,Hyderabad,Telangana,Salaried,56363,502,147294,27.51,6,26555,Personal Loan,Default,1,2023-06-12,Rejected,Poor,6,1,47.11,126213,iPhone,Middle Income
+1765,Ujjwala Trivedi,33,Female,Nagpur,Maharashtra,Self-Employed,225660,776,1484005,14.42,24,71546,Home Loan,Closed,0,2023-12-27,Approved,Good,2,0,31.71,666845,Android,High Income
+1766,Meera Mishra,57,Female,Lucknow,Uttar Pradesh,Salaried,39865,396,777554,23.12,12,73194,Car Loan,Active,0,2024-05-28,Rejected,Average,2,1,70.0,116810,iPhone,Low Income
+1767,Prabhu Sharma,37,Male,Kolkata,West Bengal,Self-Employed,56948,431,426676,22.38,48,13531,Car Loan,Closed,0,2023-06-30,Rejected,Poor,10,0,23.76,490211,iPhone,Middle Income
+1768,Zara Joshi,25,Female,Visakhapatnam,Andhra Pradesh,Freelancer,120308,663,475179,18.7,36,17346,Medical Emergency,Active,0,2023-12-16,Approved,Average,1,1,14.42,815754,Android,High Income
+1769,Garima Reddy,50,Female,Indore,Madhya Pradesh,Business Owner,171536,737,2047402,13.81,36,69786,Home Loan,Default,1,2023-11-02,Approved,Average,2,3,40.68,862902,iPhone,High Income
+1770,Priya Menon,32,Female,Pune,Maharashtra,Self-Employed,96883,448,257181,22.1,24,13354,Education Loan,Default,1,2024-04-11,Approved,Poor,7,4,13.78,245578,Android,Middle Income
+1771,Smita Dubey,48,Female,Vadodara,Gujarat,Self-Employed,167753,840,85078,8.24,24,3857,Personal Loan,Active,0,2025-10-01,Approved,Good,1,1,2.3,636569,Android,High Income
+1772,Ujjwala Verma,42,Female,Kolkata,West Bengal,Business Owner,210334,681,791181,19.59,24,40109,Business Loan,Closed,0,2025-07-04,Approved,Good,1,0,19.07,537140,iPhone,High Income
+1773,Geeta Rao,41,Female,Jaipur,Rajasthan,Freelancer,108082,743,914619,15.15,48,25524,Business Loan,Closed,0,2024-04-30,Approved,Poor,6,5,23.62,821632,Android,High Income
+1774,Queenie Dubey,22,Female,Indore,Madhya Pradesh,Salaried,120700,575,327471,25.74,36,13148,Personal Loan,Closed,0,2024-01-31,Approved,Average,0,3,10.89,608500,iPhone,High Income
+1775,Farhan Patel,51,Male,Jaipur,Rajasthan,Self-Employed,205955,650,375400,17.96,36,13564,Travel Loan,Closed,0,2024-02-14,Approved,Average,2,4,6.59,1624723,Desktop,Premium
+1776,Vaibhav Joshi,28,Male,Kolkata,West Bengal,Salaried,71103,668,820568,20.79,36,30826,Car Loan,Active,0,2023-03-01,Approved,Good,0,2,43.35,113255,Desktop,Middle Income
+1777,Shreya Bhat,50,Female,Pune,Maharashtra,Business Owner,214073,747,1131427,14.22,24,54440,Business Loan,Active,0,2026-04-16,Approved,Average,3,2,25.43,841628,Android,High Income
+1778,Neha Singh,24,Female,Indore,Madhya Pradesh,Business Owner,146684,572,246623,23.89,48,8025,Medical Emergency,Active,0,2024-08-02,Approved,Good,2,0,5.47,874885,iPhone,High Income
+1779,Omkar Patel,29,Male,Nagpur,Maharashtra,Salaried,37798,371,542636,22.91,60,15269,Business Loan,Closed,0,2025-10-05,Rejected,Average,3,2,40.4,23239,iPhone,Low Income
+1780,Prabhu Menon,46,Male,Pune,Maharashtra,Salaried,74330,629,186710,16.95,12,17024,Travel Loan,Active,0,2023-03-28,Approved,Good,2,1,22.9,350973,Android,Middle Income
+1781,Cavin Nair,30,Male,Pune,Maharashtra,Freelancer,67329,598,257517,26.54,6,46302,Medical Emergency,Active,0,2023-03-24,Rejected,Average,3,4,68.77,135631,Android,Middle Income
+1782,Varun Nair,58,Male,Nagpur,Maharashtra,Salaried,111588,541,1367762,25.49,12,130323,Car Loan,Active,0,2026-02-13,Rejected,Average,4,2,70.0,478550,iPhone,High Income
+1783,Sunita Rao,59,Female,Ahmedabad,Gujarat,Freelancer,50660,567,224956,27.39,60,6921,Education Loan,Default,1,2023-08-19,Approved,Poor,9,1,13.66,196905,Android,Middle Income
+1784,Divya Rao,33,Female,Visakhapatnam,Andhra Pradesh,Freelancer,134173,845,1915177,8.86,24,87371,Business Loan,Default,1,2023-02-18,Rejected,Poor,7,1,65.12,735926,iPhone,High Income
+1785,Varun Verma,42,Male,Lucknow,Uttar Pradesh,Business Owner,298196,834,1260253,9.55,36,40399,Car Loan,Active,0,2023-06-09,Approved,Good,1,5,13.55,1021180,Desktop,Premium
+1786,Rajesh Sharma,60,Male,Delhi,Delhi,Salaried,91888,400,864147,23.82,48,28086,Education Loan,Default,1,2025-02-02,Pending,Poor,6,3,30.57,488941,Android,Middle Income
+1787,Garima Sharma,40,Female,Delhi,Delhi,Salaried,99180,472,157303,23.58,6,28049,Travel Loan,Closed,0,2023-08-19,Pending,Good,1,1,28.28,107520,Android,Middle Income
+1788,Laxman Sinha,56,Male,Ahmedabad,Gujarat,Freelancer,27956,659,433482,19.38,60,11335,Personal Loan,Default,1,2025-06-04,Approved,Poor,3,0,40.55,135396,iPhone,Low Income
+1789,Rekha Sharma,57,Female,Delhi,Delhi,Salaried,93616,763,312544,13.13,24,14878,Education Loan,Closed,0,2023-04-01,Approved,Good,1,0,15.89,440882,Desktop,Middle Income
+1790,Padma Dubey,35,Female,Delhi,Delhi,Freelancer,72714,445,960581,25.59,36,38492,Education Loan,Closed,0,2024-12-11,Rejected,Poor,5,2,52.94,485453,iPhone,Middle Income
+1791,Udaan Kulkarni,44,Male,Nashik,Maharashtra,Freelancer,125573,649,444085,16.89,36,15808,Medical Emergency,Closed,0,2025-01-04,Approved,Good,1,1,12.59,548970,Desktop,High Income
+1792,Indira Mishra,31,Female,Delhi,Delhi,Freelancer,91368,720,1432904,12.58,60,32295,Car Loan,Closed,0,2023-06-17,Rejected,Good,0,5,35.35,307801,iPhone,Middle Income
+1793,Omkar Mishra,23,Male,Coimbatore,Tamil Nadu,Salaried,170854,502,1593844,23.53,12,150350,Business Loan,Closed,0,2026-01-28,Rejected,Average,2,5,70.0,591456,iPhone,High Income
+1794,Savita Sinha,43,Female,Vadodara,Gujarat,Salaried,79195,727,2249757,14.58,60,53026,Home Loan,Active,0,2023-10-23,Rejected,Average,4,0,66.96,359628,Android,Middle Income
+1795,Geeta Kulkarni,40,Female,Lucknow,Uttar Pradesh,Salaried,70071,412,553913,22.1,12,51869,Car Loan,Active,0,2025-04-05,Approved,Average,0,3,70.0,287440,Android,Middle Income
+1796,Bhavna Kulkarni,44,Female,Lucknow,Uttar Pradesh,Freelancer,81167,717,766076,14.36,48,21072,Education Loan,Closed,0,2025-08-27,Approved,Good,1,0,25.96,234103,iPhone,Middle Income
+1797,Jatin Sinha,60,Male,Chandigarh,Chandigarh,Business Owner,57163,594,895921,22.23,6,159149,Education Loan,Active,0,2024-11-21,Rejected,Average,0,3,70.0,299151,Android,Middle Income
+1798,Anjali Chatterjee,40,Female,Kochi,Kerala,Business Owner,106768,814,408520,9.64,12,35847,Personal Loan,Active,0,2025-08-06,Approved,Good,0,4,33.57,390036,iPhone,High Income
+1799,Ojaswini Patel,37,Female,Visakhapatnam,Andhra Pradesh,Salaried,155459,751,407641,12.7,12,36352,Education Loan,Active,0,2025-09-22,Approved,Good,0,1,23.38,705566,Android,High Income
+1800,Gaurav Verma,45,Male,Delhi,Delhi,Freelancer,48943,414,355958,24.04,36,13972,Medical Emergency,Closed,0,2023-09-28,Approved,Poor,4,1,28.55,41491,Desktop,Low Income
+1801,Kabir Dubey,44,Male,Vadodara,Gujarat,Salaried,157671,688,269479,19.81,36,9988,Personal Loan,Closed,0,2025-01-02,Approved,Good,0,2,6.33,896990,iPhone,High Income
+1802,Maya Nair,29,Female,Hyderabad,Telangana,Salaried,62466,444,153031,25.42,36,6118,Medical Emergency,Active,0,2023-08-26,Rejected,Average,1,4,9.79,316665,Desktop,Middle Income
+1803,Manish Rao,30,Male,Kolkata,West Bengal,Self-Employed,235727,829,425816,9.56,48,10710,Car Loan,Default,1,2024-10-16,Approved,Poor,3,2,4.54,787439,Android,High Income
+1804,Rita Rao,51,Female,Nagpur,Maharashtra,Business Owner,106130,550,1528328,23.03,60,43110,Business Loan,Active,0,2023-05-20,Approved,Good,2,1,40.62,997460,iPhone,High Income
+1805,Tarun Verma,36,Male,Vadodara,Gujarat,Freelancer,147894,615,162571,20.97,36,6122,Education Loan,Active,0,2025-07-10,Approved,Good,2,2,4.14,609758,Desktop,High Income
+1806,Aniket Gupta,51,Male,Bhopal,Madhya Pradesh,Business Owner,219355,873,1006127,11.02,48,26013,Home Loan,Active,0,2023-06-23,Approved,Good,1,0,11.86,1677942,Desktop,Premium
+1807,Qais Patel,44,Male,Ahmedabad,Gujarat,Business Owner,123618,737,936479,14.6,48,25873,Car Loan,Closed,0,2026-04-22,Approved,Good,1,3,20.93,994210,Desktop,High Income
+1808,Manoj Chatterjee,26,Male,Nagpur,Maharashtra,Freelancer,94827,664,181907,19.7,60,4789,Personal Loan,Active,0,2026-03-05,Approved,Average,2,2,5.05,225522,Android,Middle Income
+1809,Nisha Rao,42,Female,Coimbatore,Tamil Nadu,Business Owner,123012,635,395564,19.59,12,36565,Medical Emergency,Active,0,2025-01-10,Approved,Average,2,1,29.72,920480,Desktop,High Income
+1810,Rita Reddy,58,Female,Coimbatore,Tamil Nadu,Self-Employed,70726,770,818053,14.89,12,73793,Car Loan,Active,0,2025-03-13,Rejected,Average,3,2,70.0,228782,iPhone,Middle Income
+1811,Queenie Reddy,55,Female,Indore,Madhya Pradesh,Self-Employed,106774,810,247426,8.29,48,6074,Personal Loan,Default,1,2026-02-01,Pending,Average,2,3,5.69,676851,Desktop,High Income
+1812,Maya Sinha,47,Female,Lucknow,Uttar Pradesh,Freelancer,31683,518,724187,25.77,6,129930,Education Loan,Active,0,2023-05-24,Rejected,Good,1,0,70.0,15756,iPhone,Low Income
+1813,Siddharth Mishra,38,Male,Pune,Maharashtra,Salaried,130956,604,347044,16.24,6,60611,Medical Emergency,Closed,0,2024-03-27,Approved,Good,1,1,46.28,441684,Desktop,High Income
+1814,Padma Bhat,36,Female,Pune,Maharashtra,Salaried,165151,799,860379,13.27,36,29101,Home Loan,Closed,0,2025-09-22,Approved,Good,2,4,17.62,482831,Android,High Income
+1815,Siddhant Menon,35,Male,Jaipur,Rajasthan,Business Owner,209804,692,1086092,21.35,6,192452,Home Loan,Active,0,2024-04-20,Approved,Poor,9,3,70.0,947506,Android,High Income
+1816,Ishan Reddy,49,Male,Pune,Maharashtra,Business Owner,272976,807,333778,11.0,24,15556,Personal Loan,Active,0,2025-10-19,Approved,Average,2,2,5.7,543444,Desktop,High Income
+1817,Indira Joshi,34,Female,Chandigarh,Chandigarh,Self-Employed,224406,669,408234,19.61,36,15090,Medical Emergency,Active,0,2024-08-18,Approved,Good,1,1,6.72,1999324,Android,Premium
+1818,Smita Dubey,22,Female,Visakhapatnam,Andhra Pradesh,Self-Employed,209207,828,469483,8.26,6,80143,Medical Emergency,Active,0,2023-07-03,Approved,Good,2,3,38.31,1389481,iPhone,Premium
+1819,Chaya Nair,38,Female,Chandigarh,Chandigarh,Freelancer,87721,480,356967,23.01,60,10065,Travel Loan,Active,0,2024-04-13,Rejected,Good,1,2,11.47,125154,Android,Middle Income
+1820,Nikhil Joshi,56,Male,Delhi,Delhi,Freelancer,35388,568,256268,27.59,24,14012,Education Loan,Closed,0,2025-12-02,Approved,Good,1,2,39.6,48680,Android,Low Income
+1821,Nikhil Joshi,24,Male,Visakhapatnam,Andhra Pradesh,Self-Employed,115561,780,276083,13.88,12,24773,Education Loan,Closed,0,2025-12-29,Approved,Good,0,2,21.44,387412,Android,High Income
+1822,Padma Bhat,32,Female,Pune,Maharashtra,Self-Employed,104394,504,2107151,23.95,24,111354,Home Loan,Default,1,2023-12-09,Rejected,Poor,3,3,70.0,341504,Android,High Income
+1823,Meera Gupta,36,Female,Bhopal,Madhya Pradesh,Freelancer,100217,642,283652,18.77,60,7322,Education Loan,Closed,0,2023-01-02,Approved,Average,0,3,7.31,342505,iPhone,High Income
+1824,Nandini Dubey,46,Female,Kochi,Kerala,Business Owner,282991,784,322449,13.87,24,15461,Medical Emergency,Closed,0,2023-12-08,Approved,Good,1,4,5.46,1354963,Desktop,Premium
+1825,Sandhya Patel,34,Female,Bangalore,Karnataka,Freelancer,135355,652,501156,16.69,36,17790,Education Loan,Default,1,2023-10-29,Approved,Poor,3,1,13.14,656694,iPhone,High Income
+1826,Zain Desai,46,Male,Jaipur,Rajasthan,Self-Employed,44293,416,1320842,27.42,36,54221,Car Loan,Closed,0,2023-10-26,Rejected,Average,3,0,70.0,69321,Desktop,Low Income
+1827,Mohan Bhat,24,Male,Chandigarh,Chandigarh,Business Owner,288391,748,277217,15.55,6,48320,Travel Loan,Active,0,2024-11-09,Approved,Good,1,0,16.76,1239209,Android,Premium
+1828,Maya Verma,21,Female,Hyderabad,Telangana,Self-Employed,235123,832,62941,10.25,48,1603,Personal Loan,Active,0,2024-10-30,Approved,Good,2,3,0.68,1227556,iPhone,Premium
+1829,Kavya Trivedi,58,Female,Hyderabad,Telangana,Business Owner,248834,774,275824,13.73,60,6379,Business Loan,Active,0,2025-06-19,Approved,Good,0,3,2.56,1192379,Desktop,Premium
+1830,Meera Gupta,33,Female,Bangalore,Karnataka,Business Owner,122288,701,208812,12.88,6,36121,Personal Loan,Active,0,2026-03-09,Pending,Good,0,3,29.54,773629,iPhone,High Income
+1831,Rajesh Kumar,31,Male,Delhi,Delhi,Freelancer,120320,747,1482110,15.15,12,133877,Home Loan,Active,0,2025-02-01,Pending,Good,1,4,70.0,963281,iPhone,High Income
+1832,Queenie Mishra,56,Female,Indore,Madhya Pradesh,Freelancer,94036,479,425685,26.01,48,14355,Travel Loan,Active,0,2025-09-16,Rejected,Poor,6,0,15.27,327474,iPhone,Middle Income
+1833,Maya Desai,52,Female,Surat,Gujarat,Salaried,175108,653,523339,20.81,12,48682,Car Loan,Active,0,2026-01-15,Approved,Poor,10,1,27.8,303386,Desktop,High Income
+1834,Garima Kulkarni,47,Female,Visakhapatnam,Andhra Pradesh,Freelancer,64201,441,1209094,23.45,60,34398,Business Loan,Closed,0,2025-08-27,Approved,Average,3,1,53.58,317172,Android,Middle Income
+1835,Disha Singh,40,Female,Jaipur,Rajasthan,Business Owner,280452,775,717006,15.71,12,64956,Education Loan,Active,0,2026-05-09,Approved,Good,0,2,23.16,833849,iPhone,High Income
+1836,Shreya Singh,26,Female,Bangalore,Karnataka,Salaried,59333,676,466069,18.57,60,11980,Personal Loan,Active,0,2025-01-01,Approved,Good,0,2,20.19,292291,Desktop,Middle Income
+1837,Amit Verma,40,Male,Indore,Madhya Pradesh,Salaried,30208,598,372103,22.49,6,66148,Personal Loan,Active,0,2026-04-30,Rejected,Good,1,0,70.0,75079,iPhone,Low Income
+1838,Wajid Desai,29,Male,Bangalore,Karnataka,Business Owner,208903,868,456886,9.04,60,9493,Medical Emergency,Active,0,2023-11-30,Approved,Good,1,2,4.54,1894624,Desktop,Premium
+1839,Indira Bhat,53,Female,Kolkata,West Bengal,Freelancer,110654,705,2165678,13.67,24,103643,Home Loan,Active,0,2026-04-18,Rejected,Average,0,0,70.0,261601,Android,High Income
+1840,Sanjay Reddy,29,Male,Pune,Maharashtra,Salaried,94049,794,801752,13.33,60,18378,Car Loan,Closed,0,2026-04-18,Approved,Good,2,4,19.54,482405,iPhone,Middle Income
+1841,Manoj Patel,44,Male,Chennai,Tamil Nadu,Business Owner,100197,676,490989,16.4,24,24134,Personal Loan,Active,0,2024-10-31,Approved,Poor,8,3,24.09,339359,Desktop,High Income
+1842,Wanda Chatterjee,57,Female,Chennai,Tamil Nadu,Salaried,63038,528,450807,24.49,12,42735,Education Loan,Default,1,2024-01-05,Approved,Poor,10,2,67.79,206040,iPhone,Middle Income
+1843,Qais Sharma,44,Male,Indore,Madhya Pradesh,Freelancer,69194,401,482183,22.63,48,15357,Travel Loan,Default,1,2025-12-18,Approved,Poor,7,4,22.19,304834,Desktop,Middle Income
+1844,Jatin Patel,50,Male,Visakhapatnam,Andhra Pradesh,Freelancer,95620,786,997524,13.83,6,173024,Car Loan,Closed,0,2026-03-17,Rejected,Good,1,3,70.0,419165,Android,Middle Income
+1845,Roshni Nair,49,Female,Ahmedabad,Gujarat,Freelancer,141852,833,170309,11.41,60,3737,Travel Loan,Active,0,2024-05-04,Pending,Good,0,1,2.63,671072,iPhone,High Income
+1846,Jatin Patel,25,Male,Ahmedabad,Gujarat,Business Owner,54284,656,466614,21.21,60,12678,Medical Emergency,Closed,0,2026-02-05,Approved,Average,4,1,23.35,380016,iPhone,Middle Income
+1847,Siddhant Kulkarni,56,Male,Indore,Madhya Pradesh,Self-Employed,182885,835,275181,8.8,6,47047,Medical Emergency,Active,0,2023-12-13,Approved,Good,2,5,25.72,470735,Desktop,High Income
+1848,Wanda Iyer,47,Female,Chennai,Tamil Nadu,Business Owner,103501,583,201403,24.17,24,10665,Travel Loan,Closed,0,2024-05-05,Pending,Good,0,0,10.3,203489,Android,High Income
+1849,Rekha Singh,49,Female,Indore,Madhya Pradesh,Salaried,151193,773,302309,13.86,60,7012,Personal Loan,Active,0,2026-01-21,Approved,Good,0,3,4.64,398495,iPhone,High Income
+1850,Wajid Kumar,25,Male,Chennai,Tamil Nadu,Self-Employed,129679,582,330394,25.13,12,31422,Medical Emergency,Closed,0,2025-11-15,Approved,Good,1,3,24.23,308600,iPhone,High Income
+1851,Suresh Rao,60,Male,Nagpur,Maharashtra,Salaried,79441,736,309194,15.74,48,8721,Travel Loan,Closed,0,2024-01-21,Approved,Good,0,0,10.98,337454,Android,Middle Income
+1852,Neha Bhat,42,Female,Vadodara,Gujarat,Salaried,102619,737,100319,12.34,48,2658,Travel Loan,Active,0,2024-11-28,Approved,Good,2,4,2.59,961165,Android,High Income
+1853,Yadav Chatterjee,36,Male,Kolkata,West Bengal,Business Owner,126926,519,207393,27.15,60,6351,Personal Loan,Default,1,2024-11-27,Pending,Poor,9,1,5.0,494301,iPhone,High Income
+1854,Prabhu Bhat,25,Male,Nagpur,Maharashtra,Freelancer,121813,653,199503,18.44,24,10002,Personal Loan,Default,1,2023-07-25,Approved,Average,4,4,8.21,828669,iPhone,High Income
+1855,Sanjay Iyer,42,Male,Indore,Madhya Pradesh,Salaried,67872,695,91334,17.27,12,8341,Travel Loan,Closed,0,2026-03-28,Approved,Average,0,5,12.29,387800,Desktop,Middle Income
+1856,Padma Desai,27,Female,Surat,Gujarat,Salaried,101760,715,864234,12.37,60,19386,Car Loan,Default,1,2023-03-29,Approved,Poor,3,0,19.05,700146,iPhone,High Income
+1857,Fiona Mishra,27,Female,Ahmedabad,Gujarat,Self-Employed,194888,787,671985,15.58,24,32767,Home Loan,Active,0,2023-09-17,Approved,Average,0,3,16.81,429027,Android,High Income
+1858,Ishan Sharma,54,Male,Ahmedabad,Gujarat,Self-Employed,169145,780,321257,12.95,48,8610,Education Loan,Active,0,2026-03-30,Approved,Good,1,4,5.09,631534,iPhone,High Income
+1859,Geeta Joshi,28,Female,Vadodara,Gujarat,Freelancer,109978,809,262622,9.99,48,6659,Personal Loan,Active,0,2024-05-24,Approved,Good,2,4,6.05,325805,Android,High Income
+1860,Manish Nair,23,Male,Bangalore,Karnataka,Business Owner,84855,511,351242,23.66,6,62645,Personal Loan,Closed,0,2025-07-04,Rejected,Good,0,2,70.0,208178,Android,Middle Income
+1861,Anand Singh,44,Male,Indore,Madhya Pradesh,Business Owner,149280,837,1229901,10.08,60,26180,Car Loan,Active,0,2025-09-30,Approved,Good,2,5,17.54,454561,iPhone,High Income
+1862,Hema Patel,37,Female,Mumbai,Maharashtra,Business Owner,171525,581,81243,22.37,60,2260,Travel Loan,Active,0,2023-12-29,Approved,Poor,5,2,1.32,492896,iPhone,High Income
+1863,Manoj Trivedi,25,Male,Visakhapatnam,Andhra Pradesh,Business Owner,141184,655,310684,19.87,60,8208,Education Loan,Closed,0,2023-10-01,Rejected,Good,1,1,5.81,659411,Android,High Income
+1864,Zain Dubey,45,Male,Jaipur,Rajasthan,Self-Employed,68789,537,734377,26.33,60,22131,Business Loan,Active,0,2026-03-07,Approved,Good,1,0,32.17,133013,Android,Middle Income
+1865,Mohan Iyer,36,Male,Kochi,Kerala,Self-Employed,204500,777,128169,15.91,6,22363,Personal Loan,Active,0,2024-01-19,Approved,Good,0,3,10.94,905629,Android,High Income
+1866,Aditi Menon,37,Female,Ahmedabad,Gujarat,Self-Employed,204848,752,1385343,14.68,48,38330,Business Loan,Closed,0,2024-12-31,Approved,Average,2,0,18.71,1204953,iPhone,Premium
+1867,Ramesh Chatterjee,52,Male,Jaipur,Rajasthan,Business Owner,197439,508,346306,26.14,12,33106,Personal Loan,Active,0,2026-01-28,Approved,Average,0,0,16.77,914039,iPhone,High Income
+1868,Manish Rao,34,Male,Chandigarh,Chandigarh,Salaried,29598,431,887940,22.07,6,157660,Business Loan,Closed,0,2023-09-01,Pending,Poor,4,2,70.0,67051,Android,Low Income
+1869,Smita Mishra,36,Female,Delhi,Delhi,Business Owner,230616,720,447057,14.16,60,10439,Medical Emergency,Active,0,2023-07-01,Approved,Poor,9,2,4.53,709911,Desktop,High Income
+1870,Tarun Iyer,21,Male,Vadodara,Gujarat,Freelancer,147507,682,1659489,20.52,12,154139,Business Loan,Default,1,2024-01-30,Approved,Poor,3,5,70.0,488628,Android,High Income
+1871,Manish Patel,32,Male,Lucknow,Uttar Pradesh,Self-Employed,91811,467,396901,23.77,36,15523,Personal Loan,Default,1,2024-09-05,Approved,Average,1,2,16.91,428797,Desktop,Middle Income
+1872,Meera Kumar,31,Female,Nagpur,Maharashtra,Business Owner,51998,487,567202,24.25,60,16399,Business Loan,Active,0,2023-08-11,Rejected,Good,0,1,31.54,317607,iPhone,Middle Income
+1873,Akshay Verma,38,Male,Coimbatore,Tamil Nadu,Freelancer,141180,731,1317462,12.63,60,29727,Business Loan,Active,0,2024-06-16,Approved,Good,1,2,21.06,531067,Desktop,High Income
+1874,Anand Sharma,33,Male,Surat,Gujarat,Freelancer,74220,795,354822,14.14,6,61599,Personal Loan,Default,1,2025-09-08,Rejected,Average,4,0,70.0,393635,iPhone,Middle Income
+1875,Arjun Trivedi,32,Male,Kochi,Kerala,Self-Employed,249438,682,316556,17.44,48,9206,Personal Loan,Default,1,2026-01-05,Approved,Poor,4,2,3.69,1601163,Android,Premium
+1876,Sheila Chatterjee,56,Female,Pune,Maharashtra,Self-Employed,51539,618,157636,18.94,12,14522,Travel Loan,Closed,0,2025-05-14,Rejected,Average,4,3,28.18,137452,Desktop,Middle Income
+1877,Aniket Chatterjee,50,Male,Chennai,Tamil Nadu,Freelancer,136047,672,56044,16.18,6,9786,Travel Loan,Closed,0,2026-04-14,Approved,Average,0,2,7.19,372935,Android,High Income
+1878,Akshay Rao,51,Male,Hyderabad,Telangana,Business Owner,255429,878,420056,10.16,60,8958,Car Loan,Closed,0,2023-08-24,Approved,Poor,8,3,3.51,1909660,Desktop,Premium
+1879,Amita Desai,37,Female,Chennai,Tamil Nadu,Salaried,163071,575,1332490,25.6,36,53403,Business Loan,Closed,0,2023-03-28,Approved,Good,1,4,32.75,851852,iPhone,High Income
+1880,Kalpana Patel,53,Female,Vadodara,Gujarat,Business Owner,56881,422,397098,25.6,24,21313,Personal Loan,Closed,0,2025-12-21,Pending,Good,2,4,37.47,244220,Android,Middle Income
+1881,Esha Sinha,28,Female,Jaipur,Rajasthan,Business Owner,89131,537,1075036,25.07,60,31597,Car Loan,Active,0,2023-03-22,Approved,Average,0,4,35.45,474492,Desktop,Middle Income
+1882,Kavya Menon,34,Female,Jaipur,Rajasthan,Business Owner,207837,869,748115,10.46,24,34680,Education Loan,Default,1,2023-05-05,Approved,Poor,5,1,16.69,635296,iPhone,High Income
+1883,Arun Kulkarni,37,Male,Coimbatore,Tamil Nadu,Salaried,165697,770,842452,14.95,60,20019,Car Loan,Active,0,2024-01-20,Approved,Poor,6,3,12.08,953067,Desktop,High Income
+1884,Harsh Iyer,36,Male,Pune,Maharashtra,Salaried,57093,756,204744,13.6,60,4721,Medical Emergency,Closed,0,2023-02-12,Approved,Average,3,2,8.27,183148,Android,Middle Income
+1885,Amita Gupta,44,Female,Coimbatore,Tamil Nadu,Business Owner,106065,553,182041,23.86,6,32486,Travel Loan,Default,1,2025-02-04,Approved,Poor,9,1,30.63,571904,iPhone,High Income
+1886,Ashok Kulkarni,35,Male,Chandigarh,Chandigarh,Freelancer,96233,749,2315018,12.75,60,52377,Home Loan,Default,1,2025-11-16,Approved,Poor,9,2,54.43,252358,Desktop,Middle Income
+1887,Qais Nair,27,Male,Chandigarh,Chandigarh,Self-Employed,185775,756,194406,14.07,24,9340,Travel Loan,Default,1,2024-11-27,Approved,Poor,3,5,5.03,921690,Android,High Income
+1888,Yasmin Patel,39,Female,Jaipur,Rajasthan,Self-Employed,96658,506,236155,27.82,12,22769,Travel Loan,Active,0,2023-10-17,Rejected,Average,3,5,23.56,216328,Android,Middle Income
+1889,Sanjay Joshi,50,Male,Coimbatore,Tamil Nadu,Business Owner,239071,874,301356,11.15,48,7810,Business Loan,Active,0,2025-04-09,Pending,Good,1,1,3.27,782500,Desktop,High Income
+1890,Savita Patel,47,Female,Delhi,Delhi,Salaried,41984,684,1241584,19.67,24,62991,Business Loan,Default,1,2025-12-10,Pending,Poor,9,4,70.0,193818,Android,Low Income
+1891,Ashok Rao,22,Male,Mumbai,Maharashtra,Salaried,107710,712,2256567,12.45,48,59923,Home Loan,Default,1,2025-10-15,Approved,Poor,8,3,55.63,867768,iPhone,High Income
+1892,Smita Singh,47,Female,Mumbai,Maharashtra,Self-Employed,142697,688,580863,19.66,6,102436,Car Loan,Closed,0,2024-08-21,Approved,Poor,7,0,70.0,765422,Android,High Income
+1893,Harsh Trivedi,51,Male,Indore,Madhya Pradesh,Salaried,173762,571,304163,26.54,12,29136,Education Loan,Active,0,2025-07-13,Rejected,Average,1,0,16.77,451807,iPhone,High Income
+1894,Bhavna Menon,25,Female,Bangalore,Karnataka,Freelancer,147392,518,433111,26.17,24,23370,Travel Loan,Closed,0,2024-11-22,Approved,Good,1,5,15.86,222286,Android,High Income
+1895,Fiona Menon,48,Female,Delhi,Delhi,Salaried,50543,782,493829,12.52,6,85336,Travel Loan,Closed,0,2025-03-25,Pending,Good,0,2,70.0,304781,Desktop,Middle Income
+1896,Cavin Sharma,45,Male,Pune,Maharashtra,Business Owner,69052,564,709601,27.64,12,68355,Home Loan,Active,0,2024-01-11,Rejected,Good,1,4,70.0,388511,iPhone,Middle Income
+1897,Nayan Dubey,48,Male,Kochi,Kerala,Self-Employed,202838,703,188298,15.94,24,9214,Travel Loan,Default,1,2025-07-05,Approved,Average,4,0,4.54,1606897,Android,Premium
+1898,Nisha Nair,51,Female,Kochi,Kerala,Self-Employed,146812,523,246242,23.27,48,7928,Medical Emergency,Default,1,2023-02-06,Rejected,Poor,10,5,5.4,927677,Desktop,High Income
+1899,Omkar Bhat,57,Male,Visakhapatnam,Andhra Pradesh,Salaried,95851,546,424683,25.44,36,16984,Personal Loan,Active,0,2025-05-11,Pending,Average,4,4,17.72,428184,Desktop,Middle Income
+1900,Anaya Desai,56,Female,Bhopal,Madhya Pradesh,Business Owner,73502,667,1843183,17.77,24,91814,Business Loan,Active,0,2023-02-13,Rejected,Good,2,0,70.0,254354,Desktop,Middle Income
+1901,Queenie Joshi,33,Female,Chennai,Tamil Nadu,Self-Employed,68404,494,479583,27.04,12,46057,Travel Loan,Default,1,2023-04-23,Rejected,Poor,9,4,67.33,393521,iPhone,Middle Income
+1902,Siddharth Dubey,30,Male,Surat,Gujarat,Salaried,139847,713,386559,15.89,36,13569,Personal Loan,Active,0,2024-03-27,Approved,Poor,6,4,9.7,836203,iPhone,High Income
+1903,Vaishali Nair,54,Female,Pune,Maharashtra,Salaried,94632,401,795817,27.38,6,143427,Education Loan,Active,0,2025-04-11,Pending,Average,0,4,70.0,177197,Desktop,Middle Income
+1904,Ojaswini Gupta,48,Female,Ahmedabad,Gujarat,Salaried,164340,695,1153383,19.44,60,30199,Car Loan,Active,0,2023-10-26,Approved,Average,3,0,18.38,904655,Android,High Income
+1905,Queenie Chatterjee,28,Female,Ahmedabad,Gujarat,Self-Employed,243743,718,1004576,13.59,48,27245,Home Loan,Active,0,2025-09-06,Approved,Good,0,0,11.18,844447,Android,High Income
+1906,Rajesh Trivedi,48,Male,Bhopal,Madhya Pradesh,Business Owner,287853,876,111228,9.56,36,3566,Personal Loan,Default,1,2023-05-16,Approved,Poor,8,0,1.24,600487,iPhone,High Income
+1907,Wajid Iyer,26,Male,Kolkata,West Bengal,Salaried,104251,527,142898,24.72,60,4170,Travel Loan,Closed,0,2025-01-24,Rejected,Average,1,0,4.0,965435,Android,High Income
+1908,Mira Sharma,52,Female,Nashik,Maharashtra,Business Owner,206981,722,424506,13.56,36,14418,Personal Loan,Closed,0,2024-12-06,Rejected,Good,0,4,6.97,787714,Android,High Income
+1909,Aniket Dubey,51,Male,Surat,Gujarat,Salaried,62197,689,340077,20.2,24,17341,Business Loan,Closed,0,2025-07-18,Approved,Good,0,1,27.88,206255,Android,Middle Income
+1910,Karthik Chatterjee,43,Male,Chennai,Tamil Nadu,Self-Employed,130371,705,365991,12.43,36,12231,Business Loan,Closed,0,2023-12-01,Approved,Good,0,0,9.38,832214,Android,High Income
+1911,Pooja Nair,48,Female,Jaipur,Rajasthan,Freelancer,42348,539,923444,24.97,36,36701,Business Loan,Active,0,2026-04-28,Approved,Average,2,2,70.0,74362,Android,Low Income
+1912,Udaan Chatterjee,24,Male,Pune,Maharashtra,Business Owner,127074,761,99553,12.17,36,3314,Travel Loan,Active,0,2025-08-21,Approved,Good,1,0,2.61,617710,Desktop,High Income
+1913,Deepak Reddy,52,Male,Coimbatore,Tamil Nadu,Self-Employed,88928,438,1840211,22.08,6,326753,Home Loan,Active,0,2024-06-18,Rejected,Poor,4,5,70.0,201389,Desktop,Middle Income
+1914,Sunita Sinha,55,Female,Indore,Madhya Pradesh,Business Owner,255624,837,345224,10.75,36,11261,Education Loan,Closed,0,2026-01-18,Rejected,Good,0,4,4.41,871650,Desktop,High Income
+1915,Garima Sharma,42,Female,Jaipur,Rajasthan,Business Owner,243668,655,358601,18.96,48,10714,Medical Emergency,Closed,0,2023-05-06,Approved,Poor,10,3,4.4,1968240,iPhone,Premium
+1916,Geeta Kulkarni,54,Female,Pune,Maharashtra,Salaried,115705,501,676900,24.26,60,19575,Home Loan,Closed,0,2025-01-19,Rejected,Good,0,0,16.92,612464,Android,High Income
+1917,Ojaswini Reddy,27,Female,Ahmedabad,Gujarat,Business Owner,199273,576,1565878,26.39,12,149885,Business Loan,Active,0,2026-02-15,Approved,Good,1,4,70.0,241350,Desktop,High Income
+1918,Geeta Menon,60,Female,Bhopal,Madhya Pradesh,Freelancer,127675,779,766074,15.47,6,133501,Home Loan,Closed,0,2025-06-06,Rejected,Good,0,5,70.0,768624,Desktop,High Income
+1919,Maya Desai,29,Female,Kolkata,West Bengal,Freelancer,135904,812,84612,10.05,60,1799,Medical Emergency,Closed,0,2025-06-22,Approved,Good,0,5,1.32,886642,Android,High Income
+1920,Rekha Nair,55,Female,Surat,Gujarat,Business Owner,152366,744,394313,12.78,12,35178,Travel Loan,Active,0,2025-08-02,Approved,Average,4,0,23.09,954354,iPhone,High Income
+1921,Esha Mishra,30,Female,Bhopal,Madhya Pradesh,Business Owner,182593,754,2255410,14.87,12,203431,Home Loan,Active,0,2025-12-09,Rejected,Average,4,2,70.0,914670,Android,High Income
+1922,Vaishali Verma,36,Female,Chandigarh,Chandigarh,Salaried,90602,415,238930,25.98,36,9624,Travel Loan,Closed,0,2023-12-10,Approved,Average,0,5,10.62,165444,iPhone,Middle Income
+1923,Qais Chatterjee,44,Male,Ahmedabad,Gujarat,Freelancer,48927,568,1026418,24.36,12,97236,Business Loan,Closed,0,2025-12-26,Approved,Good,0,5,70.0,39890,Desktop,Low Income
+1924,Fiona Nair,33,Female,Kochi,Kerala,Salaried,109177,707,408859,12.66,60,9231,Personal Loan,Closed,0,2025-03-07,Pending,Average,3,1,8.46,560029,Android,High Income
+1925,Harsh Sinha,35,Male,Jaipur,Rajasthan,Freelancer,94434,711,514372,15.13,12,46457,Car Loan,Active,0,2025-09-29,Rejected,Average,2,2,49.2,113452,Desktop,Middle Income
+1926,Esha Mishra,41,Female,Mumbai,Maharashtra,Freelancer,124088,749,848839,15.09,12,76650,Car Loan,Closed,0,2023-08-20,Approved,Average,4,4,61.77,278129,iPhone,High Income
+1927,Sunita Patel,33,Female,Coimbatore,Tamil Nadu,Freelancer,101280,620,95094,17.61,24,4729,Personal Loan,Active,0,2023-08-08,Approved,Average,2,2,4.67,412123,Android,High Income
+1928,Farhan Joshi,34,Male,Vadodara,Gujarat,Business Owner,240799,866,174858,11.8,36,5791,Personal Loan,Active,0,2023-08-12,Approved,Good,0,5,2.4,1849123,iPhone,Premium
+1929,Amit Bhat,32,Male,Nashik,Maharashtra,Business Owner,211406,785,414945,15.79,48,11715,Personal Loan,Closed,0,2025-01-09,Approved,Average,3,0,5.54,1069758,Android,Premium
+1930,Omkar Trivedi,56,Male,Chandigarh,Chandigarh,Business Owner,92674,470,1896801,27.61,36,78059,Business Loan,Closed,0,2025-06-24,Rejected,Average,3,3,70.0,382546,iPhone,Middle Income
+1931,Sunita Gupta,52,Female,Indore,Madhya Pradesh,Freelancer,122098,842,228014,9.12,60,4746,Medical Emergency,Closed,0,2023-12-31,Approved,Good,2,4,3.89,502024,Desktop,High Income
+1932,Naveen Joshi,28,Male,Bangalore,Karnataka,Business Owner,137109,513,53280,22.82,6,9480,Travel Loan,Active,0,2024-04-29,Approved,Good,2,1,6.91,276281,Android,High Income
+1933,Bhavin Chatterjee,25,Male,Lucknow,Uttar Pradesh,Salaried,104928,674,628010,18.88,60,16249,Business Loan,Active,0,2025-12-10,Approved,Good,1,2,15.49,745059,Desktop,High Income
+1934,Esha Sinha,60,Female,Nagpur,Maharashtra,Self-Employed,170963,613,463572,18.54,36,16885,Medical Emergency,Active,0,2023-12-10,Approved,Average,1,2,9.88,740345,iPhone,High Income
+1935,Rita Kumar,54,Female,Lucknow,Uttar Pradesh,Self-Employed,225484,789,436424,15.23,12,39438,Personal Loan,Default,1,2024-09-16,Approved,Average,1,5,17.49,514856,Desktop,High Income
+1936,Arjun Kulkarni,21,Male,Bangalore,Karnataka,Self-Employed,148886,634,2004800,18.94,48,59880,Home Loan,Default,1,2023-06-28,Approved,Average,3,3,40.22,743876,Desktop,High Income
+1937,Rekha Verma,43,Female,Nagpur,Maharashtra,Business Owner,134108,633,1478686,20.48,60,39572,Car Loan,Default,1,2023-10-19,Approved,Average,4,0,29.51,541242,Desktop,High Income
+1938,Omkar Reddy,45,Male,Kochi,Kerala,Self-Employed,231248,676,580952,18.35,60,14863,Business Loan,Default,1,2024-03-16,Approved,Poor,4,3,6.43,1941756,Android,Premium
+1939,Aadhya Rao,57,Female,Visakhapatnam,Andhra Pradesh,Self-Employed,47672,466,1430160,23.09,48,45909,Home Loan,Active,0,2024-10-31,Pending,Good,0,5,70.0,116961,Desktop,Low Income
+1940,Yadav Desai,36,Male,Kochi,Kerala,Self-Employed,101985,585,812798,23.95,48,26476,Car Loan,Active,0,2025-09-28,Rejected,Poor,7,3,25.96,328090,Desktop,High Income
+1941,Akshara Dubey,35,Female,Chennai,Tamil Nadu,Business Owner,125980,626,897563,21.65,24,46408,Business Loan,Closed,0,2026-05-21,Rejected,Average,0,1,36.84,668531,Desktop,High Income
+1942,Priya Verma,57,Female,Chennai,Tamil Nadu,Business Owner,68319,482,1898214,22.33,48,60145,Home Loan,Active,0,2023-10-11,Rejected,Good,1,5,70.0,271377,Desktop,Middle Income
+1943,Karthik Gupta,22,Male,Hyderabad,Telangana,Self-Employed,247941,743,430690,13.59,6,74653,Travel Loan,Closed,0,2025-08-11,Approved,Good,2,3,30.11,1772090,Desktop,Premium
+1944,Chaya Rao,44,Female,Coimbatore,Tamil Nadu,Freelancer,49203,421,163838,25.82,6,29399,Education Loan,Active,0,2024-10-18,Approved,Poor,4,4,59.75,155431,Android,Low Income
+1945,Riya Bhat,31,Female,Lucknow,Uttar Pradesh,Salaried,25987,698,551231,16.9,60,13669,Business Loan,Closed,0,2025-11-13,Pending,Good,0,3,52.6,77662,Android,Low Income
+1946,Wajid Rao,21,Male,Visakhapatnam,Andhra Pradesh,Business Owner,173233,542,1248293,23.26,6,222388,Business Loan,Default,1,2023-08-25,Rejected,Poor,5,5,70.0,359160,Android,High Income
+1947,Arun Reddy,47,Male,Nashik,Maharashtra,Self-Employed,54025,458,403075,25.64,6,72291,Medical Emergency,Active,0,2023-03-07,Approved,Poor,3,0,70.0,423752,iPhone,Middle Income
+1948,Anand Chatterjee,54,Male,Nashik,Maharashtra,Self-Employed,91891,718,577642,14.99,24,28005,Home Loan,Active,0,2024-09-09,Approved,Good,2,1,30.48,338731,Desktop,Middle Income
+1949,Deepak Desai,32,Male,Hyderabad,Telangana,Salaried,94566,411,256980,26.74,60,7807,Medical Emergency,Closed,0,2026-05-06,Rejected,Average,2,1,8.26,178710,iPhone,Middle Income
+1950,Sandhya Sharma,58,Female,Lucknow,Uttar Pradesh,Freelancer,70871,769,84612,13.52,60,1947,Travel Loan,Default,1,2026-04-09,Approved,Poor,8,1,2.75,464149,iPhone,Middle Income
+1951,Qais Singh,35,Male,Nashik,Maharashtra,Salaried,57192,541,1452793,23.14,24,76188,Car Loan,Closed,0,2023-11-16,Rejected,Good,0,2,70.0,139294,Android,Middle Income
+1952,Manoj Patel,48,Male,Hyderabad,Telangana,Freelancer,105511,582,1237790,24.88,24,65988,Business Loan,Active,0,2026-04-24,Approved,Average,0,3,62.54,646901,Android,High Income
+1953,Savita Gupta,29,Female,Kolkata,West Bengal,Salaried,109755,663,133151,17.57,60,3350,Travel Loan,Default,1,2023-05-01,Approved,Poor,7,0,3.05,461826,Android,High Income
+1954,Wajid Bhat,46,Male,Nagpur,Maharashtra,Business Owner,146617,716,436068,15.57,24,21261,Car Loan,Closed,0,2024-05-29,Approved,Good,1,1,14.5,458051,iPhone,High Income
+1955,Karthik Iyer,50,Male,Vadodara,Gujarat,Salaried,48982,322,112133,25.33,48,3738,Travel Loan,Closed,0,2023-07-25,Approved,Poor,9,4,7.63,65254,iPhone,Low Income
+1956,Mira Kumar,52,Female,Chennai,Tamil Nadu,Business Owner,185339,521,404322,25.27,60,11931,Business Loan,Active,0,2023-05-05,Rejected,Good,2,0,6.44,559366,iPhone,High Income
+1957,Pradeep Trivedi,23,Male,Vadodara,Gujarat,Business Owner,76651,526,170161,22.32,24,8854,Medical Emergency,Default,1,2025-10-04,Approved,Poor,8,4,11.55,244466,iPhone,Middle Income
+1958,Harsh Verma,28,Male,Lucknow,Uttar Pradesh,Salaried,24569,589,737070,24.61,48,24279,Car Loan,Closed,0,2023-09-04,Rejected,Average,3,0,70.0,58624,Desktop,Low Income
+1959,Darshan Rao,33,Male,Bhopal,Madhya Pradesh,Business Owner,91047,625,279362,21.53,36,10601,Travel Loan,Default,1,2023-10-11,Approved,Poor,4,4,11.64,226116,Desktop,Middle Income
+1960,Neha Patel,24,Female,Ahmedabad,Gujarat,Business Owner,158738,717,352289,12.4,6,60856,Car Loan,Default,1,2023-03-18,Approved,Poor,10,0,38.34,464573,Android,High Income
+1961,Roshni Nair,55,Female,Kochi,Kerala,Salaried,167566,823,206347,10.79,24,9597,Business Loan,Active,0,2026-05-31,Approved,Average,0,2,5.73,840216,Desktop,High Income
+1962,Udaan Desai,59,Male,Nagpur,Maharashtra,Business Owner,255344,805,769915,10.12,12,67730,Education Loan,Active,0,2026-02-13,Approved,Good,1,3,26.53,1764555,Desktop,Premium
+1963,Divya Menon,45,Female,Hyderabad,Telangana,Self-Employed,96697,648,304290,17.72,36,10958,Personal Loan,Closed,0,2025-11-21,Approved,Average,3,1,11.33,210590,Desktop,Middle Income
+1964,Roshni Sinha,28,Female,Bhopal,Madhya Pradesh,Business Owner,261553,653,188471,16.4,12,17135,Travel Loan,Closed,0,2025-11-21,Rejected,Good,0,3,6.55,606914,iPhone,High Income
+1965,Sanjay Kumar,47,Male,Delhi,Delhi,Self-Employed,213213,820,471134,10.64,60,10159,Medical Emergency,Default,1,2026-03-16,Approved,Poor,4,1,4.76,1274639,Desktop,Premium
+1966,Meera Singh,26,Female,Nashik,Maharashtra,Salaried,160902,757,1365809,14.5,6,237358,Car Loan,Closed,0,2023-10-11,Rejected,Poor,7,2,70.0,761097,Android,High Income
+1967,Kabir Bhat,54,Male,Coimbatore,Tamil Nadu,Self-Employed,189707,725,1217855,15.89,6,212486,Car Loan,Default,1,2025-08-29,Rejected,Good,2,0,70.0,639130,iPhone,High Income
+1968,Wanda Kumar,32,Female,Lucknow,Uttar Pradesh,Business Owner,197699,543,195948,23.8,60,5614,Education Loan,Active,0,2026-05-13,Rejected,Average,4,2,2.84,373381,Desktop,High Income
+1969,Padma Trivedi,30,Female,Nashik,Maharashtra,Business Owner,201675,891,300156,12.0,60,6676,Travel Loan,Active,0,2026-04-04,Approved,Good,0,2,3.31,685465,iPhone,High Income
+1970,Eshan Menon,23,Male,Nagpur,Maharashtra,Self-Employed,86407,649,412246,17.7,48,12045,Travel Loan,Active,0,2025-03-26,Approved,Good,1,4,13.94,445312,Android,Middle Income
+1971,Ujjwala Patel,59,Female,Vadodara,Gujarat,Freelancer,134456,812,721467,9.51,60,15155,Business Loan,Active,0,2025-06-28,Approved,Good,1,1,11.27,267905,Android,High Income
+1972,Siddharth Chatterjee,27,Male,Surat,Gujarat,Self-Employed,81892,582,2231240,25.48,60,66119,Home Loan,Active,0,2025-12-30,Rejected,Average,4,1,70.0,239417,iPhone,Middle Income
+1973,Wajid Patel,48,Male,Pune,Maharashtra,Freelancer,76798,645,326409,16.91,36,11622,Travel Loan,Default,1,2023-06-01,Approved,Good,0,0,15.13,257233,Android,Middle Income
+1974,Udaan Nair,43,Male,Bhopal,Madhya Pradesh,Self-Employed,93627,765,947414,13.63,36,32210,Home Loan,Active,0,2026-02-13,Approved,Poor,3,2,34.4,268410,Desktop,Middle Income
+1975,Harsh Chatterjee,22,Male,Chennai,Tamil Nadu,Freelancer,143807,642,251670,20.5,24,12870,Education Loan,Default,1,2024-08-15,Approved,Poor,3,1,8.95,930872,iPhone,High Income
+1976,Tarun Menon,46,Male,Bangalore,Karnataka,Business Owner,248077,839,84253,9.94,48,2134,Medical Emergency,Active,0,2023-01-06,Approved,Average,0,4,0.86,1634646,iPhone,Premium
+1977,Padma Gupta,27,Female,Ahmedabad,Gujarat,Salaried,136090,638,104833,18.48,12,9635,Travel Loan,Closed,0,2026-01-07,Rejected,Average,2,4,7.08,642693,Desktop,High Income
+1978,Akshay Sinha,46,Male,Bhopal,Madhya Pradesh,Business Owner,131688,759,489364,13.52,24,23384,Car Loan,Active,0,2023-10-04,Approved,Good,0,0,17.76,843508,Desktop,High Income
+1979,Arjun Dubey,44,Male,Jaipur,Rajasthan,Business Owner,283086,827,86901,8.18,36,2730,Personal Loan,Active,0,2024-02-29,Approved,Average,4,4,0.96,1328135,iPhone,Premium
+1980,Geeta Menon,29,Female,Hyderabad,Telangana,Freelancer,67946,590,609092,25.6,6,109228,Education Loan,Closed,0,2026-04-03,Approved,Good,0,2,70.0,378057,iPhone,Middle Income
+1981,Arjun Desai,45,Male,Surat,Gujarat,Freelancer,127959,785,621670,14.45,36,21383,Education Loan,Active,0,2025-01-15,Approved,Good,1,2,16.71,644167,iPhone,High Income
+1982,Bhavna Mishra,22,Female,Visakhapatnam,Andhra Pradesh,Business Owner,255132,893,762909,9.23,12,66798,Car Loan,Active,0,2025-02-19,Approved,Good,1,2,26.18,1348164,Android,Premium
+1983,Qais Menon,42,Male,Kolkata,West Bengal,Salaried,48416,503,1452480,25.8,24,78105,Business Loan,Default,1,2023-08-31,Rejected,Poor,9,1,70.0,53952,Android,Low Income
+1984,Mohan Verma,49,Male,Vadodara,Gujarat,Business Owner,231914,818,240862,9.9,24,11103,Education Loan,Active,0,2025-02-01,Approved,Good,2,0,4.79,693567,Desktop,High Income
+1985,Ojaswini Trivedi,45,Female,Delhi,Delhi,Salaried,160732,507,1282697,22.65,36,49419,Business Loan,Active,0,2026-05-04,Rejected,Good,0,1,30.75,805908,iPhone,High Income
+1986,Priya Iyer,49,Female,Pune,Maharashtra,Business Owner,257756,717,475716,15.41,36,16586,Medical Emergency,Closed,0,2025-09-07,Approved,Good,2,2,6.43,979844,iPhone,High Income
+1987,Jatin Bhat,58,Male,Surat,Gujarat,Salaried,140901,783,383215,13.4,12,34299,Travel Loan,Active,0,2024-04-21,Approved,Good,0,5,24.34,784572,Desktop,High Income
+1988,Sheila Bhat,38,Female,Delhi,Delhi,Salaried,197162,719,242637,13.02,24,11537,Medical Emergency,Active,0,2024-02-01,Approved,Good,0,0,5.85,346741,Android,High Income
+1989,Isha Mishra,60,Female,Nagpur,Maharashtra,Salaried,138161,724,901276,15.6,12,81603,Education Loan,Closed,0,2024-01-28,Approved,Average,3,1,59.06,232196,Desktop,High Income
+1990,Yasmin Verma,25,Female,Nagpur,Maharashtra,Freelancer,118613,506,470057,25.93,6,84373,Personal Loan,Active,0,2024-02-03,Rejected,Good,1,5,70.0,866204,Android,High Income
+1991,Smita Nair,41,Female,Kochi,Kerala,Self-Employed,109930,819,781334,11.58,24,36627,Car Loan,Closed,0,2025-03-22,Approved,Average,0,4,33.32,272481,iPhone,High Income
+1992,Maya Desai,53,Female,Bangalore,Karnataka,Business Owner,140528,588,1053851,23.67,24,55544,Car Loan,Default,1,2025-08-31,Approved,Poor,8,5,39.53,269161,Desktop,High Income
+1993,Kabir Mishra,27,Male,Mumbai,Maharashtra,Freelancer,56578,729,1625396,14.38,36,55852,Home Loan,Active,0,2026-04-01,Pending,Good,1,4,70.0,397742,iPhone,Middle Income
+1994,Cavin Joshi,24,Male,Kolkata,West Bengal,Freelancer,88077,696,301312,20.22,6,53221,Travel Loan,Active,0,2026-05-10,Rejected,Good,0,0,60.43,482153,Desktop,Middle Income
+1995,Aadhya Iyer,32,Female,Ahmedabad,Gujarat,Self-Employed,93407,685,1142733,19.89,12,105796,Business Loan,Closed,0,2026-01-30,Rejected,Good,0,5,70.0,445784,iPhone,Middle Income
+1996,Harsh Verma,57,Male,Lucknow,Uttar Pradesh,Self-Employed,175549,763,353077,15.7,48,9952,Medical Emergency,Active,0,2023-12-26,Pending,Average,0,1,5.67,441192,Android,High Income
+1997,Rohan Trivedi,45,Male,Nashik,Maharashtra,Business Owner,149458,558,316298,22.27,60,8784,Personal Loan,Closed,0,2026-01-26,Approved,Average,3,0,5.88,211748,Android,High Income
+1998,Anita Bhat,45,Female,Bangalore,Karnataka,Freelancer,33088,670,806838,17.41,24,40051,Business Loan,Active,0,2025-05-12,Rejected,Average,0,3,70.0,77447,Desktop,Low Income
+1999,Pradeep Chatterjee,40,Male,Vadodara,Gujarat,Freelancer,134059,846,51913,11.16,12,4592,Personal Loan,Active,0,2024-07-25,Approved,Average,1,0,3.43,588034,iPhone,High Income
+2000,Indira Kumar,42,Female,Mumbai,Maharashtra,Salaried,134271,721,254437,15.89,36,8931,Medical Emergency,Default,1,2023-06-27,Approved,Poor,9,2,6.65,513619,Desktop,High Income
